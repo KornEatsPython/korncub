@@ -1,12 +1,12 @@
 {
  "articles": [
   {
-   "source": "Chicago Sun-Times",
    "author": "Vinnie Duber",
    "date": "2026-11-27",
+   "source": "Chicago Sun-Times",
+   "take": "Duber's case for Itoh is the walk rate: 34 walks in 172 2/3 innings, a total only two MLB pitchers with 170 innings beat, and 29 in 196 2/3 the year before. That holds up. He also frames the deal as the end of the 'big market, small spending' line, which is fair for the money but skips the four starters the Cubs lost over term this week. Good news write-up, light on the risk: the WBC beating and the dip in velocity aren't in it.",
    "title": "Cubs' pitching staff gets another free-agent boost with reported deal for Japanese righty Hiromi Itoh",
    "url": "https://chicago.suntimes.com/cubs/2026/11/27/cubs-hiromi-itoh-mlb-offseason-free-agency-trade-rumors-pitching-staff-starting-rotation-jed-hoyer",
-   "take": "Duber's case for Itoh is the walk rate: 34 walks in 172 2/3 innings, a total only two MLB pitchers with 170 innings beat, and 29 in 196 2/3 the year before. That holds up. He also frames the deal as the end of the 'big market, small spending' line, which is fair for the money but skips the four starters the Cubs lost over term this week. Good news write-up, light on the risk: the WBC beating and the dip in velocity aren't in it.",
    "verdict": "Strong"
   },
   {
@@ -17,6 +17,15 @@
    "title": "Who's Left for Cubs to Pursue After Latest Flurry of Starters Go Elsewhere",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592",
    "verdict": "Must read"
+  },
+  {
+   "source": "MLB.com",
+   "author": "Casey Drottar",
+   "date": "2026-11-27",
+   "title": "Shaw's '26 outfield trial may open path back to Cubs' starting lineup",
+   "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027",
+   "take": "Drottar argues Shaw's crash course in the outfield (+2 OAA, +3 DRS in 34 games, mostly in right) makes him the front-runner for the corner Sato doesn't take, and Hoyer and Dustin Kelly are on record leaning on him. The glove part holds up. The piece skips the bat: a .640 OPS against righties and a .353 xSLG don't belong in an everyday contender's corner spot.",
+   "verdict": "Half right"
   },
   {
    "author": "Mark Polishuk",
@@ -44,21 +53,9 @@
    "title": "3 new targets Cubs should pursue, 2 they should avoid after $240 million spending spree",
    "url": "https://cubbiescrib.com/3-new-targets-cubs-should-pursue-2-they-should-avoid-after-240-million-spending-spree",
    "verdict": "Half right"
-  },
-  {
-   "author": "Michael Baumann",
-   "date": "2026-11-24",
-   "source": "FanGraphs",
-   "take": "Baumann's argument: Rogers is fine at the price, but he's not an ace and maybe not a No. 2. His fastball edge over the average lefty fell from 1.8 mph in 2021 to 0.3 mph in 2026, and the 2025 ERA bakes upside into the price that may not be there. The title is the point, and it's correct. One Rogers doesn't fix a staff that loses five of seven 70-inning pitchers.",
-   "title": "Cubs Sign Trevor Rogers, Still Need About Six Other Pitchers Like Him",
-   "url": "https://blogs.fangraphs.com/cubs-sign-trevor-rogers-still-need-about-six-other-pitchers-like-him/",
-   "verdict": "Nails it"
   }
  ],
  "column": {
-  "title": "Itoh is the right yes. Now say it again.",
-  "dek": "After four misses in a week, the Cubs finally paid for a starter they couldn't afford to lose. The rotation is better. It isn't finished, and neither is the catching.",
-  "date": "2026-11-27",
   "body": [
    {
     "h": "The miss streak ends",
@@ -104,7 +101,10 @@
      "Kelly by Tuesday makes it a B+. Nothing more by Tuesday leaves it a B, with the catching spot exposed and a long lockout winter to think about it. One good yes doesn't make a policy. Say it one more time."
     ]
    }
-  ]
+  ],
+  "date": "2026-11-27",
+  "dek": "After four misses in a week, the Cubs finally paid for a starter they couldn't afford to lose. The rotation is better. It isn't finished, and neither is the catching.",
+  "title": "Itoh is the right yes. Now say it again."
  },
  "grades": {
   "groups": [
@@ -276,9 +276,9 @@
       "note": "The best bat on the market at 27, for $20M a year. The contact rate is the risk; the Cubs' lineup can carry it."
      },
      {
-      "name": "Yarbrough signing (1 yr, agreed Nov. 27)",
-      "grade": "B",
-      "note": "A lefty swingman with a 3.69 ERA for one year. Cheap insurance on a staff that will need it. Not the impact arm."
+      "grade": "B+",
+      "name": "Yarbrough signing (1 yr, $2.5M; 2028 option)",
+      "note": "$2.5M for the lowest hard-hit rate in baseball, plus a $3.5M option. Cheap insurance on a staff that will need it. Not the impact arm."
      },
      {
       "grade": "B+",
@@ -302,8 +302,8 @@
       "note": "Cost them Stephenson and probably Kelly in a market with no third option. Amaya and Bart is the result."
      },
      {
-      "name": "Itoh signing (agreed Nov. 27; terms not yet reported)",
       "grade": "B+",
+      "name": "Itoh signing (agreed Nov. 27, pending a physical; terms not yet reported)",
       "note": "A 29-year-old with elite control and six 150-inning seasons, landed after four misses. A real No. 3. It grades up to an A- if it's three years at MLBTR-type money, down if it's well past $20M a year."
      },
      {
@@ -414,7 +414,7 @@
      {
       "grade": "B",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and now Itoh: the two biggest holes are filled. The four starters lost over price or term this week and the unsolved catcher spot keep it from a B+. Kelly by Tuesday gets it there."
+      "note": "Rogers, Sato and Itoh fill the two biggest holes, and Yarbrough came cheap. The four starters lost over price or term this week and the unsolved catcher spot keep it from a B+. Kelly by Tuesday gets it there."
      },
      {
       "grade": "C",
@@ -458,7 +458,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 27 (evening). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 28 (morning). On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -480,6 +480,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "MLB.com: Shaw's outfield trial may open path back to Cubs' lineup",
+   "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027"
+  },
+  {
+   "title": "MLB Data Warehouse: News Feed, Nov. 28",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
+  },
   {
    "title": "MLB Trade Rumors: Cubs to sign Ryan Yarbrough",
    "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html"
@@ -527,15 +535,7 @@
   {
    "title": "NBC Sports: Cubs agree to six-year deal with Japanese slugger Teruaki Sato: Where he fits in Chicago's 2027 lineup",
    "url": "https://www.nbcsports.com/mlb/news/cubs-agree-to-six-year-deal-with-japanese-slugger-teruaki-sato-where-he-fits-in-chicagos-2027-lineup"
-  },
-  {
-   "title": "cleveland.com: Guardians bring back Foster Griffin (3 yr, $48M)",
-   "url": "https://www.cleveland.com/guardians/2026/11/guardians-bringing-back-left-hander-foster-griffin-on-three-year-48-million-deal-reports.html"
-  },
-  {
-   "title": "ClutchPoints: Rosenthal confirms Griffin to Cleveland",
-   "url": "https://clutchpoints.com/mlb/cleveland-guardians/guardians-news-cleveland-foster-griffin-kris-bubic-signing"
   }
  ],
- "updatedAt": "2026-11-27T22:55-05:00"
+ "updatedAt": "2026-11-28T09:43-05:00"
 }

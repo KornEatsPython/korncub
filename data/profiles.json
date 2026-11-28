@@ -152,6 +152,24 @@
    "take": "Mahle has a 3.32 ERA since the start of 2025 but only 43 starts over those two seasons, which by his standards counts as healthy. He struggled in San Francisco and then pitched very well for Atlanta down the stretch. Trueblood calls him the unsigned starter with the clearest front-line upside. The catch is obvious: the Cubs already carry Steele, Brown and Horton on the injury list. A short deal limits the damage.",
    "verdict": "The best upside left. Two years, as the fifth starter, now that Itoh is in."
   },
+  "642232": {
+   "contract": "1 year, $2.5M for 2027; $3.5M option for 2028 (Sherman, NY Post)",
+   "minus": [
+    "34 years old",
+    "49 K in 63 1/3 innings",
+    "Not a true fifth starter"
+   ],
+   "name": "Ryan Yarbrough",
+   "plus": [
+    "3.69 ERA, 3.45 FIP over 63 1/3 innings",
+    "83.7 mph average exit velocity and 25.0% hard-hit rate allowed, both best in MLB",
+    "Lefty who can go multiple innings or spot start"
+   ],
+   "role": "LHP / swingman",
+   "status": "Agreed Nov. 27 · 1 yr, $2.5M + 2028 option (Murray; Sherman)",
+   "take": "Yarbrough gave the Yankees a 3.69 ERA over 63 1/3 innings in 38 games in 2026, with 49 strikeouts and 23 walks and two starts. He's 34 and has never been a strikeout pitcher. What he is: a lefty who can cover three innings, take a spot start and soak up the innings that a rotation full of rehabbing arms will leave behind.",
+   "verdict": "Right buy at the right price. The long man and sixth starter, not the fifth."
+  },
   "650633": {
    "contract": "Free agent; declined his player option Oct. 29, leaving $58M over two years for a $5M buyout. No draft-pick compensation.",
    "minus": [
@@ -369,9 +387,9 @@
     ".966 OPS vs. lefties"
    ],
    "role": "RF",
-   "status": "Free agent · rejected the $23.15M QO · Cubs moved on with Sato",
+   "status": "Free agent · down to four finalists: Padres, Blue Jays, Phillies, Mariners (Sanspo)",
    "take": "Suzuki posted a 131 OPS+ and a career-best 5.1 bWAR, plus +7 fielding run value in right. The bat ran a little hot (.366 wOBA, .339 xwOBA), and his hard-hit rate fell 10 points. Petriello (MLB.com, Nov. 21) still rates him the better four-year bet than Arozarena on bat speed and chase. MLBTR projects four years, $105M, and the Padres may be the favorite. The Cubs aren't spending there.",
-   "verdict": "Gone. Sato took his spot, and Toronto looks like the cleanest fit (Morosi)."
+   "verdict": "Gone. Sato took his spot, and the four finalists don't include the Cubs."
   },
   "676962": {
    "contract": "First-time arbitration (Super Two), projected $1.3M (Swartz). Controlled through 2030.",
@@ -550,11 +568,12 @@
    "name": "Matt Shaw",
    "plus": [
     ".841 OPS vs. lefties",
+    "+2 OAA, +3 DRS in 34 outfield games",
     "Versatile"
    ],
    "role": "UT · Corner OF candidate",
    "status": "Pre-arbitration",
-   "take": "Shaw played 77 games around the diamond and hit .237/.327/.410 (102 OPS+). Statcast thinks that was generous: a .303 xwOBA and .353 xSLG. He hit lefties (.841 OPS) and struggled against righties (.640). Hoyer says the Cubs will lean on him more, which is a polite way of saying the outfield budget may go to pitching. As an everyday corner bat, he's a downgrade from Happ or Suzuki.",
+   "take": "Shaw played 77 games around the diamond and hit .237/.327/.410 (102 OPS+). Statcast thinks that was generous: a .303 xwOBA and .353 xSLG. He hit lefties (.841 OPS) and struggled against righties (.640). The glove in the outfield was real: +2 OAA and +3 DRS in 34 games, mostly in right (MLB.com). MLB.com now calls him the leading in-house option for the open corner. As an everyday corner bat, he's a downgrade from Happ or Suzuki.",
    "verdict": "Gets the first crack at a corner. Hasn't earned it yet."
   },
   "831664": {
@@ -576,25 +595,7 @@
    "status": "Signed Nov. 25 (official) · 6 years, $120M",
    "take": "Sato won the 2026 Central League Triple Crown for Hanshin: .306/.383/.609, 39 homers, 106 RBI in 143 games, after 40 homers and a .924 OPS in 2025. He led NPB in hard-hit rate with an 18.4% barrel rate. The holes are just as real: a 66% contact rate against a 77% MLB average, a 17.3% swinging-strike rate and a nearly 36% chase rate. He's a third baseman who committed an NPB-worst 43 errors in 2023-24, so he goes to a corner outfield spot. Murakami's 35 homers in 127 games last year say this profile can translate. Expect 30 homers and a strikeout rate near 30%.",
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
-  },
-  "642232": {
-   "name": "Ryan Yarbrough",
-   "status": "Agreed Nov. 27 · 1 year (Murray, FanSided)",
-   "role": "LHP / swingman",
-   "contract": "1 year; terms not yet reported",
-   "verdict": "Right buy at the right length. The long man and sixth starter, not the fifth.",
-   "take": "Yarbrough gave the Yankees a 3.69 ERA over 63 1/3 innings in 38 games in 2026, with 49 strikeouts and 23 walks and two starts. He's 34 and has never been a strikeout pitcher. What he is: a lefty who can cover three innings, take a spot start and soak up the innings that a rotation full of rehabbing arms will leave behind.",
-   "plus": [
-    "3.69 ERA over 63 1/3 innings",
-    "Lefty in a pen that needs one",
-    "Multi-inning, can spot start"
-   ],
-   "minus": [
-    "34 years old",
-    "49 K in 63 1/3 innings",
-    "Not a true fifth starter"
-   ]
   }
  },
- "updatedAt": "2026-11-27T22:55-05:00"
+ "updatedAt": "2026-11-28T09:43-05:00"
 }

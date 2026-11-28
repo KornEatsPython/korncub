@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-27T22:40-05:00",
- "date": "2026-11-27",
+ "updatedAt": "2026-11-28T09:40-05:00",
+ "date": "2026-11-28",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,64 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Black Friday shopping before the lockout: the Cubs land Itoh, Toronto adds Chisholm to Taira, and Suzuki, King and Arozarena are still on the board with four days left.",
+ "headline": "Saturday's quiet before Tuesday's lockout: Itoh is the last big NPB arm off the board, Suzuki's down to four teams, and King, Arozarena and Kelly are still waiting.",
  "news": [
   {
-   "title": "Cubs agree with Hiromi Itoh",
-   "source": "MLB.com",
+   "title": "Suzuki's market down to four finalists",
+   "source": "Bolavip (Sanspo)",
    "date": "2026-11-27",
-   "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs",
-   "note": "Feinsand confirmed it Friday night after Robert Murray broke it; terms aren't out. That's all three big posted NPB players signed: Sato and Itoh to the Cubs, Taira to Toronto. An hour later the Cubs also agreed with lefty swingman Ryan Yarbrough on one year."
+   "url": "https://bolavip.com/en/mlb/seiya-suzukis-mlb-market-reportedly-down-to-four-teams-with-padres-as-frontrunners",
+   "note": "Japan's Sanspo has the Padres, Blue Jays, Phillies and Mariners as the four teams left. He wants to top Sato's $120M guarantee, likely on four or five years."
+  },
+  {
+   "title": "Woodruff healthy, plans to pitch in 2027; Casas hits a grand slam in his return",
+   "source": "MLB Data Warehouse (MLB.com)",
+   "date": "2026-11-28",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/",
+   "note": "Woodruff told MLB.com he's throwing off a mound and talking with teams, including the Brewers. Casas played his first game in nearly 19 months in the Dominican Winter League and homered with the bases loaded in his first trip."
+  },
+  {
+   "title": "Yarbrough joins the Cubs: $2.5M with a 2028 option",
+   "source": "MLB.com",
+   "date": "2026-11-28",
+   "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract",
+   "note": "Feinsand confirmed the one-year deal; Joel Sherman had the terms. It landed the same night as Itoh, the last of the three big posted NPB players to sign."
   },
   {
    "title": "Blue Jays sign Jazz Chisholm Jr.: $34.5 million guaranteed",
    "source": "ESPN",
    "date": "2026-11-27",
    "url": "https://www.espn.co.uk/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal",
-   "note": "One year with a $16M player option for 2028 that turns into a $40M club option if he declines it. Toronto, last in runs and homers in 2026, gets its power bat the same day it announced Taira."
-  },
-  {
-   "title": "Diamondbacks add Kona Takahashi on one year, $3 million",
-   "source": "RotoBaller (The Athletic)",
-   "date": "2026-11-27",
-   "url": "https://www.rotoballer.com/player-news/kona-takahashi-diamondbacks-agree-on-one-year-deal/2006368",
-   "note": "Will Sammon had it. The 29-year-old had a 2.54 ERA in 22 starts for Seibu and will compete for a back-end spot."
+   "note": "One year with a $16M player option for 2028 that turns into a $40M club option if he declines it. Toronto gets its power bat the same day it announced Taira."
   },
   {
    "title": "Pirates trade Henry Davis to Arizona for Tim Tawa",
    "source": "ESPN",
-   "date": "2026-11-26",
-   "url": "https://abc7chicago.com/post/mlb-free-agency-tracker-2026-27-offseason-trades-moves/20000238/",
-   "note": "The 2021 No. 1 overall pick goes to the Diamondbacks for a utility player. One of the few young catchers to move this winter."
-  },
-  {
-   "title": "Cubs could trade position prospects for pitching",
-   "source": "MLB.com",
    "date": "2026-11-27",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-27",
-   "note": "With Sato in the core, The Athletic's Sharma and Mooney see the Cubs dealing from position-player depth. Six of their top eight prospects are hitters, and Logan Webb is reportedly available."
+   "url": "https://abc7chicago.com/post/mlb-free-agency-tracker-2026-27-offseason-trades-moves/20000238/",
+   "note": "The 2021 No. 1 overall pick goes to the Diamondbacks to back up Gabriel Moreno. Pittsburgh is down to three catchers on its 40-man."
   }
  ],
  "sources": [
   {
-   "title": "MLB.com: Cubs agree with Hiromi Itoh",
-   "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
+   "title": "Bolavip (Sanspo): Suzuki's market down to four finalists",
+   "url": "https://bolavip.com/en/mlb/seiya-suzukis-mlb-market-reportedly-down-to-four-teams-with-padres-as-frontrunners"
+  },
+  {
+   "title": "MLB Data Warehouse (MLB.com): Woodruff healthy, plans to pitch in 2027; Casas hits a grand slam in his return",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
+  },
+  {
+   "title": "MLB.com: Yarbrough joins the Cubs: $2.5M with a 2028 option",
+   "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract"
   },
   {
    "title": "ESPN: Blue Jays sign Jazz Chisholm Jr.: $34.5 million guaranteed",
    "url": "https://www.espn.co.uk/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal"
   },
   {
-   "title": "RotoBaller (The Athletic): Diamondbacks add Kona Takahashi on one year, $3 million",
-   "url": "https://www.rotoballer.com/player-news/kona-takahashi-diamondbacks-agree-on-one-year-deal/2006368"
-  },
-  {
    "title": "ESPN: Pirates trade Henry Davis to Arizona for Tim Tawa",
    "url": "https://abc7chicago.com/post/mlb-free-agency-tracker-2026-27-offseason-trades-moves/20000238/"
-  },
-  {
-   "title": "MLB.com: Cubs could trade position prospects for pitching",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-27"
   }
  ]
 }

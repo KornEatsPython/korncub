@@ -76,7 +76,7 @@
      }
     ],
     "name": "Open",
-    "note": "Jordan Bastian (MLB.com) has Shaw as the front-runner for the remaining outfield at-bats now that Sato is in, with Ramírez in a utility or DH role. Trueblood (Nov. 25) floats both as trade chips for a Yankees starter. Alcántara is out of options.",
+    "note": "MLB.com's Casey Drottar (Nov. 27) calls Shaw the leading in-house option for the corner Sato isn't filling: +2 OAA and +3 DRS in 34 outfield games in 2026, and hitting coach Dustin Kelly is 'excited about Matt Shaw being healthy.' Ramírez is the utility or DH fallback. Trueblood (Nov. 25) floats both as trade chips for a Yankees starter. Alcántara is out of options.",
     "open": true,
     "slot": "LF"
    },
@@ -109,7 +109,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Nov. 27 (evening). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed; Itoh agreed Friday night (Murray, FanSided; Feinsand, MLB.com), terms not yet reported. Lefty swingman Ryan Yarbrough agreed to one year the same night (Murray). Kelly unsigned and unlikely back. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Nov. 28 (morning). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed, with press conferences planned early next week (MLB.com). Itoh agreed Friday night pending a physical (Murray, FanSided; Feinsand, MLB.com); terms not yet reported. Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option (Sherman). Kelly unsigned and unlikely back. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -118,9 +118,9 @@
     "slot": "SP1"
    },
    {
-    "slot": "SP2",
     "name": "Hiromi Itoh",
-    "note": "Agreed Nov. 27 (Robert Murray, FanSided; Mark Feinsand, MLB.com); terms not yet reported. 29, 2025 Sawamura winner. 3.18 ERA, 159 K, 34 BB in 172 2/3 innings for Nippon-Ham in 2026; 2.92 career NPB ERA over just over 1,000 innings."
+    "note": "Agreed Nov. 27 (Robert Murray, FanSided; Mark Feinsand, MLB.com); pending a physical; terms not yet reported. 29, 2025 Sawamura winner. 3.18 ERA, 159 K, 34 BB in 172 2/3 innings for Nippon-Ham in 2026; 2.92 career NPB ERA over just over 1,000 innings.",
+    "slot": "SP2"
    },
    {
     "id": 665795,
@@ -135,10 +135,6 @@
     "slot": "SP4"
    },
    {
-    "slot": "SP5",
-    "name": "Open",
-    "open": true,
-    "note": "Assad (3.63 ERA, 4.92 FIP), Yarbrough (agreed Nov. 27; 3.69 ERA in 63 1/3 innings as a Yankees swingman), Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Mahle, Martinez and Holmes are still unsigned.",
     "candidates": [
      {
       "id": 665871,
@@ -146,7 +142,7 @@
      },
      {
       "id": 642232,
-      "name": "Ryan Yarbrough (agreed Nov. 27)"
+      "name": "Ryan Yarbrough (1 yr, $2.5M)"
      },
      {
       "id": 641816,
@@ -160,11 +156,15 @@
       "id": 605280,
       "name": "Clay Holmes (re-sign)"
      }
-    ]
+    ],
+    "name": "Open",
+    "note": "Assad (3.63 ERA, 4.92 FIP), Yarbrough (1 yr, $2.5M; 3.69 ERA in 63 1/3 innings as a Yankees swingman), Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Mahle, Martinez and Holmes are still unsigned.",
+    "open": true,
+    "slot": "SP5"
    }
   ]
  },
- "headline": "Itoh and Yarbrough are Cubs. Rotation spot two is filled four days before the lockout. Now pay Kelly before Tuesday night.",
+ "headline": "Itoh is pending a physical, Yarbrough came in cheap, and the Cubs have three days to find a catcher before the lockout shuts the door.",
  "injuries": [
   {
    "id": 690990,
@@ -222,10 +222,10 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Itoh's terms: still not reported as of Friday night. He had multiple three-year offers (Trueblood, Nov. 25), so expect three years. Anything near MLBTR's two-year, $20M projection is a steal.",
-  "Yarbrough (1 yr, agreed Friday night per Murray): a 34-year-old lefty swingman with a 3.69 ERA in 63 1/3 innings for the Yankees. He's the long man and spot starter, which takes some pressure off finding a fifth starter before Tuesday.",
-  "Catcher is the last box before the lockout. Amaya and Bart is the pair right now. Kelly is unsigned and the Cubs won't give a catcher three years (Trueblood). Pay the third year.",
-  "Rotation after Itoh: Rogers, Itoh, Cabrera, Steele, Assad, with Brown back around midseason and Horton not until the second half at the earliest. That's still one arm short of trustworthy. The fifth starter can wait for the post-lockout bargain bin."
+  "Itoh's terms: still not out Saturday morning, and the deal is pending a physical. He had multiple three-year offers (Trueblood, Nov. 25). Anything near MLBTR's two-year, $20M projection is a steal.",
+  "Catcher is the last box before the CBA expires Tuesday at 11:59 p.m. ET. Amaya and Bart is the pair right now. Kelly is unsigned and the Cubs won't give a catcher three years (Trueblood). Pay the third year.",
+  "Suzuki is down to four finalists, per Sanspo: the Padres, Blue Jays, Phillies and Mariners. No Cubs. He wants to top Sato's $120M. The comp pick after the fourth round is all that's left.",
+  "Rotation: Rogers, Itoh, Cabrera, Steele, with Assad and Yarbrough ($2.5M) covering the fifth spot until Brown returns around midseason. One arm short of trustworthy, but the fifth starter can wait for the post-lockout bargain bin."
  ],
  "roster": [
   {
@@ -265,9 +265,7 @@
     "k": 3,
     "bb": 2,
     "whip": 1.5,
-    "team": "San Francisco Giants",
-    "erap": 127,
-    "bwar": 0.1
+    "team": "San Francisco Giants"
    }
   },
   {
@@ -307,9 +305,7 @@
     "k": 5,
     "bb": 4,
     "whip": 1.69,
-    "team": "Los Angeles Dodgers / New York Mets",
-    "erap": 77,
-    "bwar": 0
+    "team": "Los Angeles Dodgers / New York Mets"
    }
   },
   {
@@ -349,9 +345,7 @@
     "k": 36,
     "bb": 21,
     "whip": 1.52,
-    "team": "Minnesota Twins",
-    "erap": 75,
-    "bwar": -0.4
+    "team": "Minnesota Twins"
    }
   },
   {
@@ -521,9 +515,7 @@
     "k": 157,
     "bb": 39,
     "whip": 1.18,
-    "team": "Baltimore Orioles",
-    "erap": 101,
-    "bwar": 2.2
+    "team": "Baltimore Orioles"
    }
   },
   {
@@ -593,9 +585,7 @@
     "rbi": 0,
     "sb": 0,
     "pa": 9,
-    "team": "Pittsburgh Pirates / Atlanta Braves / Chicago White Sox",
-    "opsp": 5,
-    "bwar": 0.1
+    "team": "Pittsburgh Pirates / Atlanta Braves / Chicago White Sox"
    }
   },
   {
@@ -691,6 +681,30 @@
  ],
  "sources": [
   {
+   "title": "MLB.com: Yarbrough reaches agreement with Cubs (Feinsand)",
+   "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract"
+  },
+  {
+   "title": "MLB Data Warehouse: News Feed, Nov. 28 (Yarbrough terms via Sherman; Itoh pending physical)",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
+  },
+  {
+   "title": "Bolavip: Suzuki's market down to four teams (Sanspo)",
+   "url": "https://bolavip.com/en/mlb/seiya-suzukis-mlb-market-reportedly-down-to-four-teams-with-padres-as-frontrunners"
+  },
+  {
+   "title": "Bleacher Nation: Cubs Bullets, Nov. 28",
+   "url": "https://www.bleachernation.com/cubs/2026/11/28/cubs-bullets-112826/"
+  },
+  {
+   "title": "MLB.com: Shaw's outfield trial may open path back to Cubs' lineup (Drottar)",
+   "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027"
+  },
+  {
+   "title": "ClutchPoints: Cubs agree to sign Yarbrough",
+   "url": "https://clutchpoints.com/mlb/chicago-cubs/cubs-news-chicago-agrees-to-sign-another-pitcher-after-hiromi-itoh-trevor-rogers-additions"
+  },
+  {
    "title": "MLB Trade Rumors: Cubs to sign Ryan Yarbrough (Murray)",
    "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html"
   },
@@ -777,47 +791,51 @@
   {
    "title": "Cubbies Crib: 3 targets to pursue, 2 to avoid",
    "url": "https://cubbiescrib.com/3-new-targets-cubs-should-pursue-2-they-should-avoid-after-240-million-spending-spree"
-  },
-  {
-   "title": "MLB.com: Royals agree with Alec Bohm",
-   "url": "https://www.mlb.com/royals/news/alec-bohm-royals-contract"
   }
  ],
  "stats": [
   {
-   "value": "4.7%",
-   "label": "Itoh's walk rate over 172 2/3 innings for Nippon-Ham in 2026 (MLB.com). Only two MLB pitchers with 170+ innings walked fewer than his 34 (Sun-Times)."
+   "label": "Itoh's walk rate over 172 2/3 innings for Nippon-Ham in 2026 (MLB.com). Only two MLB pitchers with 170+ innings walked fewer than his 34 (Sun-Times).",
+   "value": "4.7%"
   },
   {
-   "value": "4",
-   "label": "Pitching and hitting adds in five days: Rogers (5 yr, $120M), Sato (6 yr, $120M), Itoh and Yarbrough (terms not yet reported)."
+   "value": "$2.5M",
+   "label": "Yarbrough's 2027 salary, with a $3.5M option for 2028 (Joel Sherman, NY Post). The cheapest of four pitching and hitting adds in five days."
   }
  ],
  "stove": {
   "items": [
    {
-    "kind": "Free agents",
-    "name": "Ryan Yarbrough (agreed, Cubs: 1 yr; terms not yet reported)",
-    "date": "2026-11-27",
-    "heat": "Warm",
-    "detail": "Agreed Friday night, Nov. 27, about an hour after Itoh (Robert Murray, FanSided, via MLB Trade Rumors). 34, left-handed. 3.69 ERA, 49 K and 23 BB over 63 1/3 innings in 38 games (two starts) for the Yankees in 2026 (MLB stats). Trueblood (North Side Baseball) calls him a reliever who can go multiple innings and take turns in the rotation.",
-    "call": "Good depth buy. A lefty long man for a pen with almost no lefties, and the sixth starter when the injuries hit, which they will. It doesn't change the need for a catcher."
-   },
-   {
     "kind": "League moves",
-    "name": "Jazz Chisholm Jr. to the Blue Jays (1 yr, $20M; $34.5M guaranteed)",
-    "date": "2026-11-27",
-    "heat": "Warm",
-    "detail": "Agreed Friday (Passan, ESPN): $6M signing bonus and a $12.5M salary in 2027, a $16M player option for 2028 that becomes a $40M club option if he declines it, and a $1.5M buyout. 28; career-low .231/.711 OPS in 2026 after a 31-31 season in 2025. Toronto also announced Taira (5 yr, $80M) the same day.",
-    "call": "Not a Cubs fit with Hoerner locked in at second. It does pull Toronto's money toward the infield, which leaves Suzuki's market a little thinner."
-   },
-   {
-    "kind": "League moves",
-    "name": "Kona Takahashi to Arizona; Henry Davis traded to the D-backs",
-    "date": "2026-11-27",
+    "name": "Yankees eye Padres catchers; Woodruff will pitch in 2027; Casas returns",
+    "date": "2026-11-28",
     "heat": "Cold",
+    "detail": "The Yankees are 'thought to be interested' in Luis Campusano or Freddy Fermin as a righty platoon partner for Austin Wells (Jon Heyman, NY Post, via MLBTR). Brandon Woodruff told Adam McCalvy (MLB.com) he's healthy, throwing off a mound and talking with teams, including the Brewers. Triston Casas hit a grand slam in his first game in nearly 19 months, for Licey in the Dominican Winter League (MLB.com). All via MLB Data Warehouse, Nov. 28.",
+    "call": "Woodruff is the one to watch: a healthy one on a one-year deal would be the post-lockout fifth starter the Cubs should want. The catcher market thinning in New York is one more reason to pay Kelly now."
+   },
+   {
+    "call": "Great price. $2.5M for the softest contact in baseball and a club option is exactly how you fill the long-man job. It doesn't change the need for a catcher.",
+    "date": "2026-11-28",
+    "detail": "Agreed Friday night, Nov. 27 (Robert Murray, FanSided; Mark Feinsand, MLB.com, confirmed). Joel Sherman (NY Post) has the terms: $2.5M in 2027 and a $3.5M option for 2028. 34, left-handed. 3.69 ERA, 3.45 FIP, 49 K and 23 BB over 63 1/3 innings in 38 games (two starts) for the Yankees in 2026, finishing 19 games with three saves. First in MLB in average exit velocity allowed (83.7 mph) and hard-hit rate (25.0%) (via ClutchPoints). MLB.com says he fits Counsell's 'out-getter' approach to the pen.",
+    "heat": "Warm",
+    "kind": "Free agents",
+    "name": "Ryan Yarbrough (agreed, Cubs: 1 yr, $2.5M; 2028 option)"
+   },
+   {
+    "call": "Not a Cubs fit with Hoerner locked in at second. It does pull Toronto's money toward the infield, which leaves Suzuki's market a little thinner.",
+    "date": "2026-11-27",
+    "detail": "Agreed Friday (Passan, ESPN): $6M signing bonus and a $12.5M salary in 2027, a $16M player option for 2028 that becomes a $40M club option if he declines it, and a $1.5M buyout. 28; career-low .231/.711 OPS in 2026 after a 31-31 season in 2025. Toronto also announced Taira (5 yr, $80M) the same day.",
+    "heat": "Warm",
+    "kind": "League moves",
+    "name": "Jazz Chisholm Jr. to the Blue Jays (1 yr, $20M; $34.5M guaranteed)"
+   },
+   {
+    "call": "Takahashi at $3M was a cheap fifth-starter flier the Cubs could have used. Davis was one of the few young catchers who moved this winter, and the Cubs weren't in it.",
+    "date": "2026-11-27",
     "detail": "Takahashi, 29, agreed to one year, $3M with Arizona on Friday (Will Sammon, The Athletic, via RotoBaller); 2.54 ERA in 22 starts for Seibu in 2026. Earlier, Pittsburgh sent catcher Henry Davis, the 2021 No. 1 pick, to Arizona for utility man Tim Tawa (ESPN).",
-    "call": "Takahashi at $3M was a cheap fifth-starter flier the Cubs could have used. Davis was one of the few young catchers who moved this winter, and the Cubs weren't in it."
+    "heat": "Cold",
+    "kind": "League moves",
+    "name": "Kona Takahashi to Arizona; Henry Davis traded to the D-backs"
    },
    {
     "call": "Right to let him go at $25M. The Cubs bid about $20M for one year and stopped. That's the correct number for a 36-year-old with a 4.83 ERA as a Cub.",
@@ -838,11 +856,11 @@
    },
    {
     "call": "The right yes. A 29-year-old strike-thrower with six 150-inning seasons is exactly what a staff full of injured arms needs. If it's three years, they finally paid the third year to the right guy. He's a No. 3, not a No. 2, so don't stop here: Kelly next.",
-    "date": "2026-11-27",
-    "detail": "Agreed Friday night, Nov. 27: Robert Murray (FanSided) broke it and Mark Feinsand (MLB.com) confirmed; the club hasn't announced it. 29, 5-foot-9, right-handed. 2025 Sawamura Award: 2.52 ERA, 195 K, 29 BB in 196 2/3 innings. 2026: 3.18 ERA, 159 K, 34 BB (4.7% walk rate) in 172 2/3 innings over 26 starts. 2.92 career NPB ERA. Had multiple three-year offers (Trueblood, Nov. 25); MLBTR projected two years, $20M. Fastball dipped from about 93 to 92 mph in 2026 and he was hit hard in the WBC (Bleed Cubbie Blue). The last of the three big posted NPB players to sign.",
+    "date": "2026-11-28",
+    "detail": "Agreed Friday night, Nov. 27: Robert Murray (FanSided) broke it and Mark Feinsand (MLB.com) confirmed; the deal is pending a physical and the club hasn't announced it; terms still not out Saturday morning (MLB.com). 29, 5-foot-9, right-handed. 2025 Sawamura Award: 2.52 ERA, 195 K, 29 BB in 196 2/3 innings. 2026: 3.18 ERA, 159 K, 34 BB (4.7% walk rate) in 172 2/3 innings over 26 starts. 2.92 career NPB ERA. Had multiple three-year offers (Trueblood, Nov. 25); MLBTR projected two years, $20M. Fastball dipped from about 93 to 92 mph in 2026 and he was hit hard in the WBC (Bleed Cubbie Blue). The last of the three big posted NPB players to sign.",
     "heat": "Hot",
     "kind": "Free agents",
-    "name": "Hiromi Itoh (agreed, Cubs; terms not yet reported)"
+    "name": "Hiromi Itoh (agreed, Cubs, pending a physical; terms not yet reported)"
    },
    {
     "call": "Gone, and $16M a year is more than the Cubs should have paid. The problem is the fallback list is now Itoh, Martinez and Holmes.",
@@ -899,9 +917,9 @@
     "name": "Michael King (free agent)"
    },
    {
-    "call": "Gone, and asking for more than Sato at 32 settles it. Sato is five years younger at a lower AAV. Take the comp pick and don't look back.",
-    "date": "2026-11-26",
-    "detail": "Nov. 26: his agency, THE TEAM, has told suitors he wants to top Sato's $120M guarantee (Jon Heyman, NY Post, via MLB Trade Rumors). MLBTR projected four years, $105M. He reportedly prefers the West Coast. The Blue Jays, Padres and Phillies are linked to him and Arozarena; the Red Sox and Mariners are in on Suzuki. Earlier: Passan (Nov. 18) said San Diego may be the favorite; Morosi called Toronto 'as clean and clear a fit as there is.' Rejected the Cubs' $23.15M QO, so the Cubs get a pick after the fourth round when he signs. 2026: .270, 26 HR, .841 OPS, 131 OPS+, 5.1 bWAR, +14 DRS in right.",
+    "call": "Gone, and the four finalists confirm it. Asking for more than Sato at 32 settles it. Take the comp pick and don't look back.",
+    "date": "2026-11-27",
+    "detail": "Nov. 27: Japan's Sanspo reports his market is down to four finalists: the Padres, Blue Jays, Phillies and Mariners (via Bolavip). He wants to top Sato's six-year, $120M guarantee, likely on four or five years at a higher AAV. The Yankees are reportedly waiting on Cody Bellinger before deciding whether to jump in. Bleacher Nation (Nov. 28): the Cubs won't re-sign him. Nov. 26: his agency told suitors he wants more than Sato's $120M (Jon Heyman, NY Post, via MLB Trade Rumors). MLBTR projected four years, $105M. Rejected the Cubs' $23.15M QO, so the Cubs get a pick after the fourth round when he signs. 2026: .270, 26 HR, .841 OPS, 131 OPS+, 5.1 bWAR, +14 DRS in right.",
     "heat": "Hot",
     "id": 673548,
     "kind": "Free agents",
@@ -1246,46 +1264,6 @@
     "heat": "Cold",
     "kind": "Targets linked so far",
     "name": "Sonny Gray (signed, Twins)"
-   },
-   {
-    "call": "Triple-A depth. A 5.9 BB/9 career walk rate is not the 'impact arm' Hoyer promised.",
-    "date": "2026-11-17",
-    "detail": "Announced by his agency Nov. 17; terms unknown, likely not a guaranteed deal (Cubs Insider). Career 5.34 ERA, 254 K and 146 BB in 246 innings with the Rockies, Pirates, Twins and Nationals.",
-    "heat": "Cold",
-    "kind": "Minor moves",
-    "name": "Justin Lawrence (likely minor-league deal)"
-   },
-   {
-    "call": "Deserved. It also tells you where the 2027 problem isn't. The best lineup and best defense in the NL lost a Wild Card sweep because the pitching was thin. Fix the staff.",
-    "date": "2026-11-17",
-    "detail": "PCA's first, Bregman's second, and the franchise's first team Silver Slugger. Cubs Insider says they're the first team to win the team Silver Slugger and team Gold Glove in the same season.",
-    "heat": "Cold",
-    "kind": "Awards",
-    "name": "PCA, Bregman and the team win Silver Sluggers"
-   },
-   {
-    "call": "Fair price, and the Cubs shouldn't mourn the player. They should mourn the pace. The crosstown team is now one arm up, and $17.5M a year for a 4.70 ERA just set the floor for the Holmes-Peterson tier.",
-    "date": "2026-11-17",
-    "detail": "Agreed Tuesday; agent Craig Rose confirmed $52.5M to Jon Heyman after Robert Murray's first report (MLBTR, Nov. 17). 4.70 ERA, 3.63 FIP and 3.99 SIERA over a career-high 145 2/3 innings in 2026, 96.9 mph four-seamer. Strikeout rate has sat around 21-22% since 2023.",
-    "heat": "Warm",
-    "kind": "League moves",
-    "name": "Dustin May to the White Sox (3 yr, $52.5M)"
-   },
-   {
-    "call": "Jeffers staying in Minnesota takes the top catcher off the board. That makes Carson Kelly the best realistic catcher add. Sign him on two years before someone else does.",
-    "date": "2026-11-17",
-    "detail": "Bednar took $23.15M from the Yankees, the biggest one-year salary ever for a reliever (Hoch, MLB.com). Jeffers took the Twins' QO, reversing reports he'd decline (Gleeman). Five others rejected: Suzuki, Arozarena, Rogers, Brandon Lowe, Morejon (Alden González, ESPN, via MLBTR).",
-    "heat": "Cold",
-    "kind": "League moves",
-    "name": "Bednar and Jeffers accept QOs"
-   },
-   {
-    "call": "Right calls, both. Neither is a 2027 rotation answer. Wiggins was the Detmers trade chip at the deadline, so protecting him keeps that deal alive.",
-    "date": "2026-11-17",
-    "detail": "Protected from the Rule 5 draft Tuesday; the 40-man is at 36 (MLBTR). Wiggins, Baseball America's No. 4 Cubs prospect: upper-90s heat, 2.19 ERA and 31% K in 2025, then a 6.75 ERA and 17.3% walk rate in 42 2/3 innings around elbow trouble in 2026. McCullough: 3.27 ERA, 27.7% K over 55 innings, mostly Double-A. Starter or reliever for Wiggins gets decided in spring.",
-    "heat": "Cold",
-    "kind": "Minor moves",
-    "name": "Jaxon Wiggins, Brody McCullough added to the 40-man"
    }
   ],
   "payroll": [
@@ -1314,8 +1292,12 @@
     "value": "About $24M"
    },
    {
-    "label": "Itoh's terms (agreed Nov. 27; multiple three-year offers, per Trueblood)",
+    "label": "Itoh's terms (agreed Nov. 27, pending a physical; multiple three-year offers, per Trueblood)",
     "value": "Not yet reported"
+   },
+   {
+    "label": "Yarbrough's 2027 salary ($3.5M option for 2028, per Sherman)",
+    "value": "$2.5M"
    },
    {
     "label": "MLB's proposed 2028 cap / floor (Nov. 3 offer)",
@@ -1326,7 +1308,7 @@
     "value": "Dec. 1"
    }
   ],
-  "summary": "Itoh agreed Friday night (Robert Murray, FanSided; Feinsand, MLB.com), terms not yet out, so the second starter is done. An hour later they added lefty swingman Ryan Yarbrough on one year (Murray). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are official. That came after the Cubs lost four starters in a week: Griffin, Gausman, Peterson and Sandoval. The call: good, now pay Kelly the third year before the lockout. Amaya and Bart is not a contender's catching pair."
+  "summary": "Itoh agreed Friday night, pending a physical (Murray, FanSided; Feinsand, MLB.com); terms still not out. Yarbrough came in at $2.5M for 2027 with a $3.5M option (Sherman). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are official. Suzuki's market is down to four teams, none of them the Cubs. The call: good winter so far, but pay Kelly the third year before Tuesday night. Amaya and Bart is not a contender's catching pair."
  },
- "updatedAt": "2026-11-27T22:55-05:00"
+ "updatedAt": "2026-11-28T09:43-05:00"
 }
