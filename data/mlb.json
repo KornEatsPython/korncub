@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-28T22:40-05:00",
- "date": "2026-11-28",
+ "updatedAt": "2026-11-29T09:40-05:00",
+ "date": "2026-11-29",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,75 +8,56 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Toronto made Adrian Morejon the richest reliever ever at $115M, and the starter market thinned again as Martinez and Mahle signed three days before the lockout.",
+ "headline": "No games until spring, but the market won't sit still: the Mets locked up Carson Benge for $130M and the final pre-lockout sprint is two days from the buzzer.",
  "news": [
   {
-   "title": "Blue Jays give Morejon a record $115M; Vesia to the Mets",
-   "source": "MLB.com",
-   "date": "2026-11-28",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-   "note": "Morejon's reported five-year, $115M deal tops Edwin Díaz's $102M as the biggest ever for a reliever; the Yankees offered about $100M (Heyman). Alex Vesia then took three years, $39M from the Mets."
-  },
-  {
-   "title": "Martinez to the White Sox, Mahle and Dubón back to Atlanta",
-   "source": "MLB.com",
-   "date": "2026-11-28",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-   "note": "Nick Martinez signed for two years, $44M and Tyler Mahle for two years, $40M. The Braves also brought back Mauricio Dubón (3 yr, $30M) as their shortstop for now (Rosenthal)."
-  },
-  {
-   "title": "Padres seen as the Suzuki frontrunner",
-   "source": "MLB.com (Sportsnet)",
-   "date": "2026-11-28",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-   "note": "Industry sources told Ben Nicholson-Smith the Padres lead for Seiya Suzuki, who wants to top Sato's $120M. King, Arozarena, Lowe, Holmes and Arraez are still unsigned."
-  },
-  {
-   "title": "Yarbrough's Cubs terms: $2.5M with a 2028 option",
+   "title": "Mets extend Carson Benge: 8 years, $130M",
    "source": "MLB Trade Rumors",
-   "date": "2026-11-28",
-   "url": "https://www.mlbtraderumors.com/chicago-cubs",
-   "note": "Joel Sherman (NY Post) has the lefty at $2.5M in 2027 with a $3.5M club option. Itoh's terms still haven't been reported."
+   "date": "2026-11-29",
+   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html",
+   "note": "The 23-year-old right fielder hit 20 homers with 22 steals and a 118 wRC+ as a rookie. The deal carries a $26M option for 2035, so Soto, Ewing and Benge are set to stay together through at least 2034."
   },
   {
-   "date": "2026-11-28",
-   "note": "Woodruff told MLB.com he's throwing off a mound and talking with teams, including the Brewers. Casas played his first game in nearly 19 months in the Dominican Winter League and homered with the bases loaded in his first trip.",
-   "source": "MLB Data Warehouse (MLB.com)",
-   "title": "Woodruff healthy, plans to pitch in 2027; Casas hits a grand slam in his return",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
+   "title": "Red Sox at Mariners will open the 2027 season on March 24",
+   "source": "MLB Trade Rumors",
+   "date": "2026-11-29",
+   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html",
+   "note": "Chris Cotillo was among those to report the date. It all depends on a CBA: the current one expires Dec. 1 and Manfred says MLB 'will not compromise' on a cap and floor."
   },
   {
-   "date": "2026-11-27",
-   "note": "One year with a $16M player option for 2028 that turns into a $40M club option if he declines it. Toronto gets its power bat the same day it announced Taira.",
-   "source": "ESPN",
-   "title": "Blue Jays sign Jazz Chisholm Jr.: $34.5 million guaranteed",
-   "url": "https://www.espn.co.uk/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal"
+   "title": "Montas to the Reds, Canning to the Cardinals, Sosa to the Twins",
+   "source": "MLB Data Warehouse",
+   "date": "2026-11-29",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/",
+   "note": "Montas gets $5M plus $4.5M in incentives after missing 2026 to Tommy John (Heyman). Canning takes one year, $3.25M for the St. Louis bullpen, and Sosa gets two years, $17.5M with an opt-out (Passan)."
+  },
+  {
+   "title": "Yankees jump into the Suzuki chase; Padres still the favorite",
+   "source": "On Tap Sports Net",
+   "date": "2026-11-29",
+   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/",
+   "note": "ESPN's Jesse Rogers says the Padres are after Suzuki and the Yankees are late entrants. Suzuki wants more than Sato's $120M."
+  },
+  {
+   "title": "Morejon's record $115M includes a $15M signing bonus",
+   "source": "MLB Data Warehouse",
+   "date": "2026-11-29",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/",
+   "note": "Toronto's five-year deal for the 27-year-old lefty tops Edwin Díaz's reliever record. The Yankees offered about $100M (Heyman)."
   }
  ],
  "sources": [
   {
-   "title": "MLB.com: Hot Stove rumors, Nov. 28",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
+   "title": "MLB Trade Rumors: The Opener, Nov. 29",
+   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
   },
   {
-   "title": "MLB Trade Rumors: Chicago Cubs",
-   "url": "https://www.mlbtraderumors.com/chicago-cubs"
+   "title": "MLB Data Warehouse: News Feed, Nov. 29",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/"
   },
   {
-   "title": "Bolavip (Sanspo): Suzuki's market down to four finalists",
-   "url": "https://bolavip.com/en/mlb/seiya-suzukis-mlb-market-reportedly-down-to-four-teams-with-padres-as-frontrunners"
-  },
-  {
-   "title": "MLB Data Warehouse (MLB.com): Woodruff healthy, plans to pitch in 2027; Casas hits a grand slam in his return",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
-  },
-  {
-   "title": "MLB.com: Yarbrough joins the Cubs: $2.5M with a 2028 option",
-   "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract"
-  },
-  {
-   "title": "ESPN: Blue Jays sign Jazz Chisholm Jr.: $34.5 million guaranteed",
-   "url": "https://www.espn.co.uk/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal"
+   "title": "On Tap Sports Net: Suzuki market, Padres lead, Yankees enter (Marchese, Nov. 29)",
+   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/"
   }
  ]
 }

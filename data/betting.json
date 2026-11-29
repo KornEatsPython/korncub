@@ -31,7 +31,7 @@
     "odds": "+5000"
    }
   ],
-  "note": "No new 2027 prices found Saturday; DraftKings still had the Cubs at +2500, tied with the Padres, Guardians and Braves (CBS Sports, Nov. 25). Itoh and Yarbrough came after that board, and so did Toronto's Morejon and Atlanta's Mahle-Dubón moves. Expect the Cubs to tick shorter, not much.",
+  "note": "No fresh 2027 board found Sunday morning. DraftKings had the Cubs at +2500 on Nov. 25 (CBS Sports), after +2200 on Nov. 22 (FOX Sports), both before Itoh and Yarbrough. Suzuki leaving is already priced in. Expect the Cubs to tick shorter, not much.",
   "status": "Posted"
  },
  "market": null,
@@ -42,6 +42,10 @@
   {
    "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 25)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+  },
+  {
+   "title": "FOX Sports: 2027 World Series odds (DraftKings, Nov. 22)",
+   "url": "https://www.foxsports.com/stories/mlb/2027-world-series-odds"
   },
   {
    "title": "MLB.com: Itoh reaches deal with Cubs",
@@ -64,5 +68,5 @@
    "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract"
   }
  ],
- "updatedAt": "2026-11-28T22:55-05:00"
+ "updatedAt": "2026-11-29T10:05-05:00"
 }

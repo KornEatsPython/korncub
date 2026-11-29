@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "source": "On Tap Sports Net",
+   "author": "Tony Marchese",
+   "date": "2026-11-29",
+   "title": "Seiya Suzuki Market: Padres Lead, Yankees Enter as Cubs Reunion Fades",
+   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/",
+   "take": "A roundup built on Jesse Rogers' 'No. Pads after him' reply and the Sportsnet frontrunner report. Useful as a one-stop timeline of who's in, and it's right that the Cubs are out. It adds no new reporting, and it never asks whether letting him go was smart.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Bleed Cubbie Blue (via Yahoo)",
+   "author": "Jeff Brown",
+   "date": "2026-11-29",
+   "title": "Chicago Cubs news — Itoh, Yarbrough, MLB lockout",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-itoh-yarbrough-130000327.html",
+   "take": "A Sunday wrap of the Black Friday adds and the coming lockout. It strings together who reported what on Itoh and Yarbrough and stops there. No numbers on the deals and no case made on catcher, which is the only question left before Tuesday.",
+   "verdict": "Soft"
+  },
+  {
    "author": "Vinnie Duber",
    "date": "2026-11-27",
    "source": "Chicago Sun-Times",
@@ -35,24 +53,6 @@
    "title": "Seiya Suzuki Reportedly Asking For More Than $120MM",
    "url": "https://www.mlbtraderumors.com/2026/11/seiya-suzuki-reportedly-asking-for-more-than-120mm.html",
    "verdict": "Strong"
-  },
-  {
-   "author": "Matthew Trueblood",
-   "date": "2026-11-25",
-   "source": "North Side Baseball",
-   "take": "Argues Bohm's move to Kansas City leaves the Yankees desperate at third, and that Shaw or Ramírez plus a fringe prospect, with the Cubs eating McMahon's $16M, could land Will Warren. The logic is tight: Shaw is blocked, Warren is controllable and proven over 156 innings. It's a proposal, not a report, but it's the best trade idea anyone has floated for this club.",
-   "title": "Matt Shaw to the Yankees? How Cubs Could Pursue a Controllable Starter in a Surprise Trade",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/matt-shaw-to-the-yankees-how-cubs-could-pursue-a-controllable-starter-in-a-surprise-trade-r3589",
-   "verdict": "Must read"
-  },
-  {
-   "author": "Jordan Campbell",
-   "date": "2026-11-25",
-   "source": "Cubbies Crib",
-   "take": "Pushes Itoh, Griffin and Gary Sánchez, and says skip Kelly and Zac Gallen. Two of the three targets signed elsewhere by dinner, which says more about the market's speed than the list. The Kelly call is the weak spot: 'a year early' ignores that there's no other catcher left.",
-   "title": "3 new targets Cubs should pursue, 2 they should avoid after $240 million spending spree",
-   "url": "https://cubbiescrib.com/3-new-targets-cubs-should-pursue-2-they-should-avoid-after-240-million-spending-spree",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -463,7 +463,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 28 (morning). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 29 (morning). On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -485,6 +485,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "On Tap Sports Net: Suzuki market, Padres lead, Yankees enter (Marchese, Nov. 29)",
+   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/"
+  },
+  {
+   "title": "Yahoo / Bleed Cubbie Blue: Cubs news, Itoh, Yarbrough, lockout (Brown, Nov. 29)",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-itoh-yarbrough-130000327.html"
+  },
   {
    "title": "MLB.com: Hot Stove rumors, Nov. 28",
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
@@ -546,5 +554,5 @@
    "url": "https://www.nbcsports.com/mlb/news/cubs-agree-to-six-year-deal-with-japanese-slugger-teruaki-sato-where-he-fits-in-chicagos-2027-lineup"
   }
  ],
- "updatedAt": "2026-11-28T22:55-05:00"
+ "updatedAt": "2026-11-29T10:05-05:00"
 }
