@@ -109,7 +109,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Nov. 28 (morning). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed, with press conferences planned early next week (MLB.com). Itoh agreed Friday night pending a physical (Murray, FanSided; Feinsand, MLB.com); terms not yet reported. Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option (Sherman). Kelly unsigned and unlikely back. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Nov. 28 (evening). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed, with press conferences planned early next week (MLB.com). Itoh agreed Friday night pending a physical (Murray, FanSided; Feinsand, MLB.com); terms not yet reported. Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option (Sherman). Kelly unsigned and unlikely back. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -145,26 +145,18 @@
       "name": "Ryan Yarbrough (1 yr, $2.5M)"
      },
      {
-      "id": 641816,
-      "name": "Tyler Mahle (free agent)"
-     },
-     {
-      "id": 607259,
-      "name": "Nick Martinez (free agent)"
-     },
-     {
       "id": 605280,
       "name": "Clay Holmes (re-sign)"
      }
     ],
     "name": "Open",
-    "note": "Assad (3.63 ERA, 4.92 FIP), Yarbrough (1 yr, $2.5M; 3.69 ERA in 63 1/3 innings as a Yankees swingman), Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Mahle, Martinez and Holmes are still unsigned.",
+    "note": "Assad (3.63 ERA, 4.92 FIP), Yarbrough (1 yr, $2.5M; 3.69 ERA in 63 1/3 innings as a Yankees swingman), Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Mahle (Braves) and Martinez (White Sox) signed Nov. 28; Holmes is still unsigned.",
     "open": true,
     "slot": "SP5"
    }
   ]
  },
- "headline": "Itoh is pending a physical, Yarbrough came in cheap, and the Cubs have three days to find a catcher before the lockout shuts the door.",
+ "headline": "Martinez and Mahle came off the board Saturday, Itoh's terms are still a secret, and the Cubs have three days to settle catcher before the lockout.",
  "injuries": [
   {
    "id": 690990,
@@ -224,8 +216,8 @@
  "preview": [
   "Itoh's terms: still not out Saturday morning, and the deal is pending a physical. He had multiple three-year offers (Trueblood, Nov. 25). Anything near MLBTR's two-year, $20M projection is a steal.",
   "Catcher is the last box before the CBA expires Tuesday at 11:59 p.m. ET. Amaya and Bart is the pair right now. Kelly is unsigned and the Cubs won't give a catcher three years (Trueblood). Pay the third year.",
-  "Suzuki is down to four finalists, per Sanspo: the Padres, Blue Jays, Phillies and Mariners. No Cubs. He wants to top Sato's $120M. The comp pick after the fourth round is all that's left.",
-  "Rotation: Rogers, Itoh, Cabrera, Steele, with Assad and Yarbrough ($2.5M) covering the fifth spot until Brown returns around midseason. One arm short of trustworthy, but the fifth starter can wait for the post-lockout bargain bin."
+  "Suzuki: the Padres are now seen as the frontrunners (industry sources to Nicholson-Smith, Sportsnet, via MLB.com, Nov. 28). No Cubs. He wants to top Sato's $120M. The comp pick after the fourth round is all that's left.",
+  "Rotation: Rogers, Itoh, Cabrera, Steele, with Assad and Yarbrough ($2.5M) covering the fifth spot until Brown returns around midseason. Martinez (White Sox) and Mahle (Braves) signed Saturday, so the short-deal fifth starter now means Holmes, Boyd, Pivetta or the post-lockout bin."
  ],
  "roster": [
   {
@@ -681,6 +673,14 @@
  ],
  "sources": [
   {
+   "title": "MLB.com: Hot Stove rumors, Nov. 28 (Morejon, Martinez, Mahle, Suzuki)",
+   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
+  },
+  {
+   "title": "MLB Trade Rumors: Chicago Cubs",
+   "url": "https://www.mlbtraderumors.com/chicago-cubs"
+  },
+  {
    "title": "MLB.com: Yarbrough reaches agreement with Cubs (Feinsand)",
    "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract"
   },
@@ -799,19 +799,27 @@
    "value": "4.7%"
   },
   {
-   "value": "$2.5M",
-   "label": "Yarbrough's 2027 salary, with a $3.5M option for 2028 (Joel Sherman, NY Post). The cheapest of four pitching and hitting adds in five days."
+   "label": "Yarbrough's 2027 salary, with a $3.5M option for 2028 (Joel Sherman, NY Post). The cheapest of four pitching and hitting adds in five days.",
+   "value": "$2.5M"
   }
  ],
  "stove": {
   "items": [
    {
     "kind": "League moves",
-    "name": "Yankees eye Padres catchers; Woodruff will pitch in 2027; Casas returns",
+    "name": "Morejon to Toronto (5 yr, $115M); Vesia to the Mets; Dubón back to Atlanta",
     "date": "2026-11-28",
     "heat": "Cold",
+    "detail": "Nov. 28: Adrian Morejon agreed with the Blue Jays on a reported five-year, $115M deal, the richest ever for a reliever, topping Edwin Díaz's $102M. The Yankees offered about $100M (Heyman), and the White Sox were a surprise contender (Nightengale). Alex Vesia then took three years, $39M from the Mets. Atlanta re-signed Mauricio Dubón (3 yr, $30M) as its shortstop for now (Rosenthal). All via MLB.com.",
+    "call": "Not a Cubs fit at that price, and the right pass. $23M a year for a reliever is what the Cubs should never pay. It does mean the left-handed relief market is set, and Yarbrough at $2.5M looks better by the hour."
+   },
+   {
+    "call": "Woodruff is the one to watch: a healthy one on a one-year deal would be the post-lockout fifth starter the Cubs should want. The catcher market thinning in New York is one more reason to pay Kelly now.",
+    "date": "2026-11-28",
     "detail": "The Yankees are 'thought to be interested' in Luis Campusano or Freddy Fermin as a righty platoon partner for Austin Wells (Jon Heyman, NY Post, via MLBTR). Brandon Woodruff told Adam McCalvy (MLB.com) he's healthy, throwing off a mound and talking with teams, including the Brewers. Triston Casas hit a grand slam in his first game in nearly 19 months, for Licey in the Dominican Winter League (MLB.com). All via MLB Data Warehouse, Nov. 28.",
-    "call": "Woodruff is the one to watch: a healthy one on a one-year deal would be the post-lockout fifth starter the Cubs should want. The catcher market thinning in New York is one more reason to pay Kelly now."
+    "heat": "Cold",
+    "kind": "League moves",
+    "name": "Yankees eye Padres catchers; Woodruff will pitch in 2027; Casas returns"
    },
    {
     "call": "Great price. $2.5M for the softest contact in baseball and a club option is exactly how you fill the long-man job. It doesn't change the need for a catcher.",
@@ -847,12 +855,12 @@
     "name": "Kevin Gausman (signed, Tigers: 1 yr, $25M)"
    },
    {
-    "call": "Griffin's gone and Itoh is done. Martinez on one or two years is now a luxury, not a need. Only as the fifth starter at a short price.",
-    "date": "2026-11-27",
-    "detail": "Nov. 25: the Cubs were in on both, along with Itoh (Trueblood, North Side Baseball). That night Griffin agreed to return to Cleveland for three years and $48M, pending a physical (Robert Murray, FanSided, first; Ken Rosenthal confirmed). 31, 15-6, 3.60 ERA, 158 K in 172 2/3 innings in 2026; 5.19 ERA in nine starts after the trade. Martinez, 36, threw 180 innings for the pennant-winning Rays and started Game 1 of the World Series. Toronto also has him on its list (Nicholson-Smith, Sportsnet). Nov. 27: the Griffin loss 'really hurt.' The Cubs wanted to stop at two years but were willing to go to three, the salary didn't get out of hand, and they were left 'waiting for a call back that never came' (Trueblood). Martinez is still on their list. The Padres are 'among teams considering' him, though most focused on King (Jon Heyman, NY Post, via SI).",
-    "heat": "Warm",
+    "call": "Two years and $44M for a 36-year-old is a fair price for the White Sox and the wrong one for the Cubs after Itoh. No loss.",
+    "date": "2026-11-28",
+    "detail": "Nov. 28: Martinez agreed with the White Sox on two years, $44M (MLB.com). He was on the Cubs' list with Holmes, Mahle and Itoh (Trueblood, North Side Baseball, Nov. 25-27). 36; threw 180 innings for the pennant-winning Rays and started Game 1 of the World Series. Griffin agreed to return to Cleveland Nov. 25 for three years and $48M (Murray, FanSided; Rosenthal). The Griffin loss 'really hurt'; the Cubs were left 'waiting for a call back that never came' (Trueblood, Nov. 27).",
+    "heat": "Cold",
     "kind": "Targets linked so far",
-    "name": "Nick Martinez (free agent); Foster Griffin (signed, Guardians: 3 yr, $48M)"
+    "name": "Nick Martinez (signed, White Sox: 2 yr, $44M); Foster Griffin (signed, Guardians: 3 yr, $48M)"
    },
    {
     "call": "The right yes. A 29-year-old strike-thrower with six 150-inning seasons is exactly what a staff full of injured arms needs. If it's three years, they finally paid the third year to the right guy. He's a No. 3, not a No. 2, so don't stop here: Kelly next.",
@@ -881,13 +889,13 @@
     "name": "Clay Holmes (free agent)"
    },
    {
-    "call": "Still the best upside left on a short deal, but Itoh filled the must-have spot. Two years for Mahle would be a bonus, not a requirement.",
-    "date": "2026-11-27",
-    "detail": "Nov. 27: on the Cubs' list with Holmes, Itoh and Martinez; Trueblood calls him the most intriguing of the four and the unsigned starter with the clearest front-line upside. 32. 3.32 ERA since the start of 2025, but only 43 starts over the last two seasons. Struggled in San Francisco, then finished 2026 strong with Atlanta. Not expected to get a long deal. The Blue Jays also have him on their radar (Nicholson-Smith, via MLB.com).",
-    "heat": "Warm",
+    "call": "Fair deal, and the right one to miss. Itoh already took the must-have spot and $20M a year for 43 starts in two seasons is a reach.",
+    "date": "2026-11-28",
+    "detail": "Nov. 28: re-signed with Atlanta for two years, $40M (MLB.com). Was on the Cubs' list; Trueblood (Nov. 27) called him the most intriguing of the four starters linked. 32; 3.32 ERA since the start of 2025 but only 43 starts over the last two seasons. 2026: 7-10, 3.99 ERA, 137 K (MLB.com).",
+    "heat": "Cold",
     "id": 641816,
     "kind": "Free agents",
-    "name": "Tyler Mahle (free agent)"
+    "name": "Tyler Mahle (signed, Braves: 2 yr, $40M)"
    },
    {
     "call": "Fine to lose a lefty coming off injury at three years. But it's the second starter this week the Cubs lost over year three. That line needs to bend for Itoh.",
@@ -917,9 +925,9 @@
     "name": "Michael King (free agent)"
    },
    {
-    "call": "Gone, and the four finalists confirm it. Asking for more than Sato at 32 settles it. Take the comp pick and don't look back.",
-    "date": "2026-11-27",
-    "detail": "Nov. 27: Japan's Sanspo reports his market is down to four finalists: the Padres, Blue Jays, Phillies and Mariners (via Bolavip). He wants to top Sato's six-year, $120M guarantee, likely on four or five years at a higher AAV. The Yankees are reportedly waiting on Cody Bellinger before deciding whether to jump in. Bleacher Nation (Nov. 28): the Cubs won't re-sign him. Nov. 26: his agency told suitors he wants more than Sato's $120M (Jon Heyman, NY Post, via MLB Trade Rumors). MLBTR projected four years, $105M. Rejected the Cubs' $23.15M QO, so the Cubs get a pick after the fourth round when he signs. 2026: .270, 26 HR, .841 OPS, 131 OPS+, 5.1 bWAR, +14 DRS in right.",
+    "call": "Gone, and San Diego is the favorite. Asking for more than Sato at 32 settles it. Take the comp pick and don't look back.",
+    "date": "2026-11-28",
+    "detail": "Nov. 28: multiple industry sources told Ben Nicholson-Smith (Sportsnet) they view the Padres as the frontrunners; Toronto's Chisholm and Morejon deals suggest the Jays aren't leading (via MLB.com). Nov. 27: Japan's Sanspo reports his market is down to four finalists: the Padres, Blue Jays, Phillies and Mariners (via Bolavip). He wants to top Sato's six-year, $120M guarantee, likely on four or five years at a higher AAV. The Yankees are reportedly waiting on Cody Bellinger before deciding whether to jump in. Bleacher Nation (Nov. 28): the Cubs won't re-sign him. Nov. 26: his agency told suitors he wants more than Sato's $120M (Jon Heyman, NY Post, via MLB Trade Rumors). MLBTR projected four years, $105M. Rejected the Cubs' $23.15M QO, so the Cubs get a pick after the fourth round when he signs. 2026: .270, 26 HR, .841 OPS, 131 OPS+, 5.1 bWAR, +14 DRS in right.",
     "heat": "Hot",
     "id": 673548,
     "kind": "Free agents",
@@ -1308,7 +1316,7 @@
     "value": "Dec. 1"
    }
   ],
-  "summary": "Itoh agreed Friday night, pending a physical (Murray, FanSided; Feinsand, MLB.com); terms still not out. Yarbrough came in at $2.5M for 2027 with a $3.5M option (Sherman). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are official. Suzuki's market is down to four teams, none of them the Cubs. The call: good winter so far, but pay Kelly the third year before Tuesday night. Amaya and Bart is not a contender's catching pair."
+  "summary": "Quiet Saturday for the Cubs: Itoh is still pending a physical with terms unreported, and Yarbrough is $2.5M plus a 2028 option. The market around them moved: Martinez to the White Sox, Mahle and Dubón to Atlanta, Morejon to Toronto at a record $115M for a reliever. The Padres are the Suzuki frontrunner. The call: the rotation is set enough. Pay Kelly the third year before Tuesday night."
  },
- "updatedAt": "2026-11-28T09:43-05:00"
+ "updatedAt": "2026-11-28T22:55-05:00"
 }

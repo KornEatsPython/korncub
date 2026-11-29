@@ -47,23 +47,6 @@
    "take": "Rea threw 137 innings (19 starts) with a 4.34 ERA, 4.80 FIP and 9.2% K-BB rate. At 36 next season, a $7.5M option for depth only makes sense after two real starters are signed.",
    "verdict": "A bottom-15% strikeout arm. Don't bring him back."
   },
-  "607259": {
-   "contract": "Free agent",
-   "minus": [
-    "Turns 37 during the 2027 season",
-    "Market includes Toronto and San Diego"
-   ],
-   "name": "Nick Martinez",
-   "plus": [
-    "180 innings in 2026",
-    "4.9 fWAR across 2025-26",
-    "Postseason starter"
-   ],
-   "role": "SP",
-   "status": "Free agent · Padres considering him (Heyman, Nov. 26); less needed after Itoh",
-   "take": "Martinez threw 180 innings for the pennant-winning Rays and started Game 1 of the World Series. MLB.com has him at 4.9 fWAR across 2025-26. He's 36, so the term is the whole question. The Cubs have him on their list, Toronto does too, and San Diego is considering him behind King. One year is a good deal. Two is the limit.",
-   "verdict": "A durable 36-year-old for one year, two at most. A floor, not a No. 2."
-  },
   "608324": {
    "contract": "5 years, $175M (2026-30)",
    "minus": [
@@ -133,24 +116,6 @@
    "status": "Free agent",
    "take": "Signed to a minor-league contract in February, Conforto put up a 118 OPS+ with 15 homers in 314 plate appearances, nearly all of them against right-handers (12 PA vs. lefties). He turns 34 in March. Cheap platoon bat, not an answer.",
    "verdict": "A minor-league deal that paid off. A platoon DH, nothing more."
-  },
-  "641816": {
-   "contract": "Free agent; not expected to get a long deal (Trueblood)",
-   "minus": [
-    "43 starts in two seasons",
-    "Injury history on a staff already full of it",
-    "Struggled in San Francisco"
-   ],
-   "name": "Tyler Mahle",
-   "plus": [
-    "3.32 ERA since 2025",
-    "Short-deal market",
-    "Strong finish with Atlanta"
-   ],
-   "role": "SP",
-   "status": "Free agent · on the Cubs' list (Trueblood, Nov. 27); a bonus now that Itoh is done",
-   "take": "Mahle has a 3.32 ERA since the start of 2025 but only 43 starts over those two seasons, which by his standards counts as healthy. He struggled in San Francisco and then pitched very well for Atlanta down the stretch. Trueblood calls him the unsigned starter with the clearest front-line upside. The catch is obvious: the Cubs already carry Steele, Brown and Horton on the injury list. A short deal limits the damage.",
-   "verdict": "The best upside left. Two years, as the fifth starter, now that Itoh is in."
   },
   "642232": {
    "contract": "1 year, $2.5M for 2027; $3.5M option for 2028 (Sherman, NY Post)",
@@ -387,7 +352,7 @@
     ".966 OPS vs. lefties"
    ],
    "role": "RF",
-   "status": "Free agent · down to four finalists: Padres, Blue Jays, Phillies, Mariners (Sanspo)",
+   "status": "Free agent · Padres seen as frontrunners (Nicholson-Smith, Nov. 28)",
    "take": "Suzuki posted a 131 OPS+ and a career-best 5.1 bWAR, plus +7 fielding run value in right. The bat ran a little hot (.366 wOBA, .339 xwOBA), and his hard-hit rate fell 10 points. Petriello (MLB.com, Nov. 21) still rates him the better four-year bet than Arozarena on bat speed and chase. MLBTR projects four years, $105M, and the Padres may be the favorite. The Cubs aren't spending there.",
    "verdict": "Gone. Sato took his spot, and the four finalists don't include the Cubs."
   },
@@ -597,5 +562,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-11-28T09:43-05:00"
+ "updatedAt": "2026-11-28T22:55-05:00"
 }

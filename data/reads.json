@@ -19,12 +19,12 @@
    "verdict": "Must read"
   },
   {
-   "source": "MLB.com",
    "author": "Casey Drottar",
    "date": "2026-11-27",
+   "source": "MLB.com",
+   "take": "Drottar argues Shaw's crash course in the outfield (+2 OAA, +3 DRS in 34 games, mostly in right) makes him the front-runner for the corner Sato doesn't take, and Hoyer and Dustin Kelly are on record leaning on him. The glove part holds up. The piece skips the bat: a .640 OPS against righties and a .353 xSLG don't belong in an everyday contender's corner spot.",
    "title": "Shaw's '26 outfield trial may open path back to Cubs' starting lineup",
    "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027",
-   "take": "Drottar argues Shaw's crash course in the outfield (+2 OAA, +3 DRS in 34 games, mostly in right) makes him the front-runner for the corner Sato doesn't take, and Hoyer and Dustin Kelly are on record leaning on him. The glove part holds up. The piece skips the bat: a .640 OPS against righties and a .353 xSLG don't belong in an everyday contender's corner spot.",
    "verdict": "Half right"
   },
   {
@@ -287,6 +287,11 @@
       "note": "Fair price for the best lefty left. Itoh followed, so the second-starter condition is met. A B+ that can rise if Rogers repeats his last 20 starts."
      },
      {
+      "grade": "B",
+      "name": "Passing on Martinez (2 yr, $44M) and Mahle (2 yr, $40M)",
+      "note": "Both signed Saturday. With Itoh done, $40M-plus for a 36-year-old or a starter who made 43 starts in two years would have been overpaying for a fifth spot."
+     },
+     {
       "grade": "D",
       "name": "Losing Taira to Toronto (5 yr, $80M)",
       "note": "The priority target from day one, at a fair price with no picks attached. Toronto got him."
@@ -481,6 +486,10 @@
  },
  "sources": [
   {
+   "title": "MLB.com: Hot Stove rumors, Nov. 28",
+   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
+  },
+  {
    "title": "MLB.com: Shaw's outfield trial may open path back to Cubs' lineup",
    "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027"
   },
@@ -537,5 +546,5 @@
    "url": "https://www.nbcsports.com/mlb/news/cubs-agree-to-six-year-deal-with-japanese-slugger-teruaki-sato-where-he-fits-in-chicagos-2027-lineup"
   }
  ],
- "updatedAt": "2026-11-28T09:43-05:00"
+ "updatedAt": "2026-11-28T22:55-05:00"
 }
