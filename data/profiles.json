@@ -28,7 +28,7 @@
     "Barrel rate allowed in the 93rd percentile"
    ],
    "role": "SP",
-   "status": "Free agent · wants 3 yr, $50M+; Cubs reluctant on the third year, and Itoh filled the spot",
+   "status": "Free agent · still available Nov. 29 (MLB.com) · wants 3 yr, $50M+; Cubs reluctant on the third year",
    "take": "The Cubs sent Jefferson Rojas to get Holmes. He opened with a 1.55 ERA over his first five starts, then posted an 8.24 ERA over his last four and didn't pitch in the postseason. As a Cub: 4.25 ERA, 16.2% strikeouts, 11.8% walks. Hawkins told Sharma the Cubs would like to re-sign him; MLBTR predicted three years, $45M; Trueblood says he wants three years and more than $50M, and the Cubs balk at the third year because his stuff and command slipped late. One year as a swingman, or let him go.",
    "verdict": "Cost a top prospect, collapsed in September, then walked."
   },
@@ -79,7 +79,7 @@
     "1.9 bWAR"
    ],
    "role": "C",
-   "status": "Free agent; Cubs interested but unlikely to go three years (Trueblood, Nov. 25). Last open box before the lockout.",
+   "status": "Free agent; still unsigned Nov. 29 night (CBS). Cubs reluctant to go three years (Trueblood, Nov. 25). Last open box before the lockout.",
    "take": "Kelly gave the Cubs a .254/.335/.402 line with 27 homers over two years on an $11.5M deal, and a 97 OPS+ with 1.9 bWAR in 2026. With Jeffers back in Minnesota and Stephenson back in Cincinnati, he's the last starting catcher on the market, and a rival exec says three years is out there. The Cubs won't go there. Without him, catcher is the weakest spot in the lineup.",
    "verdict": "Give him the third year. There's nobody else."
   },
@@ -134,24 +134,6 @@
    "status": "Agreed Nov. 27 · 1 yr, $2.5M + 2028 option (Murray; Sherman)",
    "take": "Yarbrough gave the Yankees a 3.69 ERA over 63 1/3 innings in 38 games in 2026, with 49 strikeouts and 23 walks and two starts. He's 34 and has never been a strikeout pitcher. What he is: a lefty who can cover three innings, take a spot start and soak up the innings that a rotation full of rehabbing arms will leave behind.",
    "verdict": "Right buy at the right price. The long man and sixth starter, not the fifth."
-  },
-  "650633": {
-   "contract": "Free agent; declined his player option Oct. 29, leaving $58M over two years for a $5M buyout. No draft-pick compensation.",
-   "minus": [
-    "21.0% strikeout rate",
-    "9.2% walk rate",
-    "Entering his age-32 season"
-   ],
-   "name": "Michael King",
-   "plus": [
-    "185 innings in 32 starts",
-    "3.21 ERA, 4.3 bWAR",
-    "No qualifying offer attached"
-   ],
-   "role": "SP",
-   "status": "Free agent · Padres 'most focused' on him (Heyman, Nov. 26); Cubs linked",
-   "take": "King threw 185 innings over 32 starts with a 3.21 ERA and 4.3 bWAR, then shut out the Cubs for seven one-hit innings in the Wild Card Series. The Cubs chased him last winter, and Morosi now calls King-Cubs a pairing 'many of us have forecasted.' The catch is the strikeouts: 21.0% K and 9.2% BB with a near-average FIP. Sign him, but not as the only starter.",
-   "verdict": "The best arm left and the right second starter on four years. Not five."
   },
   "657006": {
    "contract": null,
@@ -337,25 +319,6 @@
    "take": "Rogers rebuilt himself in Baltimore: a 3.16 ERA over 279 1/3 innings and 48 starts since 2025, with a 23.2% strikeout rate and a 6.1% walk rate. The 2026 line (4.03 ERA) hides a 6.84 ERA through May and a 2.90 ERA with a 2.89 FIP over his last 20 starts. The fastball is back to 93.8 mph and hitters are at .204 against it. He's 29 and just made 30 starts for the first time. At $24M a year he's priced like a No. 2, which is what he is. The Cubs need him to pitch like a No. 1 until someone else arrives.",
    "verdict": "The No. 1 starter, for now. A fair price for the best lefty left."
   },
-  "673548": {
-   "contract": "Free agent; rejected the $23.15M qualifying offer Nov. 17. MLBTR projects four years, $105M. The Padres met him Nov. 16 and may be the favorite (Passan). Comp pick after the fourth round if he signs elsewhere.",
-   "minus": [
-    "wOBA 27 points over xwOBA",
-    "Hard-hit rate fell 10 points, a top-five drop in MLB",
-    ".763 OPS on the road"
-   ],
-   "name": "Seiya Suzuki",
-   "plus": [
-    "131 OPS+, 26 HR, .841 OPS, career-high 81 walks",
-    "+7 fielding run value, Gold Glove finalist",
-    "63rd-percentile bat speed, 89th-percentile chase rate (Statcast, via Petriello)",
-    ".966 OPS vs. lefties"
-   ],
-   "role": "RF",
-   "status": "Free agent · Padres after him, Yankees late entrants; not returning (Jesse Rogers, ESPN, Nov. 28)",
-   "take": "Suzuki posted a 131 OPS+ and a career-best 5.1 bWAR, plus +7 fielding run value in right. The bat ran a little hot (.366 wOBA, .339 xwOBA), and his hard-hit rate fell 10 points. Petriello (MLB.com, Nov. 21) still rates him the better four-year bet than Arozarena on bat speed and chase. MLBTR projects four years, $105M, and the Padres may be the favorite. The Cubs aren't spending there.",
-   "verdict": "Gone. Sato took his spot, and the four finalists don't include the Cubs."
-  },
   "676962": {
    "contract": "First-time arbitration (Super Two), projected $1.3M (Swartz). Controlled through 2030.",
    "minus": [
@@ -441,23 +404,6 @@
    "status": "Under team control",
    "take": "Busch walked 92 times and got on base at .352, but a .242 average and .393 slugging made for a 106 OPS+, a step back for a first baseman. His xwOBA (.330) matched his wOBA (.333), so this is who he was. First base was also the only position where the Cubs had negative DRS (-2). He's a fine regular. He isn't the middle-of-the-order bat they need if Suzuki leaves.",
    "verdict": "Patient, solid, and stuck in neutral."
-  },
-  "684007": {
-   "contract": "Free agent (not QO-eligible)",
-   "minus": [
-    "35 HR allowed",
-    "Fastball velo in the 10th percentile"
-   ],
-   "name": "Shota Imanaga",
-   "plus": [
-    "32 starts, 174 1/3 IP",
-    "Walk rate in the 95th percentile",
-    "Splitter: 41.4% whiff rate"
-   ],
-   "role": "SP",
-   "status": "Free agent · Jesse Rogers (ESPN) thinks the Cubs have 'shut the door'",
-   "take": "Imanaga made all 32 starts with a 3.77 ERA (112 ERA+) and a 5.2% walk rate. His FIP (4.47) is ugly because he allowed 35 homers, but his xFIP (3.74) and 95th-percentile walk rate say the skills held. The fastball sits 91.6 mph (10th percentile), so the homers aren't a fluke either. On a two- or three-year deal, he's the most reliable starter they can bring back.",
-   "verdict": "Re-sign him at the right price. He's better than his FIP."
   },
   "689196": {
    "contract": null,
@@ -562,5 +508,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-11-29T10:05-05:00"
+ "updatedAt": "2026-11-29T22:55-05:00"
 }

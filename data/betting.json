@@ -4,10 +4,10 @@
   "items": [
    {
     "call": "Pass",
-    "implied": "3.8%",
+    "implied": "5.0%",
     "market": "Cubs to win 2027 World Series",
-    "note": "Itoh fills the second rotation spot, and the price was set before he signed. Still a pass at 25-1: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad. A catcher upgrade by Tuesday would make it closer.",
-    "odds": "+2500"
+    "note": "FOX Sports' odds page had the Cubs at +1900 Sunday, shorter than DraftKings' +2500 on Nov. 25. That move came after Itoh, and it doesn't yet reflect Suzuki leaving or San Diego loading up. Pass: the rotation behind Rogers and Itoh is still Cabrera, Steele and Assad.",
+    "odds": "+1900"
    },
    {
     "call": "Pass",
@@ -31,7 +31,7 @@
     "odds": "+5000"
    }
   ],
-  "note": "No fresh 2027 board found Sunday morning. DraftKings had the Cubs at +2500 on Nov. 25 (CBS Sports), after +2200 on Nov. 22 (FOX Sports), both before Itoh and Yarbrough. Suzuki leaving is already priced in. Expect the Cubs to tick shorter, not much.",
+  "note": "Cubs +1900 on FOX Sports' odds page Sunday, Nov. 29. The rest of the board is DraftKings from Nov. 25 (CBS Sports). The Padres added Suzuki, King, Abreu and Bieber Sunday night; expect them to get shorter and the Cubs to stall.",
   "status": "Posted"
  },
  "market": null,
@@ -39,6 +39,10 @@
  "pass": "No Cubs game until the spring opener on Feb. 19. No daily pick in the offseason.",
  "props": [],
  "sources": [
+  {
+   "title": "FOX Sports: Chicago Cubs odds (Nov. 29)",
+   "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
+  },
   {
    "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 25)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds/"
@@ -68,5 +72,5 @@
    "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract"
   }
  ],
- "updatedAt": "2026-11-29T10:05-05:00"
+ "updatedAt": "2026-11-29T22:55-05:00"
 }

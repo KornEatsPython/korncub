@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T09:40-05:00",
+ "updatedAt": "2026-11-29T22:40-05:00",
  "date": "2026-11-29",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,56 +8,68 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "No games until spring, but the market won't sit still: the Mets locked up Carson Benge for $130M and the final pre-lockout sprint is two days from the buzzer.",
+ "headline": "San Diego went shopping on Sunday night: Suzuki, King, Abreu, Bieber and France in about an hour, with the lockout two days away.",
  "news": [
   {
-   "title": "Mets extend Carson Benge: 8 years, $130M",
-   "source": "MLB Trade Rumors",
+   "title": "Padres sign Suzuki (5 yr, $110M) and re-sign King (4 yr, $108M)",
+   "source": "CBS Sports",
    "date": "2026-11-29",
-   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html",
-   "note": "The 23-year-old right fielder hit 20 homers with 22 steals and a 118 wRC+ as a rookie. The deal carries a $26M option for 2035, so Soto, Ewing and Benge are set to stay together through at least 2034."
+   "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
+   "note": "King's deal has an opt-out after two years. San Diego also added reliever Bryan Abreu on three years and $37.5M, and Suzuki lets Tatis move to the infield."
   },
   {
-   "title": "Red Sox at Mariners will open the 2027 season on March 24",
-   "source": "MLB Trade Rumors",
+   "title": "Padres keep going: Bieber, France and Abreu",
+   "source": "MLB.com",
    "date": "2026-11-29",
-   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html",
-   "note": "Chris Cotillo was among those to report the date. It all depends on a CBA: the current one expires Dec. 1 and Manfred says MLB 'will not compromise' on a cap and floor."
+   "url": "https://www.mlb.com/padres/news/seiya-suzuki-padres-free-agent-contract",
+   "note": "Jeff Passan reported Shane Bieber is joining the rotation, and Ty France is back. The Padres had made only two small moves before Sunday night."
   },
   {
-   "title": "Montas to the Reds, Canning to the Cardinals, Sosa to the Twins",
-   "source": "MLB Data Warehouse",
+   "title": "Yankees land Luis Arraez: 3 years, $45M",
+   "source": "CBS Sports",
    "date": "2026-11-29",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/",
-   "note": "Montas gets $5M plus $4.5M in incentives after missing 2026 to Tommy John (Heyman). Canning takes one year, $3.25M for the St. Louis bullpen, and Sosa gets two years, $17.5M with an opt-out (Passan)."
+   "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/",
+   "note": "After missing on several targets, New York gets its second baseman. Arraez's move likely shifts Anthony Volpe or George Lombard Jr. around the infield."
   },
   {
-   "title": "Yankees jump into the Suzuki chase; Padres still the favorite",
-   "source": "On Tap Sports Net",
+   "title": "Rangers get on the board with Imanaga (3 yr, $51M), Raley and Mullins",
+   "source": "MLB.com",
    "date": "2026-11-29",
-   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/",
-   "note": "ESPN's Jesse Rogers says the Padres are after Suzuki and the Yankees are late entrants. Suzuki wants more than Sato's $120M."
+   "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
+   "note": "The first major-league free-agent deal by any AL West team this winter. Texas also added outfielders Luke Raley (one year, per Heyman) and Cedric Mullins."
   },
   {
-   "title": "Morejon's record $115M includes a $15M signing bonus",
-   "source": "MLB Data Warehouse",
+   "title": "Lockout looms: the CBA expires Tuesday at 11:59 p.m. ET",
+   "source": "Chicago Sun-Times",
    "date": "2026-11-29",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/",
-   "note": "Toronto's five-year deal for the 27-year-old lefty tops Edwin Díaz's reliever record. The Yankees offered about $100M (Heyman)."
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-pitching-trevor-rogers-teruaki-sato-salary-cap",
+   "note": "Owners are expected to lock out the players, freezing signings and trades. The salary cap is the fight, and both sides are treating this round as higher stakes than 2021-22's 99-day lockout."
   }
  ],
  "sources": [
   {
-   "title": "MLB Trade Rumors: The Opener, Nov. 29",
-   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
+   "title": "CBS Sports: Padres sign Suzuki (5 yr, $110M) and re-sign King (4 yr, $108M)",
+   "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
   },
   {
-   "title": "MLB Data Warehouse: News Feed, Nov. 29",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/"
+   "title": "MLB.com: Padres keep going: Bieber, France and Abreu",
+   "url": "https://www.mlb.com/padres/news/seiya-suzuki-padres-free-agent-contract"
   },
   {
-   "title": "On Tap Sports Net: Suzuki market, Padres lead, Yankees enter (Marchese, Nov. 29)",
-   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/"
+   "title": "CBS Sports: Yankees land Luis Arraez: 3 years, $45M",
+   "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/"
+  },
+  {
+   "title": "MLB.com: Rangers get on the board with Imanaga (3 yr, $51M), Raley and Mullins",
+   "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract"
+  },
+  {
+   "title": "Chicago Sun-Times: Lockout looms: the CBA expires Tuesday at 11:59 p.m. ET",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-pitching-trevor-rogers-teruaki-sato-salary-cap"
+  },
+  {
+   "title": "CBS Sports: MLB rumors live, Nov. 29",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live"
   }
  ]
 }

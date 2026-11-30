@@ -1,31 +1,22 @@
 {
  "articles": [
   {
-   "source": "On Tap Sports Net",
-   "author": "Tony Marchese",
-   "date": "2026-11-29",
-   "title": "Seiya Suzuki Market: Padres Lead, Yankees Enter as Cubs Reunion Fades",
-   "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/",
-   "take": "A roundup built on Jesse Rogers' 'No. Pads after him' reply and the Sportsnet frontrunner report. Useful as a one-stop timeline of who's in, and it's right that the Cubs are out. It adds no new reporting, and it never asks whether letting him go was smart.",
-   "verdict": "Half right"
-  },
-  {
-   "source": "Bleed Cubbie Blue (via Yahoo)",
-   "author": "Jeff Brown",
-   "date": "2026-11-29",
-   "title": "Chicago Cubs news — Itoh, Yarbrough, MLB lockout",
-   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-itoh-yarbrough-130000327.html",
-   "take": "A Sunday wrap of the Black Friday adds and the coming lockout. It strings together who reported what on Itoh and Yarbrough and stops there. No numbers on the deals and no case made on catcher, which is the only question left before Tuesday.",
-   "verdict": "Soft"
-  },
-  {
-   "author": "Vinnie Duber",
-   "date": "2026-11-27",
    "source": "Chicago Sun-Times",
-   "take": "Duber's case for Itoh is the walk rate: 34 walks in 172 2/3 innings, a total only two MLB pitchers with 170 innings beat, and 29 in 196 2/3 the year before. That holds up. He also frames the deal as the end of the 'big market, small spending' line, which is fair for the money but skips the four starters the Cubs lost over term this week. Good news write-up, light on the risk: the WBC beating and the dip in velocity aren't in it.",
-   "title": "Cubs' pitching staff gets another free-agent boost with reported deal for Japanese righty Hiromi Itoh",
-   "url": "https://chicago.suntimes.com/cubs/2026/11/27/cubs-hiromi-itoh-mlb-offseason-free-agency-trade-rumors-pitching-staff-starting-rotation-jed-hoyer",
+   "author": "Vinnie Duber",
+   "date": "2026-11-29",
+   "title": "Free-agent outfielder Seiya Suzuki joins up with Padres, giving Cubs big hole to fill in middle of lineup",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres",
+   "take": "Duber frames it right: Sato is now the replacement, not an addition, and the 128 OPS+ over five years is the bar. He lands the context too, that the Padres are the team that swept the Cubs. What it doesn't do is ask whether five years was a price the Cubs should have matched. It wasn't, and saying so would have made this stronger.",
    "verdict": "Strong"
+  },
+  {
+   "source": "Cubbies Crib",
+   "author": "Ryan O'Rourke",
+   "date": "2026-11-29",
+   "title": "Cubs' rotation overhaul shouldn't end with Trevor Rogers and Hiromi Itoh",
+   "url": "https://cubbiescrib.com/cubs-projected-rotation-shows-why-they-can-t-stop-at-trevor-rogers",
+   "take": "Walks the rotation spot by spot and concludes there's at least one more arm to buy. Right conclusion, and the Cabrera and Steele sections are honest about the risk. It undersells Itoh as a 'back-end' starter; a 4.7% walk rate over 170-plus innings is a No. 3. And it was written before King and Imanaga came off the board, which makes its shopping list shorter by the hour.",
+   "verdict": "Half right"
   },
   {
    "author": "Matthew Trueblood",
@@ -49,62 +40,63 @@
    "author": "Mark Polishuk",
    "date": "2026-11-26",
    "source": "MLB Trade Rumors",
-   "take": "Relays Heyman's report that Suzuki wants to top Sato's guarantee and runs the AAV math on four and five years. The case that his five steady seasons justify it holds up; a 128 career wRC+ and +14 DRS is real. It lightly sidesteps the hard-hit drop Petriello flagged. For the Cubs it's simple: the comp pick is coming.",
+   "take": "Relays Heyman's report that Suzuki wanted to top Sato's $120M guarantee and runs the AAV math on four and five years. He got five years and $110M from San Diego Sunday, so the ask was close but not quite there. The case that five steady seasons justified it holds up; it lightly sidesteps the hard-hit drop Petriello flagged.",
    "title": "Seiya Suzuki Reportedly Asking For More Than $120MM",
    "url": "https://www.mlbtraderumors.com/2026/11/seiya-suzuki-reportedly-asking-for-more-than-120mm.html",
    "verdict": "Strong"
   }
  ],
  "column": {
+  "title": "Suzuki is a Padre. Now prove Sato was the plan.",
+  "date": "2026-11-29",
+  "dek": "The Cubs were right not to pay a 32-year-old for five more years. They were wrong to think that ends the conversation. San Diego took their right fielder and the starter they wanted in the same hour.",
   "body": [
    {
-    "h": "The miss streak ends",
+    "h": "Gone, and to them",
     "p": [
-     "This morning the column on this page said the Cubs' rule on contract length was costing them a rotation. Four starters they bid on (Griffin, Gausman, Peterson, Sandoval) signed somewhere else between Tuesday and Thursday. By Friday night the fifth one said yes. Robert Murray of FanSided broke it, Mark Feinsand of MLB.com confirmed it, and Hiromi Itoh is a Cub.",
-     "The terms aren't out. What we know is that Itoh had multiple three-year offers as of Wednesday (Trueblood, North Side Baseball). So unless he took less to come to Chicago, the Cubs went to three years. If they did, good. That's the line this page said they couldn't hold for a 29-year-old with this profile, and they didn't."
+     "At 9:10 p.m. Eastern on Sunday, Ken Rosenthal posted that Seiya Suzuki had agreed with the Padres. Fourteen minutes later Jon Heyman had the number: five years, $110 million. Mark Feinsand confirmed it for MLB.com. Minutes earlier, the same Padres had brought back Michael King on four years and $108 million with an opt-out after year two.",
+     "That's the team that swept the Cubs out of the Wild Card round in two games at Petco. It just took the Cubs' best right-handed hitter and the best starter the Cubs were linked to, on the same night, two days before the sport shuts down."
     ]
    },
    {
-    "h": "What they bought",
+    "h": "The price was right to refuse",
     "p": [
-     "Itoh is not a mystery box. He has thrown just over 1,000 innings for Nippon-Ham since 2021 with a 2.92 ERA and 902 strikeouts (MLB.com). His 2025 won the Sawamura Award: 2.52 ERA, 195 strikeouts and 29 walks in 196 2/3 innings. Nobody in the majors pitched that many innings and walked that few people last year.",
-     "2026 was a step back, and it's worth being honest about how big. A 3.18 ERA over 172 2/3 innings, 159 strikeouts, 34 walks. That's a 4.7% walk rate. The Sun-Times notes that only two MLB pitchers with 170-plus innings walked fewer than 34 this year. The strikeouts dipped, the ERA rose by two-thirds of a run, and the fastball lost about a tick, from roughly 93 to 92 (Bleed Cubbie Blue).",
-     "The shape is a strike-thrower with ten-plus grips and shapes, a deep enough mix to survive without velocity, and a track record of taking the ball. Six seasons over 150 innings. More than 170 in each of the last three. On a staff where Horton, Steele, Brown and Hodge all spent 2026 rehabbing something, durability is half the job description."
+     "Start with what the Cubs got right. Five years for Suzuki runs through his age-36 season at $22 million a year. The Cubs already spent their corner-outfield money last Tuesday: Teruaki Sato, six years and $120 million, $20 million a year, starting at 27. Paying both would have been paying twice for one spot.",
+     "And Suzuki's 2026 wasn't spotless underneath. He hit .270/.368/.473 with 26 homers, a career-high 81 walks and 5.1 bWAR. He also posted career lows in average exit velocity (88.6 mph) and hard-hit rate (38.9%), per MLB.com. Those are still around league average. They are also the first numbers that slip when a hitter starts to age. The walks will last. The thump is the part you'd be paying for in years four and five, and it's the part already leaking.",
+     "The qualifying offer did its job too, just not much of one. Because the Cubs paid the tax in 2026, they get a pick after the fourth round (CBS). San Diego gives up its second- and fifth-highest picks. That's the system, and the Cubs knew it when they made the offer."
     ]
    },
    {
-    "h": "What could go wrong",
+    "h": "The hole is still real",
     "p": [
-     "Three things. First, size and speed. He's 5-foot-9 and sits low 90s. He can't afford to lose movement, and the MLB ball is slicker than the NPB ball. Some teams worried about exactly that (Trueblood, Nov. 25). Pitchers who live on shape sometimes lose a half-grade on everything when they cross the Pacific.",
-     "Second, March. He got hit in the WBC: five runs in four innings, including the three-run homer from Wilyer Abreu that knocked Japan out. One outing against a loaded lineup isn't a verdict, but it's the only look anyone has of him against big-league hitters in a big spot, and it went badly.",
-     "Third, the trend. The 2025 Itoh is a No. 2. The 2026 Itoh, with slightly less velocity and fewer strikeouts, is a No. 3. Pay him like a No. 3 and you're fine. The fair range is somewhere between MLBTR's two years, $20M and what three bidders were offering. Anything that lands near $15M a year over three years is a good deal. North of $20M a year and it's a reach on the 2025 version."
+     "Here's what the front office doesn't get to skip. Suzuki posted a 128 OPS+ over five years in Chicago, and in 2026 he was the second-best hitter on the team behind a unanimous MVP (Sun-Times). He turned into a Gold Glove finalist in right. He went 12-5 on ABS challenges. He was the one Cub who reached base three times in San Diego while everyone else went cold.",
+     "Replace that with what? Sato hit .306/.383/.609 with 39 homers in the Central League and struck out about 27% of the time over the last two years (RotoWire, via FOX). He's never played a full season in the outfield. He's the right bet. He's also a bet, and as of tonight there's no fallback behind him.",
+     "Look at the rest of the 2027 lineup's open boxes. Left field is Matt Shaw, who has a .640 OPS against right-handers, or Pedro Ramírez, whose expected numbers say his 2026 was lucky. DH is open. Ian Happ and Michael Conforto are free agents. Carson Kelly is a free agent. The offense that led baseball in runs has lost four regulars and added one."
     ]
    },
    {
-    "h": "The rotation now",
+    "h": "The King problem",
     "p": [
-     "Rogers, Itoh, Cabrera, Steele, Assad. Write it down and you can see both the improvement and the problem. The top two are real. The next three are a 5.96 ERA that Hawkins won't promise a spot, a lefty with no MLB start since April 2025, and a swingman whose 3.63 ERA came with a 4.92 FIP. Brown is back around midseason. Horton is the second half at the earliest.",
-     "So the Cubs still need one more arm before Opening Day. They don't need it before Tuesday. The rotation tier that's left (Mahle, Martinez, Holmes) is a bonus now, not a requirement. Mahle on two years would be the best version of that. Holmes at three years and $50M-plus is still a pass, and now it's an easy one. An hour after Itoh, they also agreed with Ryan Yarbrough on one year (Murray): a 34-year-old lefty swingman with a 3.69 ERA in 63 1/3 innings for the Yankees. That's the right kind of depth. The fifth starter can wait for whatever shakes loose after the lockout. Last-minute bargains always show up in March."
+     "Suzuki leaving was priced in. King going back to San Diego is the part that should sting. He threw 185 innings over 32 starts with a 3.21 ERA and 4.3 bWAR, and the opt-out after two years means the Padres effectively bought a two-year deal with a four-year safety net for him. That's the shape of contract the Cubs have spent all month saying they want.",
+     "Instead the Cubs' rotation reads Trevor Rogers, Hiromi Itoh, Edward Cabrera, Justin Steele, and Javier Assad or Ryan Yarbrough. Cabrera ran a 5.96 ERA. Steele hasn't made an MLB start since April 2025. Assad's 4.92 FIP says the defense saved him. Buster Olney says the Cubs are still looking for rotation help. They should be. They also just watched the best remaining option sign elsewhere while they looked.",
+     "Shota Imanaga going to Texas for three years and $51 million is a different story, and the Cubs were right on that one. He's 33, he gave up 35 homers, and Hoyer has said out loud he wants pitchers who keep the ball in the park."
     ]
    },
    {
-    "h": "Pay Kelly",
+    "h": "Forty-eight hours",
     "p": [
-     "The real unfinished business is behind the plate. Right now the catching pair is Miguel Amaya, whose 98 OPS+ leaned on a .315 BABIP, and Joey Bart, an 82 OPS+ waiver claim. Carson Kelly is unsigned. The Cubs like him and won't give a catcher three years (Trueblood). Jeffers took the Twins' qualifying offer. Stephenson went back to Cincinnati for three years. Henry Davis just got traded to Arizona. There is no fourth option.",
-     "The Itoh deal is the proof of concept. When the Cubs pay the third year to the right player, they get the player. Kelly is 32, coming off 1.9 bWAR, and was eighth of 77 catchers in ABS challenge success. The third year of a two-catcher platoon deal is a few million dollars of dead money in 2029. Losing him costs wins in 2027. Do it now. After Tuesday night, nobody can sign anybody."
+     "The list for Tuesday is short and it hasn't changed. Pay Kelly the third year. The Cubs' no-three-years-for-a-catcher rule already cost them Tyler Stephenson, and there is no third option on this market. Then sign one more arm on one year: Clay Holmes on a short deal, or a healthy Brandon Woodruff. Not Holmes at three years and $50 million.",
+     "What they should not do is panic-buy a bat. Randy Arozarena is still out there and is looking for Suzuki-level money (Heyman). Paying a 31-year-old $100 million-plus because the other guy left is the exact mistake the Cubs just avoided. If Sato hits, the lineup is fine. If he doesn't, no Arozarena contract fixes the real problem, which is a roster with one elite hitter and a lot of maybes."
     ]
    },
    {
     "h": "The grade",
     "p": [
-     "The offseason moves up to a B. Rogers, Sato and Itoh are three real players at three fair prices, and the two biggest holes from October are filled. The four starters they lost this week still count against them. So does a front office that needed until the Friday after Thanksgiving to stop losing bids over term.",
-     "Kelly by Tuesday makes it a B+. Nothing more by Tuesday leaves it a B, with the catching spot exposed and a long lockout winter to think about it. One good yes doesn't make a policy. Say it one more time."
+     "Letting Suzuki go: B. Right decision, right price discipline, a real replacement already signed. Losing King: C-. The Cubs were linked, the deal was short in practice, and the Padres beat them to it in an hour.",
+     "The offseason stays a B. Rogers, Sato and Itoh are real players at fair prices. But tonight the NL got a little harder, and the team that did it is the one that ended the Cubs' last season. Kelly and one arm by Tuesday night, or this winter's B starts to look generous."
     ]
    }
-  ],
-  "date": "2026-11-27",
-  "dek": "After four misses in a week, the Cubs finally paid for a starter they couldn't afford to lose. The rotation is better. It isn't finished, and neither is the catching.",
-  "title": "Itoh is the right yes. Now say it again."
+  ]
  },
  "grades": {
   "groups": [
@@ -120,7 +112,7 @@
       "grade": "A-",
       "id": 673548,
       "name": "Seiya Suzuki",
-      "note": "131 OPS+, career-best 5.1 bWAR, Gold Glove finalist."
+      "note": "131 OPS+, career-best 5.1 bWAR, Gold Glove finalist. Signed with San Diego Nov. 29 (5 yr, $110M)."
      },
      {
       "grade": "A-",
@@ -203,7 +195,7 @@
       "grade": "B",
       "id": 684007,
       "name": "Shota Imanaga",
-      "note": "32 starts and a 112 ERA+. The 35 homers keep it from an A."
+      "note": "32 starts and a 112 ERA+. The 35 homers keep it from an A. Signed with Texas Nov. 29 (3 yr, $51M)."
      },
      {
       "grade": "B-",
@@ -269,6 +261,16 @@
    },
    {
     "items": [
+     {
+      "name": "Letting Suzuki walk (5 yr, $110M to San Diego)",
+      "grade": "B",
+      "note": "Right at five years through age 36, with Sato already bought as the replacement. It still leaves the 2027 lineup a 128-OPS+ bat lighter."
+     },
+     {
+      "name": "Missing King (4 yr, $108M to San Diego)",
+      "grade": "C-",
+      "note": "Linked all month. The opt-out after two years made it the shortest real No. 2 deal on the market, and the Padres closed it in one night."
+     },
      {
       "grade": "A-",
       "id": 831664,
@@ -364,7 +366,7 @@
      {
       "grade": "A",
       "name": "Suzuki qualifying offer",
-      "note": "Paid off as planned: he rejected it Tuesday, so the Cubs get a pick after the fourth round when he signs elsewhere."
+      "note": "Worked as designed: he rejected it, signed with San Diego Nov. 29, and the Cubs get a pick after the fourth round. San Diego loses its second- and fifth-highest picks (CBS)."
      },
      {
       "grade": "A-",
@@ -419,7 +421,7 @@
      {
       "grade": "B",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and Itoh fill the two biggest holes, and Yarbrough came cheap. The four starters lost over price or term this week and the unsolved catcher spot keep it from a B+. Kelly by Tuesday gets it there."
+      "note": "Rogers, Sato and Itoh fill the two biggest holes, and Yarbrough came cheap. Losing four starters over price or term, watching King go back to San Diego, and the unsolved catcher spot keep it from a B+. Kelly and one more arm by Tuesday gets it there."
      },
      {
       "grade": "C",
@@ -463,7 +465,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 29 (morning). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 29 (evening). On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -485,6 +487,38 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Chicago Sun-Times: Free-agent outfielder Seiya Suzuki joins up with Padres, giving Cubs big hole to fill in middle of lineup",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres"
+  },
+  {
+   "title": "Cubbies Crib: Cubs' rotation overhaul shouldn't end with Trevor Rogers and Hiromi Itoh",
+   "url": "https://cubbiescrib.com/cubs-projected-rotation-shows-why-they-can-t-stop-at-trevor-rogers"
+  },
+  {
+   "title": "CBS Sports: Padres revamp roster with Suzuki, King and Abreu (Axisa, Nov. 29)",
+   "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+  },
+  {
+   "title": "MLB.com: Padres land Seiya Suzuki (Ralph, Nov. 29)",
+   "url": "https://www.mlb.com/padres/news/seiya-suzuki-padres-free-agent-contract"
+  },
+  {
+   "title": "Chicago Sun-Times: Suzuki joins the Padres (Duber, Nov. 29)",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres"
+  },
+  {
+   "title": "MLB.com: Rangers adding Imanaga (Nov. 29)",
+   "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract"
+  },
+  {
+   "title": "Chicago Sun-Times: Imanaga lands with Rangers (Duber, Nov. 29)",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-shota-imanaga-mlb-offseason-free-agency-trade-rumors-texas-rangers-contract"
+  },
+  {
+   "title": "CBS Sports: MLB rumors live, Nov. 29 (Olney on Cubs rotation)",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live"
+  },
   {
    "title": "On Tap Sports Net: Suzuki market, Padres lead, Yankees enter (Marchese, Nov. 29)",
    "url": "https://ontapsportsnet.com/mlb/chicago-cubs/seiya-suzuki-market-padres-lead-cubs-reunion/"
@@ -524,35 +558,7 @@
   {
    "title": "North Side Baseball: Who's left for the Cubs to pursue",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592"
-  },
-  {
-   "title": "MLB Trade Rumors: Suzuki asking for more than $120MM",
-   "url": "https://www.mlbtraderumors.com/2026/11/seiya-suzuki-reportedly-asking-for-more-than-120mm.html"
-  },
-  {
-   "title": "North Side Baseball: Matt Shaw to the Yankees? How Cubs Could Pursue a Controllable Starter in a Surprise Trade",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/matt-shaw-to-the-yankees-how-cubs-could-pursue-a-controllable-starter-in-a-surprise-trade-r3589"
-  },
-  {
-   "title": "Cubbies Crib: 3 new targets Cubs should pursue, 2 they should avoid after $240 million spending spree",
-   "url": "https://cubbiescrib.com/3-new-targets-cubs-should-pursue-2-they-should-avoid-after-240-million-spending-spree"
-  },
-  {
-   "title": "North Side Baseball: Cubs Working to Add One More Starter, Address Catching Corps Before Lockout Hits",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-working-to-add-one-more-starter-address-catching-corps-before-lockout-hits-r3588"
-  },
-  {
-   "title": "FanGraphs: Cubs Sign Trevor Rogers, Still Need About Six Other Pitchers Like Him",
-   "url": "https://blogs.fangraphs.com/cubs-sign-trevor-rogers-still-need-about-six-other-pitchers-like-him/"
-  },
-  {
-   "title": "MLB.com: Looking at Cubs' roster needs after Sato, Rogers deals",
-   "url": "https://www.mlb.com/news/cubs-2027-roster-after-deals-with-teruaki-sato-trevor-rogers"
-  },
-  {
-   "title": "NBC Sports: Cubs agree to six-year deal with Japanese slugger Teruaki Sato: Where he fits in Chicago's 2027 lineup",
-   "url": "https://www.nbcsports.com/mlb/news/cubs-agree-to-six-year-deal-with-japanese-slugger-teruaki-sato-where-he-fits-in-chicagos-2027-lineup"
   }
  ],
- "updatedAt": "2026-11-29T10:05-05:00"
+ "updatedAt": "2026-11-29T22:55-05:00"
 }
