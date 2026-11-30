@@ -1,21 +1,30 @@
 {
  "articles": [
   {
-   "source": "Chicago Sun-Times",
+   "source": "North Side Baseball",
+   "author": "Matthew Trueblood",
+   "date": "2026-11-30",
+   "title": "Cubs Surveying Trade Market as Free-Agent Starter Market Dries Up",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-surveying-trade-market-as-free-agent-starter-market-dries-up-r3599",
+   "take": "Argues the Cubs like Itoh far more than the public does, that Holmes' velocity, arm angle and zone rate all slid as a Cub, and that Boyd or a trade (Kremer, the Rangers trio, Webb) is the smarter last move. The Holmes evidence is specific and convincing. It's the best case yet against paying him three years.",
+   "verdict": "Must read"
+  },
+  {
    "author": "Vinnie Duber",
    "date": "2026-11-29",
+   "source": "Chicago Sun-Times",
+   "take": "Duber frames it right: Sato is now the replacement, not an addition, and the 128 OPS+ over five years is the bar. He lands the context too, that the Padres are the team that swept the Cubs. What it doesn't do is ask whether five years was a price the Cubs should have matched. It wasn't, and saying so would have made this stronger.",
    "title": "Free-agent outfielder Seiya Suzuki joins up with Padres, giving Cubs big hole to fill in middle of lineup",
    "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres",
-   "take": "Duber frames it right: Sato is now the replacement, not an addition, and the 128 OPS+ over five years is the bar. He lands the context too, that the Padres are the team that swept the Cubs. What it doesn't do is ask whether five years was a price the Cubs should have matched. It wasn't, and saying so would have made this stronger.",
    "verdict": "Strong"
   },
   {
-   "source": "Cubbies Crib",
    "author": "Ryan O'Rourke",
    "date": "2026-11-29",
+   "source": "Cubbies Crib",
+   "take": "Walks the rotation spot by spot and concludes there's at least one more arm to buy. Right conclusion, and the Cabrera and Steele sections are honest about the risk. It undersells Itoh as a 'back-end' starter; a 4.7% walk rate over 170-plus innings is a No. 3. And it was written before King and Imanaga came off the board, which makes its shopping list shorter by the hour.",
    "title": "Cubs' rotation overhaul shouldn't end with Trevor Rogers and Hiromi Itoh",
    "url": "https://cubbiescrib.com/cubs-projected-rotation-shows-why-they-can-t-stop-at-trevor-rogers",
-   "take": "Walks the rotation spot by spot and concludes there's at least one more arm to buy. Right conclusion, and the Cabrera and Steele sections are honest about the risk. It undersells Itoh as a 'back-end' starter; a 4.7% walk rate over 170-plus innings is a No. 3. And it was written before King and Imanaga came off the board, which makes its shopping list shorter by the hour.",
    "verdict": "Half right"
   },
   {
@@ -47,53 +56,50 @@
   }
  ],
  "column": {
-  "title": "Suzuki is a Padre. Now prove Sato was the plan.",
-  "date": "2026-11-29",
-  "dek": "The Cubs were right not to pay a 32-year-old for five more years. They were wrong to think that ends the conversation. San Diego took their right fielder and the starter they wanted in the same hour.",
+  "title": "The last arm before the lights go out",
+  "dek": "The Cubs will add one more starter before Tuesday night. Holmes is the name everyone knows and the wrong one to pay. Boyd on one year or Kremer by trade is the right finish.",
+  "date": "2026-11-30",
   "body": [
    {
-    "h": "Gone, and to them",
+    "h": "Thirty-six hours",
     "p": [
-     "At 9:10 p.m. Eastern on Sunday, Ken Rosenthal posted that Seiya Suzuki had agreed with the Padres. Fourteen minutes later Jon Heyman had the number: five years, $110 million. Mark Feinsand confirmed it for MLB.com. Minutes earlier, the same Padres had brought back Michael King on four years and $108 million with an opt-out after year two.",
-     "That's the team that swept the Cubs out of the Wild Card round in two games at Petco. It just took the Cubs' best right-handed hitter and the best starter the Cubs were linked to, on the same night, two days before the sport shuts down."
+     "Matthew Trueblood wrote it plainly Monday morning: the Cubs will add another starter in the next 36 hours. The CBA dies at 11:59 p.m. Eastern on Tuesday, the union and the league are meeting in Scottsdale with no one expecting a deal, and once the lockout starts nobody can sign anybody. So this is the last move of the first half of the winter, and probably the last move until spring.",
+     "It matters more than a fifth-starter signing usually does. Look at what's behind Trevor Rogers and Hiromi Itoh. Edward Cabrera had a 5.96 ERA and the front office won't promise him a spot. Justin Steele hasn't made a big-league start since April 2025 and gave up a 6.35 ERA in three rehab outings in September. Ben Brown had neck surgery on Nov. 9 and won't be back until around midseason. Cade Horton is out until the second half at the earliest. Javier Assad had a 3.63 ERA and a 4.92 FIP. That isn't a rotation with one hole. It's a rotation with two healthy starters and three hopes."
     ]
    },
    {
-    "h": "The price was right to refuse",
+    "h": "Why not Holmes",
     "p": [
-     "Start with what the Cubs got right. Five years for Suzuki runs through his age-36 season at $22 million a year. The Cubs already spent their corner-outfield money last Tuesday: Teruaki Sato, six years and $120 million, $20 million a year, starting at 27. Paying both would have been paying twice for one spot.",
-     "And Suzuki's 2026 wasn't spotless underneath. He hit .270/.368/.473 with 26 homers, a career-high 81 walks and 5.1 bWAR. He also posted career lows in average exit velocity (88.6 mph) and hard-hit rate (38.9%), per MLB.com. Those are still around league average. They are also the first numbers that slip when a hitter starts to age. The walks will last. The thump is the part you'd be paying for in years four and five, and it's the part already leaking.",
-     "The qualifying offer did its job too, just not much of one. Because the Cubs paid the tax in 2026, they get a pick after the fourth round (CBS). San Diego gives up its second- and fifth-highest picks. That's the system, and the Cubs knew it when they made the offer."
+     "Clay Holmes is the familiar name, and he's the one the Cubs gave up Jefferson Rojas to get in July. He's also the one the numbers say to avoid. Trueblood laid it out: his zone rate fell from about 48% to 44% after the trade. His arm angle, 45 to 50 degrees when he was a reliever, dropped to 38. His fastball was 96 out of the bullpen, about 94 as a starter, and 92 by the end of his time in Chicago, and his extension got worse too, so the 92 played like 90 or 91. He walked 24 of the 204 hitters he faced as a Cub and ran a 4.25 ERA.",
+     "The market doesn't care. Trueblood thinks Holmes can beat Imanaga's three years and $51 million and could get something like Nick Martinez's $22 million a year over three. That would pay a 34-year-old through his age-36 season to fix a mechanical problem that might have started with a broken leg, or might just be age. The Cubs were right not to start him in either Wild Card game against San Diego. Paying him $66 million now would undo that judgment. Let someone else take the risk."
     ]
    },
    {
-    "h": "The hole is still real",
+    "h": "Boyd is the better reunion",
     "p": [
-     "Here's what the front office doesn't get to skip. Suzuki posted a 128 OPS+ over five years in Chicago, and in 2026 he was the second-best hitter on the team behind a unanimous MVP (Sun-Times). He turned into a Gold Glove finalist in right. He went 12-5 on ABS challenges. He was the one Cub who reached base three times in San Diego while everyone else went cold.",
-     "Replace that with what? Sato hit .306/.383/.609 with 39 homers in the Central League and struck out about 27% of the time over the last two years (RotoWire, via FOX). He's never played a full season in the outfield. He's the right bet. He's also a bet, and as of tonight there's no fallback behind him.",
-     "Look at the rest of the 2027 lineup's open boxes. Left field is Matt Shaw, who has a .640 OPS against right-handers, or Pedro Ramírez, whose expected numbers say his 2026 was lucky. DH is open. Ian Happ and Michael Conforto are free agents. Carson Kelly is a free agent. The offense that led baseball in runs has lost four regulars and added one."
+     "Matthew Boyd is the other departing starter the Cubs expected to circle back to, according to Trueblood, and he's the better bet. He's older, turning 36 in February, and 2026 wasn't 2025. But he made 22 starts around a meniscus tear with a 3.91 ERA and a 108 ERA+, and his fastball went up at the end of the year instead of down: 93 mph on average in September, often touching 95. He comes with no qualifying offer and should cost a fraction of Holmes.",
+     "The worry is October. Boyd started Game 1 of the Wild Card Series and gave up first-inning homers to Tatis and Machado. Fine. Nobody is signing him to start Game 1 again. One year buys 140 league-average innings and keeps Steele and Cabrera from being forced into the rotation before they've earned it."
     ]
    },
    {
-    "h": "The King problem",
+    "h": "Or trade for Kremer",
     "p": [
-     "Suzuki leaving was priced in. King going back to San Diego is the part that should sting. He threw 185 innings over 32 starts with a 3.21 ERA and 4.3 bWAR, and the opt-out after two years means the Padres effectively bought a two-year deal with a four-year safety net for him. That's the shape of contract the Cubs have spent all month saying they want.",
-     "Instead the Cubs' rotation reads Trevor Rogers, Hiromi Itoh, Edward Cabrera, Justin Steele, and Javier Assad or Ryan Yarbrough. Cabrera ran a 5.96 ERA. Steele hasn't made an MLB start since April 2025. Assad's 4.92 FIP says the defense saved him. Buster Olney says the Cubs are still looking for rotation help. They should be. They also just watched the best remaining option sign elsewhere while they looked.",
-     "Shota Imanaga going to Texas for three years and $51 million is a different story, and the Cubs were right on that one. He's 33, he gave up 35 homers, and Hoyer has said out loud he wants pitchers who keep the ball in the park."
+     "The trade route is open too. Trueblood reports the Cubs have talked to every team shopping a starter. Texas is more likely to move deGrom, Gore or Eovaldi now that it has Imanaga. San Francisco is listening on Logan Webb, and Bruce Levine says the Cubs and White Sox have both monitored him. But Webb costs a real haul, and the Cubs already sent Rojas for Holmes and Caissie for Cabrera. Two more top prospects for a pitcher with a 4.31 ERA and a falling strikeout rate is not the deal.",
+     "Dean Kremer is. He's 30, he'll make around $7 million in his final arbitration year, and Minnesota is open to moving him for young talent and salary room. He's a back-end starter who has flashed more, and Trueblood says he has pitch-shape traits the Cubs like. One year, low cost, no free-agent bidding war. That's the profile of a move this front office should be able to finish in 36 hours."
     ]
    },
    {
-    "h": "Forty-eight hours",
+    "h": "The bigger miss is still behind the plate",
     "p": [
-     "The list for Tuesday is short and it hasn't changed. Pay Kelly the third year. The Cubs' no-three-years-for-a-catcher rule already cost them Tyler Stephenson, and there is no third option on this market. Then sign one more arm on one year: Clay Holmes on a short deal, or a healthy Brandon Woodruff. Not Holmes at three years and $50 million.",
-     "What they should not do is panic-buy a bat. Randy Arozarena is still out there and is looking for Suzuki-level money (Heyman). Paying a 31-year-old $100 million-plus because the other guy left is the exact mistake the Cubs just avoided. If Sato hits, the lineup is fine. If he doesn't, no Arozarena contract fixes the real problem, which is a roster with one elite hitter and a lot of maybes."
+     "Whatever the starter is, the rest of the week has a second job. Carson Kelly is still the top catcher available and still unsigned Monday morning. The Cubs have refused a three-year deal for any catcher all winter. That rule already cost them Tyler Stephenson. If it costs them Kelly, they open 2027 with Miguel Amaya and Joey Bart, who had an 82 OPS+ split across three teams last year. Amaya can be fine. Bart is a backup. Owen Ayers might be ready by midseason, but a contender doesn't plan around might.",
+     "The ABS numbers make the point too. Kelly was one of the best challengers in the sport behind the plate, and the Cubs' catchers ranked third in baseball at flipping calls. Some of that edge walks out with him."
     ]
    },
    {
-    "h": "The grade",
+    "h": "The verdict",
     "p": [
-     "Letting Suzuki go: B. Right decision, right price discipline, a real replacement already signed. Losing King: C-. The Cubs were linked, the deal was short in practice, and the Padres beat them to it in an hour.",
-     "The offseason stays a B. Rogers, Sato and Itoh are real players at fair prices. But tonight the NL got a little harder, and the team that did it is the one that ended the Cubs' last season. Kelly and one arm by Tuesday night, or this winter's B starts to look generous."
+     "Grade the week so far a B. Rogers and Sato were the right big swings, Itoh is a good bet the Cubs believe in more than anyone, and letting Suzuki go at five years was correct. Losing King to the Padres stings, and the term rules on Sandoval and the catchers have been self-inflicted.",
+     "Finish it right and it's a B+: Boyd for one year or Kremer by trade, plus Kelly's third year. Finish it with Holmes at three years and nobody behind the plate, and the Cubs walk into a long lockout with a rotation built on hope and a lineup that just lost its second-best hitter."
     ]
    }
   ]
@@ -262,13 +268,13 @@
    {
     "items": [
      {
-      "name": "Letting Suzuki walk (5 yr, $110M to San Diego)",
       "grade": "B",
+      "name": "Letting Suzuki walk (5 yr, $110M to San Diego)",
       "note": "Right at five years through age 36, with Sato already bought as the replacement. It still leaves the 2027 lineup a 128-OPS+ bat lighter."
      },
      {
-      "name": "Missing King (4 yr, $108M to San Diego)",
       "grade": "C-",
+      "name": "Missing King (4 yr, $108M to San Diego)",
       "note": "Linked all month. The opt-out after two years made it the shortest real No. 2 deal on the market, and the Padres closed it in one night."
      },
      {
@@ -421,12 +427,12 @@
      {
       "grade": "B",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and Itoh fill the two biggest holes, and Yarbrough came cheap. Losing four starters over price or term, watching King go back to San Diego, and the unsolved catcher spot keep it from a B+. Kelly and one more arm by Tuesday gets it there."
+      "note": "Rogers, Sato and Itoh are real adds and letting Suzuki walk at five years was right. Missing King and Taira and the no-third-year rules cost them. One more starter is due before Tuesday (Trueblood); Boyd or Kremer plus Kelly's third year makes it a B+."
      },
      {
       "grade": "C",
       "name": "Holmes reunion interest (per Hawkins)",
-      "note": "He wants 3 yr, $50M+ and the Cubs won't give the third year (Trueblood, Nov. 27). That's the right call, and it lifts this off a D. Only a one-year deal should happen."
+      "note": "Trueblood (Nov. 30): velocity down to 92, arm angle down to 38 degrees, zone rate down. If the interest becomes three years at $22M a year, this drops to a D."
      },
      {
       "grade": "C",
@@ -465,7 +471,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 29 (evening). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 30 (morning). On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -487,6 +493,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "North Side Baseball: Cubs surveying trade market (Trueblood, Nov. 30)",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-surveying-trade-market-as-free-agent-starter-market-dries-up-r3599"
+  },
+  {
+   "title": "MLB Data Warehouse: News Feed, Nov. 30",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
+  },
   {
    "title": "Chicago Sun-Times: Free-agent outfielder Seiya Suzuki joins up with Padres, giving Cubs big hole to fill in middle of lineup",
    "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres"
@@ -542,23 +556,7 @@
   {
    "title": "MLB Trade Rumors: Cubs to sign Ryan Yarbrough",
    "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html"
-  },
-  {
-   "title": "Chicago Sun-Times: Itoh deal",
-   "url": "https://chicago.suntimes.com/cubs/2026/11/27/cubs-hiromi-itoh-mlb-offseason-free-agency-trade-rumors-pitching-staff-starting-rotation-jed-hoyer"
-  },
-  {
-   "title": "MLB.com: Itoh reaches deal with Cubs",
-   "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
-  },
-  {
-   "title": "MLB Trade Rumors: Cubs to sign Hiromi Itoh",
-   "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-hiromi-itoh.html"
-  },
-  {
-   "title": "North Side Baseball: Who's left for the Cubs to pursue",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592"
   }
  ],
- "updatedAt": "2026-11-29T22:55-05:00"
+ "updatedAt": "2026-11-30T09:45-05:00"
 }

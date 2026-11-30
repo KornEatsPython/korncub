@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T22:40-05:00",
- "date": "2026-11-29",
+ "updatedAt": "2026-11-30T09:40-05:00",
+ "date": "2026-11-30",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,68 +8,68 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "San Diego went shopping on Sunday night: Suzuki, King, Abreu, Bieber and France in about an hour, with the lockout two days away.",
+ "headline": "Lockout eve: the union and MLB meet in Scottsdale with nobody expecting a deal, and teams are still racing the clock with deals and extensions.",
  "news": [
   {
-   "title": "Padres sign Suzuki (5 yr, $110M) and re-sign King (4 yr, $108M)",
-   "source": "CBS Sports",
+   "title": "Final talks Monday, lockout still expected Tuesday night",
+   "source": "USA Today",
    "date": "2026-11-29",
-   "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
-   "note": "King's deal has an opt-out after two years. San Diego also added reliever Bryan Abreu on three years and $37.5M, and Suzuki lets Tatis move to the infield."
+   "url": "https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/11/29/mlb-lockout-salary-cap-negotiations-update/93011412007",
+   "note": "Players and union staff gathered in Scottsdale for a Monday session with MLB, with no optimism about a deal. MLB's latest offer has a $258.2M cap and $180.2M floor starting in 2028."
   },
   {
-   "title": "Padres keep going: Bieber, France and Abreu",
-   "source": "MLB.com",
-   "date": "2026-11-29",
-   "url": "https://www.mlb.com/padres/news/seiya-suzuki-padres-free-agent-contract",
-   "note": "Jeff Passan reported Shane Bieber is joining the rotation, and Ty France is back. The Padres had made only two small moves before Sunday night."
+   "title": "Cardinals extend Alec Burleson: 4 years, $55M",
+   "source": "MLB Data Warehouse",
+   "date": "2026-11-30",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/",
+   "note": "The deal buys out two arbitration years and two free-agent years, with a 2031 club option. Burleson hit .279/.343/.473 with an MLB-high 116 RBIs."
+  },
+  {
+   "title": "Giants sign Kenley Jansen: 1 year, $9M",
+   "source": "MLB Data Warehouse",
+   "date": "2026-11-30",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/",
+   "note": "The 39-year-old is two saves short of 500 and is expected to close ahead of Doval and Rodríguez. San Francisco's bullpen blew 27 saves in 2026."
+  },
+  {
+   "title": "Padres' five-deal night: Suzuki, King, Abreu, Bieber, France",
+   "source": "Bleacher Nation",
+   "date": "2026-11-30",
+   "url": "https://www.bleachernation.com/cubs/2026/11/30/the-final-countdown-clock-is-on/",
+   "note": "San Diego's five agreements were all reported within about 15 minutes Sunday night. Suzuki got five years and $110M; King four years and $108M with an opt-out."
   },
   {
    "title": "Yankees land Luis Arraez: 3 years, $45M",
    "source": "CBS Sports",
    "date": "2026-11-29",
-   "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/",
-   "note": "After missing on several targets, New York gets its second baseman. Arraez's move likely shifts Anthony Volpe or George Lombard Jr. around the infield."
-  },
-  {
-   "title": "Rangers get on the board with Imanaga (3 yr, $51M), Raley and Mullins",
-   "source": "MLB.com",
-   "date": "2026-11-29",
-   "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
-   "note": "The first major-league free-agent deal by any AL West team this winter. Texas also added outfielders Luke Raley (one year, per Heyman) and Cedric Mullins."
-  },
-  {
-   "title": "Lockout looms: the CBA expires Tuesday at 11:59 p.m. ET",
-   "source": "Chicago Sun-Times",
-   "date": "2026-11-29",
-   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-pitching-trevor-rogers-teruaki-sato-salary-cap",
-   "note": "Owners are expected to lock out the players, freezing signings and trades. The salary cap is the fight, and both sides are treating this round as higher stakes than 2021-22's 99-day lockout."
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "It's the first multiyear deal of Arraez's career. New York is still looking for a third baseman and a right-handed backup catcher."
   }
  ],
  "sources": [
   {
-   "title": "CBS Sports: Padres sign Suzuki (5 yr, $110M) and re-sign King (4 yr, $108M)",
-   "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+   "title": "USA Today: Final talks Monday, lockout still expected Tuesday night",
+   "url": "https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/11/29/mlb-lockout-salary-cap-negotiations-update/93011412007"
   },
   {
-   "title": "MLB.com: Padres keep going: Bieber, France and Abreu",
-   "url": "https://www.mlb.com/padres/news/seiya-suzuki-padres-free-agent-contract"
+   "title": "MLB Data Warehouse: Cardinals extend Alec Burleson: 4 years, $55M",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
+  },
+  {
+   "title": "MLB Data Warehouse: Giants sign Kenley Jansen: 1 year, $9M",
+   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
+  },
+  {
+   "title": "Bleacher Nation: Padres' five-deal night: Suzuki, King, Abreu, Bieber, France",
+   "url": "https://www.bleachernation.com/cubs/2026/11/30/the-final-countdown-clock-is-on/"
   },
   {
    "title": "CBS Sports: Yankees land Luis Arraez: 3 years, $45M",
-   "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/"
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   },
   {
-   "title": "MLB.com: Rangers get on the board with Imanaga (3 yr, $51M), Raley and Mullins",
-   "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract"
-  },
-  {
-   "title": "Chicago Sun-Times: Lockout looms: the CBA expires Tuesday at 11:59 p.m. ET",
-   "url": "https://chicago.suntimes.com/cubs/2026/11/29/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-pitching-trevor-rogers-teruaki-sato-salary-cap"
-  },
-  {
-   "title": "CBS Sports: MLB rumors live, Nov. 29",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live"
+   "title": "MLB Stats API schedule",
+   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
   }
  ]
 }

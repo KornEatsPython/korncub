@@ -9,17 +9,19 @@
    "name": "Matthew Boyd",
    "plus": [
     "108 ERA+",
+    "Fastball averaged 93 mph in September, touching 95 (Trueblood)",
     "Changeup and slider both miss bats"
    ],
    "role": "SP",
-   "status": "Free agent · no QO · Orioles interested (Kostka)",
-   "take": "Boyd went 10-5 with a 3.91 ERA (108 ERA+) in 22 starts around a meniscus injury, with an 18.5% strikeout rate. Then he started Game 1 of the Wild Card Series and gave up first-inning homers to Fernando Tatis Jr. and Manny Machado. He declined his option Oct. 29. No qualifying offer; one year as the No. 5 starter at most.",
-   "verdict": "A fine regular season, a bad October, and now a free agent at 36."
+   "status": "Free agent · no QO · Trueblood: one of two departing starters the Cubs expected to circle back to",
+   "take": "Boyd went 10-5 with a 3.91 ERA (108 ERA+) in 22 starts around a meniscus injury, with an 18.5% strikeout rate. Then he started Game 1 of the Wild Card Series and gave up first-inning homers to Tatis and Machado. Trueblood (Nov. 30) says he'll cost much less than Holmes and finished the year throwing harder. One year as the No. 4 or 5 starter is the right deal.",
+   "verdict": "The cheaper, healthier reunion. Sign him for one year."
   },
   "605280": {
    "contract": "Free agent; declined his $12M player option Oct. 29",
    "minus": [
-    "4.4% K-BB rate",
+    "Fastball down to 92 mph by season's end (Trueblood)",
+    "Zone rate fell from ~48% to 44% as a Cub",
     "K rate in the 24th percentile"
    ],
    "name": "Clay Holmes",
@@ -28,8 +30,8 @@
     "Barrel rate allowed in the 93rd percentile"
    ],
    "role": "SP",
-   "status": "Free agent · still available Nov. 29 (MLB.com) · wants 3 yr, $50M+; Cubs reluctant on the third year",
-   "take": "The Cubs sent Jefferson Rojas to get Holmes. He opened with a 1.55 ERA over his first five starts, then posted an 8.24 ERA over his last four and didn't pitch in the postseason. As a Cub: 4.25 ERA, 16.2% strikeouts, 11.8% walks. Hawkins told Sharma the Cubs would like to re-sign him; MLBTR predicted three years, $45M; Trueblood says he wants three years and more than $50M, and the Cubs balk at the third year because his stuff and command slipped late. One year as a swingman, or let him go.",
+   "status": "Free agent · still available Nov. 30 · Trueblood: could get 3 yr at around $22M AAV",
+   "take": "The Cubs sent Jefferson Rojas to get Holmes. He opened with a 1.55 ERA over his first five starts, then posted an 8.24 ERA over his last four and didn't pitch in the postseason. As a Cub: 4.25 ERA and 24 walks in 204 batters. Trueblood (Nov. 30) lays out the decline: arm angle down to 38 degrees, extension worse, fastball down to 92. He says Holmes could still get three years at about $22M a year. Let someone else pay it.",
    "verdict": "Cost a top prospect, collapsed in September, then walked."
   },
   "607067": {
@@ -180,7 +182,7 @@
     "Two cheap years left; no free-agent bidding"
    ],
    "role": "SP",
-   "status": "Trade target · Giants open to offers (Murray, Nov. 21)",
+   "status": "Trade target · Giants listening; Cubs and White Sox have monitored him (Levine, Nov. 30)",
    "take": "Webb had his worst ERA since 2021 (4.31) but a 3.45 FIP, and he still made 27 starts around knee bursitis and a blister. From 2021 to 2025 he ran a 3.19 ERA over 968 innings and led the NL in innings three straight years. Two years at $23M-ish a year is cheaper than Peralta or King, with no Skubal wait attached. Trade for him.",
    "verdict": "The best arm the Cubs can actually get this winter. A No. 1 on their staff."
   },
@@ -508,5 +510,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-11-29T22:55-05:00"
+ "updatedAt": "2026-11-30T09:45-05:00"
 }
