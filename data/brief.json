@@ -89,7 +89,7 @@
    {
     "id": 831664,
     "name": "Teruaki Sato",
-    "note": "Signed Nov. 25 (official): six years, $120M. 2026 Central League Triple Crown: .306/.383/.609, 39 HR, 106 RBI. A third baseman in Japan; now the replacement for Suzuki, who signed with San Diego Nov. 29.",
+    "note": "Signed Nov. 25 (official): six years, $120M. Introduced Nov. 30 ('Hello, Chi-Town! Call me Teru'). 2026 Central League Triple Crown: .306/.383/.609, 39 HR, 106 RBI. Hoyer says he played the outfield regularly in 2021-22 and his right-field numbers were good in 2026. Will train in Arizona with Bregman in February.",
     "slot": "RF"
    },
    {
@@ -109,7 +109,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Nov. 30 (morning). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed. Itoh agreed Nov. 27 pending a physical; terms still not reported (Trueblood expects multiple years at an eight-figure AAV). Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option (Sherman). Suzuki signed with San Diego (5 yr, $110M). Kelly unsigned. Trueblood says the Cubs add another starter before Tuesday's lockout. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Nov. 30 (evening). Rogers (5 yr, $120M) and Sato (6 yr, $120M) are officially signed; Sato was introduced Monday. Itoh agreed Nov. 27 pending a physical; terms still not reported. Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option (Sherman). Holmes (Dodgers, 2 yr, $34M) and Boyd (Rays, 1 yr, $13M) both left Monday. Kelly unsigned. Brown (neck surgery) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -143,24 +143,16 @@
      {
       "id": 642232,
       "name": "Ryan Yarbrough (1 yr, $2.5M)"
-     },
-     {
-      "id": 571510,
-      "name": "Matthew Boyd (re-sign)"
-     },
-     {
-      "id": 605280,
-      "name": "Clay Holmes (re-sign)"
      }
     ],
     "name": "Open",
-    "note": "Assad, Yarbrough, Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Trueblood (Nov. 30): the Cubs expected to circle back to Boyd and Holmes, have checked in with every team shopping starters (Rangers, Giants, Twins), and will add a starter before the lockout.",
+    "note": "Assad, Yarbrough, Jordan Wicks and Braxton Garrett until Steele proves healthy or Brown returns around midseason. Holmes signed with the Dodgers and Boyd with the Rays on Nov. 30. Trueblood's remaining list: Soroka, Mize, Ray, or a Kremer trade with Minnesota.",
     "open": true,
     "slot": "SP5"
    }
   ]
  },
- "headline": "Lockout in about 38 hours and the rotation still needs an arm. Trueblood says the Cubs add a starter before Tuesday night; the only question is whether it's Holmes money, Boyd money or a trade.",
+ "headline": "All five pitchers who ended 2026 in the Cubs' rotation are gone. Holmes went to the Dodgers, Boyd to the Rays, and with about 25 hours to the lockout the Cubs still owe themselves the third starter Trueblood promised.",
  "injuries": [
   {
    "id": 690990,
@@ -218,10 +210,10 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Starter No. 3 comes before the lockout (Trueblood, Nov. 30). Holmes could get three years at around $22M a year. Boyd costs much less. Kremer is available from Minnesota. Take Boyd on one year or trade for Kremer. Don't pay Holmes for 2029.",
-  "Trade market: the Rangers are now more likely to move deGrom, Gore or Eovaldi after signing Imanaga, and the Giants are listening on Webb. Bruce Levine says the Cubs and White Sox have monitored Webb (interest only).",
-  "Catcher is still open. Kelly is the top catcher left and unsigned Monday morning (MLB.com). Amaya and Bart is the pair right now. Pay the third year.",
-  "Talks: the union meets MLB Monday in Scottsdale with no optimism (Nightengale, USA Today). Press conferences for Sato and Rogers early this week; Itoh's terms are still undisclosed."
+  "Starter No. 3 before the lockout. Holmes and Boyd are off the board. What's left: Soroka (the Padres are on him), Mize, Ray, or a trade for Kremer. Trade for Kremer. Soroka only on one or two years.",
+  "Catcher is still open. Kelly is unsigned Monday night with about a day left. Amaya and Bart is the pair right now. Pay the third year.",
+  "Rogers is introduced Tuesday at Wrigley (Bleed Cubbie Blue). Itoh's terms are still not out and the club still hasn't announced him.",
+  "Lockout: the union and MLB met three hours in Scottsdale Monday, the 24th session, and players vow never to take a cap (AP). Expect the freeze at 11:59 p.m. ET Tuesday."
  ],
  "roster": [
   {
@@ -248,7 +240,7 @@
    "id": 694820,
    "name": "Braxton Roxby",
    "pos": "P",
-   "num": null,
+   "num": "61",
    "bats": "R",
    "thr": "R",
    "age": 27,
@@ -341,7 +333,9 @@
     "k": 36,
     "bb": 21,
     "whip": 1.52,
-    "team": "Minnesota Twins"
+    "team": "Minnesota Twins",
+    "erap": 75,
+    "bwar": -0.4
    }
   },
   {
@@ -511,7 +505,9 @@
     "k": 157,
     "bb": 39,
     "whip": 1.18,
-    "team": "Baltimore Orioles"
+    "team": "Baltimore Orioles",
+    "erap": 101,
+    "bwar": 2.2
    }
   },
   {
@@ -568,7 +564,7 @@
    "id": 663698,
    "name": "Joey Bart",
    "pos": "C",
-   "num": null,
+   "num": "25",
    "bats": "R",
    "thr": "R",
    "age": 29,
@@ -581,7 +577,9 @@
     "rbi": 0,
     "sb": 0,
     "pa": 9,
-    "team": "Pittsburgh Pirates / Atlanta Braves / Chicago White Sox"
+    "team": "Pittsburgh Pirates / Atlanta Braves / Chicago White Sox",
+    "opsp": 82,
+    "bwar": 0.4
    }
   },
   {
@@ -677,6 +675,38 @@
  ],
  "sources": [
   {
+   "title": "Chicago Sun-Times: No Cubs reunions with Holmes, Boyd (Duber, Nov. 30)",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/30/cubs-clay-holmes-matthew-boyd-2027-rotation-dodgers-rays-mlb-offseason-free-agency-trade-rumors"
+  },
+  {
+   "title": "ABC7 / ESPN: Dodgers, Holmes agree to 2-year, $34M deal (Gonzalez, Nov. 30)",
+   "url": "https://abc7.com/post/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal/20104284/"
+  },
+  {
+   "title": "Cubbies Crib: Dodgers steal Clay Holmes (Campbell, Nov. 30)",
+   "url": "https://cubbiescrib.com/dodgers-ruin-cubs-rotation-plans-and-steal-clay-holmes-out-of-nowhere"
+  },
+  {
+   "title": "CBS Sports: MLB rumors live, Nov. 30 (Boyd to Rays, Varsho, Rasmussen, Bradley)",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
+  },
+  {
+   "title": "Chicago Sun-Times: Sato arrives (Duber, Nov. 30)",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/30/cubs-teruaki-sato-mlb-offseason-free-agency-trade-rumors-press-conference-japan-mvp-seiya-suzuki-shota-imanaga"
+  },
+  {
+   "title": "Bleed Cubbie Blue: The Cubs introduce Teruaki Sato (Yellon, Nov. 30)",
+   "url": "https://www.bleedcubbieblue.com/chicago-cubs-news/238599/cubs-introduce-teruaki-sato"
+  },
+  {
+   "title": "AP: MLB heads toward second lockout in 5 years (Nov. 30)",
+   "url": "https://www.local10.com/sports/2026/11/30/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/"
+  },
+  {
+   "title": "MLB.com: Hot Stove rumors, Nov. 30",
+   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
+  },
+  {
    "title": "North Side Baseball: Cubs surveying trade market as free-agent starter market dries up (Trueblood, Nov. 30)",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-surveying-trade-market-as-free-agent-starter-market-dries-up-r3599"
   },
@@ -739,68 +769,62 @@
   {
    "title": "ESPN: Cubs agree to terms with Hiromi Itoh (Gonzalez)",
    "url": "https://www.espn.ph/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh"
-  },
-  {
-   "title": "MLB Data Warehouse: News Feed, Nov. 29",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-29-2026/"
-  },
-  {
-   "title": "Cubs Insider: Cubs reportedly agree to deal with Itoh (Altman)",
-   "url": "https://www.cubsinsider.com/2026/11/28/cubs-reportedly-agree-to-deal-with-rhp-hiromi-itoh/"
-  },
-  {
-   "title": "Yahoo / Bleed Cubbie Blue: Cubs news, Itoh, Yarbrough, lockout (Brown, Nov. 29)",
-   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-news-itoh-yarbrough-130000327.html"
-  },
-  {
-   "title": "MLB Trade Rumors: The Opener, Nov. 29",
-   "url": "https://www.mlbtraderumors.com/2026/11/the-opener-pitching-market-benge-opening-day-2027.html"
-  },
-  {
-   "title": "MLB.com: Hot Stove rumors, Nov. 28 (Morejon, Martinez, Mahle, Suzuki)",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
-  },
-  {
-   "title": "MLB Trade Rumors: Chicago Cubs",
-   "url": "https://www.mlbtraderumors.com/chicago-cubs"
-  },
-  {
-   "title": "MLB.com: Yarbrough reaches agreement with Cubs (Feinsand)",
-   "url": "https://www.mlb.com/news/ryan-yarbrough-cubs-contract"
-  },
-  {
-   "title": "MLB Data Warehouse: News Feed, Nov. 28 (Yarbrough terms via Sherman; Itoh pending physical)",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-28-2026/"
   }
  ],
  "stats": [
   {
-   "value": "36 hrs",
-   "label": "Trueblood (North Side Baseball, Nov. 30): the Cubs will add another starter in the next 36 hours, by signing or trade. The CBA expires Tuesday at 11:59 p.m. ET."
+   "value": "0 of 5",
+   "label": "Starters from the Cubs' final 2026 rotation who'll pitch for them in 2027: Holmes (Dodgers), Boyd (Rays), Imanaga (Rangers), Peterson (Rockies), Gausman (Tigers) (Sun-Times, Nov. 30)."
   },
   {
-   "value": "92 mph",
-   "label": "Where Holmes' fastball sat by the end of his Cubs stint, down from about 94 as a starter and 96 as a reliever (Trueblood). His arm angle fell to 38 degrees."
+   "value": "~25 hrs",
+   "label": "Until the CBA expires Tuesday at 11:59 p.m. ET. Trueblood (Monday morning): the Cubs add a starter before then, by signing or trade."
   }
  ],
  "stove": {
   "items": [
    {
-    "call": "Good. A sixth starter is a need, not a luxury, with Steele, Brown and Horton all coming off surgery. Spend the money on catcher and the bullpen, not on a third year for a declining arm.",
+    "kind": "Free agents",
+    "name": "Clay Holmes (signed, Dodgers: 2 yr, $34M)",
+    "id": 605280,
     "date": "2026-11-30",
-    "detail": "Matthew Trueblood (North Side Baseball, Nov. 30): 'The Cubs will add another starter in the next 36 hours,' by signing or trade. They've been in touch with every team shopping starters. ESPN's Buster Olney (Nov. 29) also said the Cubs were still looking. King, Imanaga, Bieber, Mahle and Martinez are gone. The CBA expires Tuesday at 11:59 p.m. ET.",
+    "heat": "Cold",
+    "detail": "Agreed Monday, Nov. 30: two years, $34M with a $2M signing bonus and up to $6M in incentives (Katie Woo, The Athletic, first; Rosenthal had the terms; Alden Gonzalez, ESPN). Jesse Rogers (ESPN) said earlier Monday a Cubs reunion wasn't happening. As a Cub: 1.55 ERA in August, 8.24 in September, no postseason innings. The Cubs paid Jefferson Rojas for him at the deadline.",
+    "call": "Right to let him go, and the Dodgers didn't even give the third year. The bill is the trade: a top-two prospect for nine starts. That's an F that stays on the ledger."
+   },
+   {
+    "kind": "Free agents",
+    "name": "Matthew Boyd (signed, Rays: 1 yr, $13M)",
+    "id": 571510,
+    "date": "2026-11-30",
+    "heat": "Cold",
+    "detail": "Agreed Monday, Nov. 30: one year, $13M for 2027 (Jeff Passan, ESPN). Turns 36 in February. 3.91 ERA (108 ERA+) in 22 starts in 2026; 24-13, 3.50 ERA in two Cubs seasons. Trueblood had him as one of the two departing starters the Cubs expected to circle back to.",
+    "call": "This one stings. One year at $13M for a lefty who ended the year touching 95 was exactly the deal the Cubs should have made. They waited and Tampa took it."
+   },
+   {
+    "kind": "Front office",
+    "name": "Sato introduced at Wrigley",
+    "id": 831664,
+    "date": "2026-11-30",
+    "heat": "Warm",
+    "detail": "Sato opened with 'Hello, Chi-Town! Call me Teru.' Hoyer: 'He's been the best player in Japan the last two years.' Defense came up repeatedly; Hoyer said Sato played the outfield regularly in 2021-22 and graded well in right in 2026. Suzuki reached out to him. He'll train in Arizona with Bregman in February (Bleed Cubbie Blue; Sun-Times). Rogers' press conference is Tuesday.",
+    "call": "All the right words. The only number that matters is how fast he handles big-league velocity in right field at Wrigley."
+   },
+   {
+    "kind": "League moves",
+    "name": "Rays extend Rasmussen (3 yr, $60M); Twins extend Taj Bradley (5 yr, $72M); Phillies add Varsho and Torres; Brewers in on Pivetta",
+    "date": "2026-11-30",
+    "heat": "Cold",
+    "detail": "Nov. 30: Rasmussen's extension runs through 2029 (Passan). Bradley's five-year deal (Will Sammon, The Athletic). Philadelphia signed Varsho and Gleyber Torres to one-year, $12M deals and is nearing one with Ramón Laureano (Heyman). Milwaukee is in serious talks with Pivetta (Rosenthal). Pittsburgh added J.P. Sears and catcher Connor Wong. Ketel Marte will only approve a trade before the lockout (The Athletic). All via CBS Sports' live blog.",
+    "call": "The Brewers adding Pivetta is the one that matters for the Cubs. Wong to Pittsburgh is one fewer catcher, and one more reason to pay Kelly."
+   },
+   {
+    "call": "Still a need, and the free-agent shelf is nearly bare. Kremer for a mid-level prospect is the move. Soroka is fine on one or two years. Don't panic-buy a third year for Mize's 7.46 ERA in San Diego.",
+    "date": "2026-11-30",
+    "detail": "Matthew Trueblood (North Side Baseball, Monday morning): 'The Cubs will add another starter in the next 36 hours,' by signing or trade. Since then Holmes (Dodgers) and Boyd (Rays) signed elsewhere. Left in free agency: Michael Soroka (Padres interested, per Lin and Rosenthal), Casey Mize, Robbie Ray. On the trade side: Kremer (Twins), the Rangers trio, Webb. No Cubs move reported as of Monday night. The CBA expires Tuesday at 11:59 p.m. ET.",
     "heat": "Hot",
     "kind": "Front office",
     "name": "Cubs will add a starter before the lockout (Trueblood)"
-   },
-   {
-    "call": "Let him go. Three years at $22M a year for a 34-year-old with a falling arm slot and 92-mph fastball is the deal that hurts in 2028.",
-    "date": "2026-11-30",
-    "detail": "Trueblood (Nov. 30): Holmes could get more than Imanaga's three years and $51M, possibly three years at an AAV like Martinez's $22M. As a Cub: 4.25 ERA, 24 walks in 204 batters faced. His zone rate fell from about 48% to 44%, his arm angle dropped to 38 degrees, and his fastball was down to 92 by season's end. Trueblood says the Cubs were right not to start him in the first two Wild Card games, and it wouldn't be surprising if they let another team take the risk. Turns 34 in March. Nov. 27: wanted three years and more than $50M.",
-    "heat": "Warm",
-    "id": 605280,
-    "kind": "Free agents",
-    "name": "Clay Holmes (free agent)"
    },
    {
     "call": "The right yes. A 29-year-old strike-thrower with six 150-inning seasons is exactly what a staff full of injured arms needs. If it's three years, they finally paid the third year to the right guy. He's a No. 3, not a No. 2, so don't stop here: Kelly next.",
@@ -820,29 +844,20 @@
     "name": "Logan Webb (trade, Giants)"
    },
    {
-    "kind": "Free agents",
-    "name": "Matthew Boyd (free agent)",
-    "id": 571510,
-    "heat": "Warm",
-    "date": "2026-11-30",
-    "detail": "Trueblood (Nov. 30): Boyd and Holmes were the two departing starters the Cubs expected to circle back to. Boyd 'will command a much smaller deal' than Holmes and finished strong: his fastball averaged 93 mph in September, often touching 95. 2026: 3.91 ERA (108 ERA+) in 22 starts. Turns 36 in February. No qualifying offer attached.",
-    "call": "Bring him back on one year. He's cheaper than Holmes and ended 2026 throwing harder, not softer."
-   },
-   {
-    "kind": "Targets linked so far",
-    "name": "Dean Kremer (trade, Twins)",
-    "heat": "Warm",
+    "call": "Do it. One cheap year of a No. 4 for a mid-level prospect is the cleanest fix on the board.",
     "date": "2026-11-30",
     "detail": "Trueblood (Nov. 30): Minnesota has been open to trading Kremer, 30, who's set to make about $7 million in his final arbitration year. He has several traits the Cubs like in pitch shapes and skills. The Twins would like a big-league piece back but will take young talent and salary relief. The Rangers are also more likely to move deGrom, Gore or Eovaldi after signing Imanaga.",
-    "call": "Do it. One cheap year of a No. 4 for a mid-level prospect is the cleanest fix on the board."
+    "heat": "Warm",
+    "kind": "Targets linked so far",
+    "name": "Dean Kremer (trade, Twins)"
    },
    {
-    "kind": "League moves",
-    "name": "Cardinals extend Burleson (4 yr, $55M); Jansen to the Giants (1 yr, $9M); lockout talks Monday",
-    "heat": "Cold",
+    "call": "Burleson at $13.75M a year is a smart rebuild move by a division rival. None of it changes the Cubs' to-do list.",
     "date": "2026-11-30",
     "detail": "St. Louis locked up Alec Burleson through 2030 with a $22M club option for 2031 (Passan; Heyman on the option). He hit .279/.343/.473 with an MLB-high 116 RBIs. Kenley Jansen agreed with San Francisco for one year and $9M, pending a physical (Pavlovic). The union and MLB meet Monday in Scottsdale with no optimism (Nightengale, USA Today).",
-    "call": "Burleson at $13.75M a year is a smart rebuild move by a division rival. None of it changes the Cubs' to-do list."
+    "heat": "Cold",
+    "kind": "League moves",
+    "name": "Cardinals extend Burleson (4 yr, $55M); Jansen to the Giants (1 yr, $9M); lockout talks Monday"
    },
    {
     "call": "The NL's other October contender just loaded up in one night. The Padres took the Cubs' right fielder and the best starter the Cubs were linked to. That's the bar now.",
@@ -854,8 +869,8 @@
    },
    {
     "call": "Pay the third year. Itoh is done, so this is the last pre-lockout move that matters. Amaya and Bart is not a contender's pair.",
-    "date": "2026-11-29",
-    "detail": "Nov. 25: the Cubs are interested in a reunion but reluctant to give any catcher three years, so a return is unlikely (Trueblood, North Side Baseball). A rival exec says a three-year deal 'is out there for him'; the Angels, Yankees and Giants could go there. He's now the top catcher left after Stephenson re-signed with the Reds (SI). The Cubs had interest in Stephenson before he took three years, $30M from Cincinnati. Kelly: 97 OPS+ and 1.9 bWAR in 2026, .871 OPS vs. lefties. Nov. 25: Gary Sánchez, the other veteran bat-first catcher, signed with Miami (1 yr, $6.5M). Cubbies Crib's Jordan Campbell argues the Cubs are right to let Kelly go a year early. Nov. 27: still unsigned as the Cubs closed on Itoh; catcher is the last open box before the lockout. Still unsigned Sunday night (CBS Sports tracker), two days before the CBA expires.",
+    "date": "2026-11-30",
+    "detail": "Nov. 25: the Cubs are interested in a reunion but reluctant to give any catcher three years, so a return is unlikely (Trueblood, North Side Baseball). A rival exec says a three-year deal 'is out there for him'; the Angels, Yankees and Giants could go there. He's now the top catcher left after Stephenson re-signed with the Reds (SI). The Cubs had interest in Stephenson before he took three years, $30M from Cincinnati. Kelly: 97 OPS+ and 1.9 bWAR in 2026, .871 OPS vs. lefties. Nov. 25: Gary Sánchez, the other veteran bat-first catcher, signed with Miami (1 yr, $6.5M). Cubbies Crib's Jordan Campbell argues the Cubs are right to let Kelly go a year early. Nov. 27: still unsigned as the Cubs closed on Itoh; catcher is the last open box before the lockout. Still unsigned Sunday night (CBS Sports tracker), two days before the CBA expires. Nov. 30: still unsigned Monday night (CBS Sports, No. 37 on its top 50, still listed as available).",
     "heat": "Warm",
     "id": 608348,
     "kind": "Free agents",
@@ -1252,10 +1267,10 @@
    },
    {
     "label": "CBA expires (lockout all but certain Dec. 2)",
-    "value": "Dec. 1"
+    "value": "Dec. 1, 11:59 p.m. ET"
    }
   ],
-  "summary": "Monday morning, about 38 hours to the lockout. The Cubs' week stands at Rogers, Sato, Itoh and Yarbrough, and Trueblood says one more starter is coming before Tuesday night. The free-agent pool is down to Holmes, Boyd and a few injury bets, so a trade (Kremer, a Rangers arm, Webb) is live. The call: Boyd on one year or Kremer for prospects, and Kelly at three years. Don't give Holmes a third year with a 92-mph fastball."
+  "summary": "Monday night, about 25 hours to the lockout. Holmes took two years and $34M from the Dodgers and Boyd one year and $13M from the Rays, so every starter from the Cubs' final 2026 rotation is gone. The week still stands at Rogers, Sato, Itoh and Yarbrough. Trueblood says one more starter comes before Tuesday night; the free-agent pool is down to Soroka, Mize and Ray. The call: trade for Kremer, and pay Kelly his third year."
  },
- "updatedAt": "2026-11-30T09:45-05:00"
+ "updatedAt": "2026-11-30T22:55-05:00"
 }

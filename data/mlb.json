@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:40-05:00",
+ "updatedAt": "2026-11-30T22:39-05:00",
  "date": "2026-11-30",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,64 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Lockout eve: the union and MLB meet in Scottsdale with nobody expecting a deal, and teams are still racing the clock with deals and extensions.",
+ "headline": "Lockout eve and the market is a fire sale: Holmes to the Dodgers, Boyd to the Rays, three extensions before lunch, and the union walked out of Scottsdale still vowing never to take a cap.",
  "news": [
   {
-   "title": "Final talks Monday, lockout still expected Tuesday night",
-   "source": "USA Today",
-   "date": "2026-11-29",
-   "url": "https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/11/29/mlb-lockout-salary-cap-negotiations-update/93011412007",
-   "note": "Players and union staff gathered in Scottsdale for a Monday session with MLB, with no optimism about a deal. MLB's latest offer has a $258.2M cap and $180.2M floor starting in 2028."
-  },
-  {
-   "title": "Cardinals extend Alec Burleson: 4 years, $55M",
-   "source": "MLB Data Warehouse",
+   "title": "MLB heads toward its second lockout in five years",
+   "source": "AP",
    "date": "2026-11-30",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/",
-   "note": "The deal buys out two arbitration years and two free-agent years, with a 2031 club option. Burleson hit .279/.343/.473 with an MLB-high 116 RBIs."
+   "url": "https://www.local10.com/sports/2026/11/30/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/",
+   "note": "The sides met three hours in Scottsdale Monday, the 24th session of the year, and players vow never to accept a salary cap. David Peterson replaced Tarik Skubal on the union's executive subcommittee."
   },
   {
-   "title": "Giants sign Kenley Jansen: 1 year, $9M",
-   "source": "MLB Data Warehouse",
+   "title": "Dodgers sign Clay Holmes: 2 years, $34M",
+   "source": "ABC7 / ESPN",
    "date": "2026-11-30",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/",
-   "note": "The 39-year-old is two saves short of 500 and is expected to close ahead of Doval and Rodríguez. San Francisco's bullpen blew 27 saves in 2026."
+   "url": "https://abc7.com/post/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal/20104284/",
+   "note": "The deal includes a $2M signing bonus and up to $6M in incentives. The Dodgers had also talked with Mahle, Pivetta and Soroka."
   },
   {
-   "title": "Padres' five-deal night: Suzuki, King, Abreu, Bieber, France",
-   "source": "Bleacher Nation",
-   "date": "2026-11-30",
-   "url": "https://www.bleachernation.com/cubs/2026/11/30/the-final-countdown-clock-is-on/",
-   "note": "San Diego's five agreements were all reported within about 15 minutes Sunday night. Suzuki got five years and $110M; King four years and $108M with an opt-out."
-  },
-  {
-   "title": "Yankees land Luis Arraez: 3 years, $45M",
+   "title": "Rays add Boyd; Phillies sign Varsho and Torres",
    "source": "CBS Sports",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "It's the first multiyear deal of Arraez's career. New York is still looking for a third baseman and a right-handed backup catcher."
+   "note": "Boyd got one year and $13M from Tampa Bay (Passan). Philadelphia gave Varsho and Gleyber Torres one year and $12M each and is nearing a deal with Ramón Laureano."
+  },
+  {
+   "title": "Extension Monday: Rasmussen, Bradley lock in",
+   "source": "CBS Sports",
+   "date": "2026-11-30",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "The Rays extended Drew Rasmussen for three years and $60M through 2029. The Twins gave Taj Bradley five years and $72M."
+  },
+  {
+   "title": "Padres chase Soroka after five-deal night",
+   "source": "MLB.com",
+   "date": "2026-11-30",
+   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30",
+   "note": "San Diego still wants pitching and is targeting Michael Soroka (3.41 ERA in 21 starts for Arizona). Catchers Fermin and Campusano could be traded."
   }
  ],
  "sources": [
   {
-   "title": "USA Today: Final talks Monday, lockout still expected Tuesday night",
-   "url": "https://www.usatoday.com/story/sports/mlb/columnist/bob-nightengale/2026/11/29/mlb-lockout-salary-cap-negotiations-update/93011412007"
+   "title": "AP: MLB heads toward its second lockout in five years",
+   "url": "https://www.local10.com/sports/2026/11/30/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/"
   },
   {
-   "title": "MLB Data Warehouse: Cardinals extend Alec Burleson: 4 years, $55M",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
+   "title": "ABC7 / ESPN: Dodgers sign Clay Holmes: 2 years, $34M",
+   "url": "https://abc7.com/post/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal/20104284/"
   },
   {
-   "title": "MLB Data Warehouse: Giants sign Kenley Jansen: 1 year, $9M",
-   "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
-  },
-  {
-   "title": "Bleacher Nation: Padres' five-deal night: Suzuki, King, Abreu, Bieber, France",
-   "url": "https://www.bleachernation.com/cubs/2026/11/30/the-final-countdown-clock-is-on/"
-  },
-  {
-   "title": "CBS Sports: Yankees land Luis Arraez: 3 years, $45M",
+   "title": "CBS Sports: Rays add Boyd; Phillies sign Varsho and Torres",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
+  },
+  {
+   "title": "CBS Sports: Extension Monday: Rasmussen, Bradley lock in",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
+  },
+  {
+   "title": "MLB.com: Padres chase Soroka after five-deal night",
+   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
   },
   {
    "title": "MLB Stats API schedule",

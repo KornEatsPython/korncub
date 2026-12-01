@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "North Side Baseball",
+   "source": "Chicago Sun-Times",
+   "author": "Vinnie Duber",
+   "date": "2026-11-30",
+   "title": "No Cubs reunions with Clay Holmes, Matthew Boyd as 2026 rotation arms land with Dodgers, Rays",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/30/cubs-clay-holmes-matthew-boyd-2027-rotation-dodgers-rays-mlb-offseason-free-agency-trade-rumors",
+   "take": "The hook is the right one: every pitcher from the Cubs' final 2026 rotation is now gone. Duber lays out the Hawkins quotes about Holmes and Boyd's goodbye speech. It stops short of judgment. Boyd on one year at $13M was a deal the Cubs should have made, and the piece never says so.",
+   "verdict": "Strong"
+  },
+  {
+   "source": "Cubbies Crib",
+   "author": "Jordan Campbell",
+   "date": "2026-11-30",
+   "title": "Dodgers ruin Cubs rotation plans and steal Clay Holmes out of nowhere",
+   "url": "https://cubbiescrib.com/dodgers-ruin-cubs-rotation-plans-and-steal-clay-holmes-out-of-nowhere",
+   "take": "Calls Holmes a clear fit on his 65% ground-ball rate, then admits his walk rate was the worst since 2019. 'Steal' and 'out of nowhere' oversell it; Jesse Rogers had ruled out a reunion hours earlier. Pointing to Soroka as the pivot is the useful part.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Matthew Trueblood",
    "date": "2026-11-30",
+   "source": "North Side Baseball",
+   "take": "Argues the Cubs like Itoh far more than the public does, that Holmes' velocity, arm angle and zone rate all slid as a Cub, and that Boyd or a trade (Kremer, the Rangers trio, Webb) is the smarter last move. The Holmes evidence is specific and convincing. It's the best case yet against paying him three years.",
    "title": "Cubs Surveying Trade Market as Free-Agent Starter Market Dries Up",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-surveying-trade-market-as-free-agent-starter-market-dries-up-r3599",
-   "take": "Argues the Cubs like Itoh far more than the public does, that Holmes' velocity, arm angle and zone rate all slid as a Cub, and that Boyd or a trade (Kremer, the Rangers trio, Webb) is the smarter last move. The Holmes evidence is specific and convincing. It's the best case yet against paying him three years.",
    "verdict": "Must read"
   },
   {
@@ -35,71 +53,49 @@
    "title": "Who's Left for Cubs to Pursue After Latest Flurry of Starters Go Elsewhere",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592",
    "verdict": "Must read"
-  },
-  {
-   "author": "Casey Drottar",
-   "date": "2026-11-27",
-   "source": "MLB.com",
-   "take": "Drottar argues Shaw's crash course in the outfield (+2 OAA, +3 DRS in 34 games, mostly in right) makes him the front-runner for the corner Sato doesn't take, and Hoyer and Dustin Kelly are on record leaning on him. The glove part holds up. The piece skips the bat: a .640 OPS against righties and a .353 xSLG don't belong in an everyday contender's corner spot.",
-   "title": "Shaw's '26 outfield trial may open path back to Cubs' starting lineup",
-   "url": "https://www.mlb.com/news/matt-shaw-cubs-outfield-option-2027",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Mark Polishuk",
-   "date": "2026-11-26",
-   "source": "MLB Trade Rumors",
-   "take": "Relays Heyman's report that Suzuki wanted to top Sato's $120M guarantee and runs the AAV math on four and five years. He got five years and $110M from San Diego Sunday, so the ask was close but not quite there. The case that five steady seasons justified it holds up; it lightly sidesteps the hard-hit drop Petriello flagged.",
-   "title": "Seiya Suzuki Reportedly Asking For More Than $120MM",
-   "url": "https://www.mlbtraderumors.com/2026/11/seiya-suzuki-reportedly-asking-for-more-than-120mm.html",
-   "verdict": "Strong"
   }
  ],
  "column": {
-  "title": "The last arm before the lights go out",
-  "dek": "The Cubs will add one more starter before Tuesday night. Holmes is the name everyone knows and the wrong one to pay. Boyd on one year or Kremer by trade is the right finish.",
+  "title": "Zero for five",
+  "dek": "Every starter from the Cubs' final 2026 rotation is gone. Holmes leaving was right. Boyd leaving was the mistake of the week.",
   "date": "2026-11-30",
   "body": [
    {
-    "h": "Thirty-six hours",
+    "h": "The whole rotation walked",
     "p": [
-     "Matthew Trueblood wrote it plainly Monday morning: the Cubs will add another starter in the next 36 hours. The CBA dies at 11:59 p.m. Eastern on Tuesday, the union and the league are meeting in Scottsdale with no one expecting a deal, and once the lockout starts nobody can sign anybody. So this is the last move of the first half of the winter, and probably the last move until spring.",
-     "It matters more than a fifth-starter signing usually does. Look at what's behind Trevor Rogers and Hiromi Itoh. Edward Cabrera had a 5.96 ERA and the front office won't promise him a spot. Justin Steele hasn't made a big-league start since April 2025 and gave up a 6.35 ERA in three rehab outings in September. Ben Brown had neck surgery on Nov. 9 and won't be back until around midseason. Cade Horton is out until the second half at the earliest. Javier Assad had a 3.63 ERA and a 4.92 FIP. That isn't a rotation with one hole. It's a rotation with two healthy starters and three hopes."
+     "By Monday night it was official in the only way that matters before a lockout: Clay Holmes agreed to two years and $34 million with the Dodgers, Matthew Boyd took one year and $13 million from the Rays, and the five men who started for the Cubs over the last two months of 2026 will all pitch somewhere else in 2027. Imanaga to Texas. Peterson to Colorado. Gausman to Detroit. Holmes to Los Angeles. Boyd to Tampa Bay. Vinnie Duber put it in the Sun-Times headline, and it's worth sitting with: zero for five.",
+     "That isn't automatically a disaster. Some of those guys should have walked. But two of these exits tell you very different things about how this front office is running the most important week of its winter, and only one of them looks good."
     ]
    },
    {
-    "h": "Why not Holmes",
+    "h": "Holmes: the right goodbye",
     "p": [
-     "Clay Holmes is the familiar name, and he's the one the Cubs gave up Jefferson Rojas to get in July. He's also the one the numbers say to avoid. Trueblood laid it out: his zone rate fell from about 48% to 44% after the trade. His arm angle, 45 to 50 degrees when he was a reliever, dropped to 38. His fastball was 96 out of the bullpen, about 94 as a starter, and 92 by the end of his time in Chicago, and his extension got worse too, so the 92 played like 90 or 91. He walked 24 of the 204 hitters he faced as a Cub and ran a 4.25 ERA.",
-     "The market doesn't care. Trueblood thinks Holmes can beat Imanaga's three years and $51 million and could get something like Nick Martinez's $22 million a year over three. That would pay a 34-year-old through his age-36 season to fix a mechanical problem that might have started with a broken leg, or might just be age. The Cubs were right not to start him in either Wild Card game against San Diego. Paying him $66 million now would undo that judgment. Let someone else take the risk."
+     "Start with the one they got right. Holmes was the name most fans wanted back, because the fit looks perfect on paper. He's a sinkerballer with a 65% ground-ball rate as a Cub, and the Cubs have the best infield defense in the league. Carter Hawkins said as much at the GM meetings.",
+     "The numbers underneath the fit were ugly. A 1.55 ERA in August and an 8.24 ERA in September. An 11.8% walk rate, his worst since he was a Pirates reliever in 2019. Matthew Trueblood reported the rest Monday morning: a fastball that slid to 92 by season's end, a zone rate down from about 48% to 44%, and an arm angle that dropped to 38 degrees. That's not a slump. That's a pitcher whose delivery is changing under him, and he'll be 34 in March.",
+     "The Dodgers paid two years and $34 million with up to $6 million in incentives. That's a smaller deal than the three years at $22 million a year Trueblood thought was possible, and it was still the right one to skip. Jesse Rogers said earlier Monday that a reunion wasn't happening, so the Cubs made this choice, they didn't get outbid on it. Good.",
+     "The bill for Holmes isn't his next contract. It's the last one: Jefferson Rojas, a top-two prospect, for nine starts, zero postseason innings and a walk. That trade stays an F, and it should make Jed Hoyer more careful with prospects at the deadline next July."
     ]
    },
    {
-    "h": "Boyd is the better reunion",
+    "h": "Boyd: the deal they should have made",
     "p": [
-     "Matthew Boyd is the other departing starter the Cubs expected to circle back to, according to Trueblood, and he's the better bet. He's older, turning 36 in February, and 2026 wasn't 2025. But he made 22 starts around a meniscus tear with a 3.91 ERA and a 108 ERA+, and his fastball went up at the end of the year instead of down: 93 mph on average in September, often touching 95. He comes with no qualifying offer and should cost a fraction of Holmes.",
-     "The worry is October. Boyd started Game 1 of the Wild Card Series and gave up first-inning homers to Tatis and Machado. Fine. Nobody is signing him to start Game 1 again. One year buys 140 league-average innings and keeps Steele and Cabrera from being forced into the rotation before they've earned it."
+     "Now the bad one. Boyd got one year and $13 million. Read that again. No second year. No third year to argue about. Thirteen million dollars for a left-hander who made the All-Star team in 2025, posted a 108 ERA+ over 22 starts in 2026, and finished the season averaging 93 mph with his fastball in September and often touching 95. Trueblood reported that Boyd and Holmes were the two departing starters the Cubs expected to circle back to.",
+     "They circled back to neither, and Boyd was the cheap one. This front office spent all November telling us why it wouldn't do things: no third year for Sandoval, no third year for a catcher, no $25 million for Gausman. Fine. Every one of those refusals was about risk on the back end of a contract. Boyd had no back end. He was the lowest-risk rotation upgrade on the market, a one-year bet on a pitcher the Cubs know better than anyone, and Tampa Bay, a team that is famous for finding value, saw the same thing and took it.",
+     "Is Boyd a No. 2? No. Will he make 30 starts at 36? Probably not. But the Cubs' rotation right now behind Trevor Rogers and Hiromi Itoh is Edward Cabrera (5.96 ERA in 2026), Justin Steele (no MLB start since April 2025) and some mix of Javier Assad, Ryan Yarbrough and Jordan Wicks. Boyd at $13 million beats every name on that list for 2027, and it would have cost them about half of what Rogers makes."
     ]
    },
    {
-    "h": "Or trade for Kremer",
+    "h": "What's left, and what to do",
     "p": [
-     "The trade route is open too. Trueblood reports the Cubs have talked to every team shopping a starter. Texas is more likely to move deGrom, Gore or Eovaldi now that it has Imanaga. San Francisco is listening on Logan Webb, and Bruce Levine says the Cubs and White Sox have both monitored him. But Webb costs a real haul, and the Cubs already sent Rojas for Holmes and Caissie for Cabrera. Two more top prospects for a pitcher with a 4.31 ERA and a falling strikeout rate is not the deal.",
-     "Dean Kremer is. He's 30, he'll make around $7 million in his final arbitration year, and Minnesota is open to moving him for young talent and salary room. He's a back-end starter who has flashed more, and Trueblood says he has pitch-shape traits the Cubs like. One year, low cost, no free-agent bidding war. That's the profile of a move this front office should be able to finish in 36 hours."
+     "Trueblood wrote Monday morning that the Cubs will add another starter in the next 36 hours. About 25 of those hours are left. The free-agent shelf is close to empty. Michael Soroka had a 3.41 ERA in 21 starts for Arizona and is the best of what remains, but the Padres are on him and he'd want real money. Casey Mize had a 2.70 ERA for Detroit and a 7.46 ERA after the trade to San Diego. Robbie Ray has a 3.62 ERA over 348 innings since 2025, but his Cy Young peak is long gone.",
+     "The trade market is the better bet. Minnesota is open to moving Dean Kremer, who's due about $7 million in his last arbitration year and has the pitch traits the Cubs like. A mid-level prospect for a year of a dependable No. 4 is the cleanest move left. Texas is more willing to move deGrom, Gore or Eovaldi after signing Imanaga. Logan Webb is the dream, but the Giants want a haul and Bruce Levine's report Monday was interest only.",
+     "My call: Kremer tonight or tomorrow, and if Soroka will take two years, do that too. Then pay Carson Kelly his third year, because Pittsburgh just took Connor Wong off the board and the catcher market is one name deep."
     ]
    },
    {
-    "h": "The bigger miss is still behind the plate",
+    "h": "The grade",
     "p": [
-     "Whatever the starter is, the rest of the week has a second job. Carson Kelly is still the top catcher available and still unsigned Monday morning. The Cubs have refused a three-year deal for any catcher all winter. That rule already cost them Tyler Stephenson. If it costs them Kelly, they open 2027 with Miguel Amaya and Joey Bart, who had an 82 OPS+ split across three teams last year. Amaya can be fine. Bart is a backup. Owen Ayers might be ready by midseason, but a contender doesn't plan around might.",
-     "The ABS numbers make the point too. Kelly was one of the best challengers in the sport behind the plate, and the Cubs' catchers ranked third in baseball at flipping calls. Some of that edge walks out with him."
-    ]
-   },
-   {
-    "h": "The verdict",
-    "p": [
-     "Grade the week so far a B. Rogers and Sato were the right big swings, Itoh is a good bet the Cubs believe in more than anyone, and letting Suzuki go at five years was correct. Losing King to the Padres stings, and the term rules on Sandoval and the catchers have been self-inflicted.",
-     "Finish it right and it's a B+: Boyd for one year or Kremer by trade, plus Kelly's third year. Finish it with Holmes at three years and nobody behind the plate, and the Cubs walk into a long lockout with a rotation built on hope and a lineup that just lost its second-best hitter."
+     "Rogers, Sato and Itoh is a strong week, and I'll keep saying so. But the offseason grade has to account for the cheap moves they didn't make, and Boyd is now the clearest example. I'm moving the front office to a B-. Add a starter and Kelly by Tuesday night and it goes back up to a B+. Do neither, and the Cubs go into a lockout of unknown length with a rotation held together by surgery timelines, and that's a C+."
     ]
    }
   ]
@@ -207,7 +203,7 @@
       "grade": "B-",
       "id": 571510,
       "name": "Matthew Boyd",
-      "note": "108 ERA+ in 22 starts, then two first-inning homers in Game 1."
+      "note": "108 ERA+ in 22 starts, then two first-inning homers in Game 1. Signed with Tampa Bay Nov. 30 (1 yr, $13M)."
      },
      {
       "grade": "B-",
@@ -243,7 +239,7 @@
       "grade": "D",
       "id": 605280,
       "name": "Clay Holmes",
-      "note": "1.55 ERA over his first five starts, 8.24 over his last four."
+      "note": "1.55 ERA in August, 8.24 in September. Signed with the Dodgers Nov. 30 (2 yr, $34M)."
      },
      {
       "grade": "D",
@@ -267,6 +263,16 @@
    },
    {
     "items": [
+     {
+      "name": "Letting Holmes walk (2 yr, $34M to the Dodgers)",
+      "grade": "B",
+      "note": "Correct. 8.24 ERA in September, fastball down to 92. The Rojas trade that got him is the F."
+     },
+     {
+      "name": "Losing Boyd (1 yr, $13M to the Rays)",
+      "grade": "D",
+      "note": "One cheap year of a lefty who finished 2026 touching 95, and the team they 'expected to circle back' never did. Tampa did."
+     },
      {
       "grade": "B",
       "name": "Letting Suzuki walk (5 yr, $110M to San Diego)",
@@ -425,14 +431,9 @@
       "note": "Protects the Detmers trade chip and a Double-A arm with a 27.7% K rate. Correct and routine."
      },
      {
-      "grade": "B",
+      "grade": "B-",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and Itoh are real adds and letting Suzuki walk at five years was right. Missing King and Taira and the no-third-year rules cost them. One more starter is due before Tuesday (Trueblood); Boyd or Kremer plus Kelly's third year makes it a B+."
-     },
-     {
-      "grade": "C",
-      "name": "Holmes reunion interest (per Hawkins)",
-      "note": "Trueblood (Nov. 30): velocity down to 92, arm angle down to 38 degrees, zone rate down. If the interest becomes three years at $22M a year, this drops to a D."
+      "note": "Rogers, Sato and Itoh are real adds, and letting Suzuki and Holmes walk was right. Missing King and Taira, the no-third-year rules, and now losing Boyd at one year, $13M cost them. The promised third starter and Kelly's third year would make it a B+; neither by Tuesday night and it's a C+."
      },
      {
       "grade": "C",
@@ -471,7 +472,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 30 (morning). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 30 (evening). On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -558,5 +559,5 @@
    "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html"
   }
  ],
- "updatedAt": "2026-11-30T09:45-05:00"
+ "updatedAt": "2026-11-30T22:55-05:00"
 }

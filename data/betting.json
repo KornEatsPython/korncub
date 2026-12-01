@@ -1,38 +1,38 @@
 {
  "card": [],
  "futures": {
+  "status": "Posted",
+  "note": "DraftKings moved the Cubs to +2500 by Monday afternoon (CBS Sports), from +2200 last week, after Suzuki and King went to San Diego. FanDuel and FOX have them at +2000. Holmes and Boyd leaving Monday doesn't help. Nothing here is worth a bet until the third starter exists.",
   "items": [
    {
-    "call": "Pass",
-    "implied": "5.0%",
     "market": "Cubs to win 2027 World Series",
-    "note": "+1900 on FOX Sports, shorter than DraftKings' +2500 on Nov. 25. That move came after Itoh and doesn't reflect Suzuki leaving or San Diego loading up. Pass until the rotation behind Rogers and Itoh is more than Cabrera, Steele and Assad.",
-    "odds": "+1900"
+    "odds": "+2500",
+    "implied": "3.8%",
+    "call": "Pass",
+    "note": "DraftKings, Nov. 30. FanDuel's +2000 is the worse number; if you're ever going to bet it, shop for DK's. Not yet: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad."
    },
    {
-    "call": "Pass",
-    "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "The champs priced like a juggernaut. Repeating is hard and this price leaves nothing on the table.",
-    "odds": "+500"
+    "odds": "+500",
+    "implied": "16.7%",
+    "call": "Pass",
+    "note": "The champs, and now in serious talks with Pivetta (Rosenthal). Still priced like a juggernaut."
    },
    {
+    "market": "Padres to win 2027 World Series",
+    "odds": "+2500",
+    "implied": "3.8%",
     "call": "Pass",
-    "implied": "3.2%",
+    "note": "Same price as the Cubs after adding Suzuki, King, Bieber and Abreu. If you want this tier, San Diego's roster got better this week and the Cubs' didn't."
+   },
+   {
     "market": "Pirates to win 2027 World Series",
-    "note": "Just behind the Cubs on the board. The market sees Pittsburgh as a real NL Central threat.",
-    "odds": "+3000"
-   },
-   {
+    "odds": "+3000",
+    "implied": "3.2%",
     "call": "Pass",
-    "implied": "2.0%",
-    "market": "Orioles to win 2027 World Series",
-    "note": "Lost Rogers, paid $125M for Peralta. That's a sideways move priced at 50-1.",
-    "odds": "+5000"
+    "note": "Added Sears and Wong Monday. The market sees them as a real NL Central threat."
    }
-  ],
-  "note": "Cubs still +1900 on FOX Sports' odds page. The rest of the board is DraftKings from Nov. 25 (CBS Sports). Suzuki and King both went to San Diego Sunday and the Cubs' price hasn't moved yet. One more starter before the lockout might hold it; nothing here is worth a bet.",
-  "status": "Posted"
+  ]
  },
  "market": null,
  "mode": "offseason",
@@ -40,12 +40,20 @@
  "props": [],
  "sources": [
   {
-   "title": "FOX Sports: Chicago Cubs odds (Nov. 29)",
-   "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 30)",
+   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
   },
   {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 25)",
-   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+   "title": "FanDuel Sportsbook: World Series 2027 (Nov. 30)",
+   "url": "https://sportsbook.fanduel.com/navigation/mlb"
+  },
+  {
+   "title": "FOX Sports: World Series futures (Nov. 30)",
+   "url": "https://www.foxsports.com/mlb/team-futures?future=World_Series_Champion&id=3613&segmentId=0"
+  },
+  {
+   "title": "FOX Sports: Chicago Cubs odds (Nov. 29)",
+   "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   },
   {
    "title": "FOX Sports: 2027 World Series odds (DraftKings, Nov. 22)",
@@ -62,15 +70,7 @@
   {
    "title": "Covers: 2027 World Series odds (Polymarket, Nov. 22)",
    "url": "https://www.covers.com/mlb/world-series/odds"
-  },
-  {
-   "title": "MLB.com: Cubs, Sato reach 6-year, $120 million deal",
-   "url": "https://www.mlb.com/news/teruaki-sato-cubs-contract"
-  },
-  {
-   "title": "MLB.com: Orioles sign Freddy Peralta",
-   "url": "https://www.mlb.com/news/freddy-peralta-orioles-contract"
   }
  ],
- "updatedAt": "2026-11-30T09:45-05:00"
+ "updatedAt": "2026-11-30T22:55-05:00"
 }
