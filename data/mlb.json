@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T22:39-05:00",
- "date": "2026-11-30",
+ "updatedAt": "2026-12-01T09:40-05:00",
+ "date": "2026-12-01",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,64 +8,63 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Lockout eve and the market is a fire sale: Holmes to the Dodgers, Boyd to the Rays, three extensions before lunch, and the union walked out of Scottsdale still vowing never to take a cap.",
+ "headline": "Lockout day: the union and owners meet one last time, the market is nearly picked clean, and everything freezes at 11:59 p.m. ET.",
  "news": [
   {
-   "title": "MLB heads toward its second lockout in five years",
-   "source": "AP",
-   "date": "2026-11-30",
-   "url": "https://www.local10.com/sports/2026/11/30/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/",
-   "note": "The sides met three hours in Scottsdale Monday, the 24th session of the year, and players vow never to accept a salary cap. David Peterson replaced Tarik Skubal on the union's executive subcommittee."
+   "title": "MLB and the union meet one last time before the lockout",
+   "source": "Bleacher Nation",
+   "date": "2026-12-01",
+   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/",
+   "note": "The sides meet Tuesday and owners are expected to lock out the players at midnight. Taylor doesn't expect real movement before late January."
   },
   {
-   "title": "Dodgers sign Clay Holmes: 2 years, $34M",
-   "source": "ABC7 / ESPN",
-   "date": "2026-11-30",
-   "url": "https://abc7.com/post/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal/20104284/",
-   "note": "The deal includes a $2M signing bonus and up to $6M in incentives. The Dodgers had also talked with Mahle, Pivetta and Soroka."
-  },
-  {
-   "title": "Rays add Boyd; Phillies sign Varsho and Torres",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "Boyd got one year and $13M from Tampa Bay (Passan). Philadelphia gave Varsho and Gleyber Torres one year and $12M each and is nearing a deal with Ramón Laureano."
-  },
-  {
-   "title": "Extension Monday: Rasmussen, Bradley lock in",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "The Rays extended Drew Rasmussen for three years and $60M through 2029. The Twins gave Taj Bradley five years and $72M."
-  },
-  {
-   "title": "Padres chase Soroka after five-deal night",
+   "title": "Where the CBA fight stands: a $258.2M cap and $180.2M floor",
    "source": "MLB.com",
    "date": "2026-11-30",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30",
-   "note": "San Diego still wants pitching and is targeting Michael Soroka (3.41 ERA in 21 starts for Arizona). Catchers Fermin and Campusano could be traded."
+   "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+   "note": "MLB's cap and floor would start in 2028 with a 50/50 revenue split. The union calls a hard cap a non-starter and wants higher pay for young players."
+  },
+  {
+   "title": "Yankees trade José Caballero to the Mariners",
+   "source": "CBS Sports",
+   "date": "2026-11-30",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "New York gets reliever Michael Rucker and prospect Nate Taylor. Caballero hit .231 with 14 homers and 34 steals in 2026."
+  },
+  {
+   "title": "Giants open to trading Rafael Devers",
+   "source": "CBS Sports",
+   "date": "2026-11-30",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "Less than 18 months after acquiring him, San Francisco will listen. Ketel Marte will only approve a trade before the lockout (The Athletic)."
+  },
+  {
+   "title": "Springs back to the Rays; Straw to the Royals",
+   "source": "CBS Sports",
+   "date": "2026-11-30",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "Jeffrey Springs took one year and $4M after a 6.18 ERA for the A's. Myles Straw agreed with Kansas City."
+  },
+  {
+   "title": "Rays extend Rasmussen; Twins lock up Taj Bradley",
+   "source": "CBS Sports",
+   "date": "2026-11-30",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "Rasmussen got three years and $60M through 2029 (Passan). Bradley got five years and $72M after a 4.4-WAR season."
   }
  ],
  "sources": [
   {
-   "title": "AP: MLB heads toward its second lockout in five years",
-   "url": "https://www.local10.com/sports/2026/11/30/mlb-heads-toward-second-lockout-in-5-years-as-players-and-teams-rush-to-complete-deals/"
+   "title": "Bleacher Nation: The final day arrives (Dec. 1)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/"
   },
   {
-   "title": "ABC7 / ESPN: Dodgers sign Clay Holmes: 2 years, $34M",
-   "url": "https://abc7.com/post/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal/20104284/"
+   "title": "MLB.com: Where CBA negotiations stand",
+   "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline"
   },
   {
-   "title": "CBS Sports: Rays add Boyd; Phillies sign Varsho and Torres",
+   "title": "CBS Sports: MLB rumors live",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-  },
-  {
-   "title": "CBS Sports: Extension Monday: Rasmussen, Bradley lock in",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-  },
-  {
-   "title": "MLB.com: Padres chase Soroka after five-deal night",
-   "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-30"
   },
   {
    "title": "MLB Stats API schedule",

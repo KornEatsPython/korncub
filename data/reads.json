@@ -1,21 +1,30 @@
 {
  "articles": [
   {
-   "source": "Chicago Sun-Times",
-   "author": "Vinnie Duber",
-   "date": "2026-11-30",
-   "title": "No Cubs reunions with Clay Holmes, Matthew Boyd as 2026 rotation arms land with Dodgers, Rays",
-   "url": "https://chicago.suntimes.com/cubs/2026/11/30/cubs-clay-holmes-matthew-boyd-2027-rotation-dodgers-rays-mlb-offseason-free-agency-trade-rumors",
-   "take": "The hook is the right one: every pitcher from the Cubs' final 2026 rotation is now gone. Duber lays out the Hawkins quotes about Holmes and Boyd's goodbye speech. It stops short of judgment. Boyd on one year at $13M was a deal the Cubs should have made, and the piece never says so.",
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-01",
+   "title": "The Final Day Arrives, Uninspiring Moments, Holmes, Phillies, Sato, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/",
+   "take": "Taylor gets the Holmes trade exactly right: either letting him walk at two years and $34M was wrong, or acquiring him for Rojas was. It can't be both. The Sato structure read is smart. The rest is lockout mood and clubhouse color, and it never presses the front office on the empty rotation spot.",
    "verdict": "Strong"
   },
   {
-   "source": "Cubbies Crib",
+   "author": "Vinnie Duber",
+   "date": "2026-11-30",
+   "source": "Chicago Sun-Times",
+   "take": "The hook is the right one: every pitcher from the Cubs' final 2026 rotation is now gone. Duber lays out the Hawkins quotes about Holmes and Boyd's goodbye speech. It stops short of judgment. Boyd on one year at $13M was a deal the Cubs should have made, and the piece never says so.",
+   "title": "No Cubs reunions with Clay Holmes, Matthew Boyd as 2026 rotation arms land with Dodgers, Rays",
+   "url": "https://chicago.suntimes.com/cubs/2026/11/30/cubs-clay-holmes-matthew-boyd-2027-rotation-dodgers-rays-mlb-offseason-free-agency-trade-rumors",
+   "verdict": "Strong"
+  },
+  {
    "author": "Jordan Campbell",
    "date": "2026-11-30",
+   "source": "Cubbies Crib",
+   "take": "Calls Holmes a clear fit on his 65% ground-ball rate, then admits his walk rate was the worst since 2019. 'Steal' and 'out of nowhere' oversell it; Jesse Rogers had ruled out a reunion hours earlier. Pointing to Soroka as the pivot is the useful part.",
    "title": "Dodgers ruin Cubs rotation plans and steal Clay Holmes out of nowhere",
    "url": "https://cubbiescrib.com/dodgers-ruin-cubs-rotation-plans-and-steal-clay-holmes-out-of-nowhere",
-   "take": "Calls Holmes a clear fit on his 65% ground-ball rate, then admits his walk rate was the worst since 2019. 'Steal' and 'out of nowhere' oversell it; Jesse Rogers had ruled out a reunion hours earlier. Pointing to Soroka as the pivot is the useful part.",
    "verdict": "Half right"
   },
   {
@@ -44,21 +53,9 @@
    "title": "Cubs' rotation overhaul shouldn't end with Trevor Rogers and Hiromi Itoh",
    "url": "https://cubbiescrib.com/cubs-projected-rotation-shows-why-they-can-t-stop-at-trevor-rogers",
    "verdict": "Half right"
-  },
-  {
-   "author": "Matthew Trueblood",
-   "date": "2026-11-27",
-   "source": "North Side Baseball",
-   "take": "The best reporting of the week on why the Cubs keep losing: Peterson on price, Sandoval on a third year, Gausman at $25M against their ~$20M, and Griffin on a call back that never came. It lays out Holmes' ask (3 yr, $50M+) and the Cubs' reluctance, and names the live four. It's sourced and specific. It also quietly confirms that the front office's own term rule is doing the damage.",
-   "title": "Who's Left for Cubs to Pursue After Latest Flurry of Starters Go Elsewhere",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592",
-   "verdict": "Must read"
   }
  ],
  "column": {
-  "title": "Zero for five",
-  "dek": "Every starter from the Cubs' final 2026 rotation is gone. Holmes leaving was right. Boyd leaving was the mistake of the week.",
-  "date": "2026-11-30",
   "body": [
    {
     "h": "The whole rotation walked",
@@ -98,7 +95,10 @@
      "Rogers, Sato and Itoh is a strong week, and I'll keep saying so. But the offseason grade has to account for the cheap moves they didn't make, and Boyd is now the clearest example. I'm moving the front office to a B-. Add a starter and Kelly by Tuesday night and it goes back up to a B+. Do neither, and the Cubs go into a lockout of unknown length with a rotation held together by surgery timelines, and that's a C+."
     ]
    }
-  ]
+  ],
+  "date": "2026-11-30",
+  "dek": "Every starter from the Cubs' final 2026 rotation is gone. Holmes leaving was right. Boyd leaving was the mistake of the week.",
+  "title": "Zero for five"
  },
  "grades": {
   "groups": [
@@ -264,13 +264,13 @@
    {
     "items": [
      {
-      "name": "Letting Holmes walk (2 yr, $34M to the Dodgers)",
       "grade": "B",
+      "name": "Letting Holmes walk (2 yr, $34M to the Dodgers)",
       "note": "Correct. 8.24 ERA in September, fastball down to 92. The Rojas trade that got him is the F."
      },
      {
-      "name": "Losing Boyd (1 yr, $13M to the Rays)",
       "grade": "D",
+      "name": "Losing Boyd (1 yr, $13M to the Rays)",
       "note": "One cheap year of a lefty who finished 2026 touching 95, and the team they 'expected to circle back' never did. Tampa did."
      },
      {
@@ -472,7 +472,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Nov. 30 (evening). On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 1 (morning), lockout day. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -559,5 +559,5 @@
    "url": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-ryan-yarbrough.html"
   }
  ],
- "updatedAt": "2026-11-30T22:55-05:00"
+ "updatedAt": "2026-12-01T09:42-05:00"
 }

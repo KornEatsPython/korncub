@@ -1,38 +1,38 @@
 {
  "card": [],
  "futures": {
-  "status": "Posted",
-  "note": "DraftKings moved the Cubs to +2500 by Monday afternoon (CBS Sports), from +2200 last week, after Suzuki and King went to San Diego. FanDuel and FOX have them at +2000. Holmes and Boyd leaving Monday doesn't help. Nothing here is worth a bet until the third starter exists.",
   "items": [
    {
+    "call": "Pass",
+    "implied": "3.8%",
     "market": "Cubs to win 2027 World Series",
-    "odds": "+2500",
-    "implied": "3.8%",
-    "call": "Pass",
-    "note": "DraftKings, Nov. 30. FanDuel's +2000 is the worse number; if you're ever going to bet it, shop for DK's. Not yet: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad."
+    "note": "DraftKings, Nov. 30. FanDuel's +2000 is the worse number; if you're ever going to bet it, shop for DK's. Not yet: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad.",
+    "odds": "+2500"
    },
    {
-    "market": "Brewers to win 2027 World Series",
-    "odds": "+500",
+    "call": "Pass",
     "implied": "16.7%",
-    "call": "Pass",
-    "note": "The champs, and now in serious talks with Pivetta (Rosenthal). Still priced like a juggernaut."
+    "market": "Brewers to win 2027 World Series",
+    "note": "The champs, and now in serious talks with Pivetta (Rosenthal). Still priced like a juggernaut.",
+    "odds": "+500"
    },
    {
-    "market": "Padres to win 2027 World Series",
-    "odds": "+2500",
+    "call": "Pass",
     "implied": "3.8%",
-    "call": "Pass",
-    "note": "Same price as the Cubs after adding Suzuki, King, Bieber and Abreu. If you want this tier, San Diego's roster got better this week and the Cubs' didn't."
+    "market": "Padres to win 2027 World Series",
+    "note": "Same price as the Cubs after adding Suzuki, King, Bieber and Abreu. If you want this tier, San Diego's roster got better this week and the Cubs' didn't.",
+    "odds": "+2500"
    },
    {
-    "market": "Pirates to win 2027 World Series",
-    "odds": "+3000",
-    "implied": "3.2%",
     "call": "Pass",
-    "note": "Added Sears and Wong Monday. The market sees them as a real NL Central threat."
+    "implied": "3.2%",
+    "market": "Pirates to win 2027 World Series",
+    "note": "Added Sears and Wong Monday. The market sees them as a real NL Central threat.",
+    "odds": "+3000"
    }
-  ]
+  ],
+  "note": "DraftKings has the Cubs at +2500 (CBS Sports, Nov. 30), level with the Padres; FanDuel is +2000. No Cubs move since Holmes and Boyd left. Nothing here is worth a bet until the third starter exists, and after tonight nobody can sign one until the lockout ends.",
+  "status": "Posted"
  },
  "market": null,
  "mode": "offseason",
@@ -72,5 +72,5 @@
    "url": "https://www.covers.com/mlb/world-series/odds"
   }
  ],
- "updatedAt": "2026-11-30T22:55-05:00"
+ "updatedAt": "2026-12-01T09:42-05:00"
 }
