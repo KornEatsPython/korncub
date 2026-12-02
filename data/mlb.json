@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:40-05:00",
+ "updatedAt": "2026-12-01T22:40-05:00",
  "date": "2026-12-01",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,62 +8,67 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Lockout day: the union and owners meet one last time, the market is nearly picked clean, and everything freezes at 11:59 p.m. ET.",
+ "headline": "Baseball goes dark at 12:01 a.m.: Manfred locked the players out over the cap, and the Padres spent the last day like the doors were closing.",
  "news": [
   {
-   "title": "MLB and the union meet one last time before the lockout",
-   "source": "Bleacher Nation",
+   "title": "MLB will lock out the players at 12:01 a.m. ET Wednesday",
+   "source": "RotoBaller (MLB letter)",
    "date": "2026-12-01",
-   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/",
-   "note": "The sides meet Tuesday and owners are expected to lock out the players at midnight. Taylor doesn't expect real movement before late January."
+   "url": "https://www.rotoballer.com/player-news/michael-soroka-agrees-to-contract-with-brewers/2009785",
+   "note": "Manfred says the lockout is meant to 'motivate the parties' and avoid a repeat of 1994. The union calls the cap 'the nuclear bomb' and says MLB is holding the game hostage."
   },
   {
-   "title": "Where the CBA fight stands: a $258.2M cap and $180.2M floor",
-   "source": "MLB.com",
-   "date": "2026-11-30",
-   "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
-   "note": "MLB's cap and floor would start in 2028 with a 50/50 revenue split. The union calls a hard cap a non-starter and wants higher pay for young players."
+   "title": "Padres acquire Jarren Duran from the Red Sox",
+   "source": "Field Level Media",
+   "date": "2026-12-01",
+   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/",
+   "note": "Boston gets prospects Ryan Lynch, Alex Conover and Kannon Kemp. Duran hit .207 with a .627 OPS in 2026 and joins Suzuki in a rebuilt San Diego outfield."
   },
   {
-   "title": "Yankees trade José Caballero to the Mariners",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "New York gets reliever Michael Rucker and prospect Nate Taylor. Caballero hit .231 with 14 homers and 34 steals in 2026."
+   "title": "Brewers sign Michael Soroka: 1 year, $16.5M",
+   "source": "AP via Newsday",
+   "date": "2026-12-01",
+   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632",
+   "note": "The champs add a 3.41-ERA starter on a one-year deal with $2M in innings bonuses. Soroka declined a $10M mutual option with Arizona."
   },
   {
-   "title": "Giants open to trading Rafael Devers",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "Less than 18 months after acquiring him, San Francisco will listen. Ketel Marte will only approve a trade before the lockout (The Athletic)."
+   "title": "Nationals sign Nick Pivetta: 1 year, $10M plus bonuses",
+   "source": "AP via Newsday",
+   "date": "2026-12-01",
+   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781",
+   "note": "Up to $8.25M in performance bonuses and a conditional 2028 club option tied to his elbow. He made eight starts in 2026."
   },
   {
-   "title": "Springs back to the Rays; Straw to the Royals",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "Jeffrey Springs took one year and $4M after a 6.18 ERA for the A's. Myles Straw agreed with Kansas City."
-  },
-  {
-   "title": "Rays extend Rasmussen; Twins lock up Taj Bradley",
-   "source": "CBS Sports",
-   "date": "2026-11-30",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "Rasmussen got three years and $60M through 2029 (Passan). Bradley got five years and $72M after a 4.4-WAR season."
+   "title": "Mason Miller, Padres agree to 6-year, $83M extension",
+   "source": "ESPN",
+   "date": "2026-12-01",
+   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
+   "note": "Miller had a 1.67 ERA, 38 saves and 129 strikeouts in 70 innings. Another piece of San Diego's near-$400M two-day spree."
   }
  ],
  "sources": [
   {
-   "title": "Bleacher Nation: The final day arrives (Dec. 1)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/"
+   "title": "RotoBaller: MLB says lockout is coming (Manfred letter, Dec. 1)",
+   "url": "https://www.rotoballer.com/player-news/michael-soroka-agrees-to-contract-with-brewers/2009785"
   },
   {
-   "title": "MLB.com: Where CBA negotiations stand",
-   "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline"
+   "title": "Field Level Media: Padres acquire Jarren Duran for 3 prospects (Dec. 1)",
+   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/"
   },
   {
-   "title": "CBS Sports: MLB rumors live",
+   "title": "AP via Newsday: Brewers reach 1-year, $16.5M deal with Soroka (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632"
+  },
+  {
+   "title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"
+  },
+  {
+   "title": "ESPN: Mason Miller, Padres reach 6-year, $83M extension (Dec. 1)",
+   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension"
+  },
+  {
+   "title": "CBS Sports: MLB rumors live (Dec. 1)",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   },
   {

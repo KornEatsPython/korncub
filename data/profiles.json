@@ -47,7 +47,7 @@
     "1.9 bWAR"
    ],
    "role": "C",
-   "status": "Free agent; still unsigned Nov. 30 night (CBS). Cubs reluctant to go three years (Trueblood, Nov. 25). Last open box before the lockout.",
+   "status": "Free agent · unsigned going into the lockout",
    "take": "Kelly gave the Cubs a .254/.335/.402 line with 27 homers over two years on an $11.5M deal, and a 97 OPS+ with 1.9 bWAR in 2026. With Jeffers back in Minnesota and Stephenson back in Cincinnati, he's the last starting catcher on the market, and a rival exec says three years is out there. The Cubs won't go there. Without him, catcher is the weakest spot in the lineup.",
    "verdict": "Give him the third year. There's nobody else."
   },
@@ -200,7 +200,7 @@
     ".816 OPS vs. righties"
    ],
    "role": "LF",
-   "status": "Free agent · no QO · Mariners linked (Morosi), then cooled (Jude)",
+   "status": "Free agent · Blue Jays interest (Bannon); not expected back (Jesse Rogers)",
    "take": "Happ is a four-time Gold Glove winner and a finalist again, with a 103 OPS+ and 2.9 bWAR. He also hit .218, struck out 189 times, and posted a .484 OPS against lefties, which put him in a platoon by September. A $23.15M qualifying offer is more than he's worth, and he might accept it. The Cubs need a better left fielder, not a pricier version of this one. The Cubs passed on the QO Monday, which tells you they thought he'd take it.",
    "verdict": "Let him go unless the price drops."
   },
@@ -283,7 +283,7 @@
     "Age 29"
    ],
    "role": "SP",
-   "status": "Signed Nov. 25 (official) · 5 years, $120M · Introductory press conference Tuesday, Dec. 1",
+   "status": "Signed Nov. 25 (official) · 5 years, $120M · Introduced Dec. 1",
    "take": "Rogers rebuilt himself in Baltimore: a 3.16 ERA over 279 1/3 innings and 48 starts since 2025, with a 23.2% strikeout rate and a 6.1% walk rate. The 2026 line (4.03 ERA) hides a 6.84 ERA through May and a 2.90 ERA with a 2.89 FIP over his last 20 starts. The fastball is back to 93.8 mph and hitters are at .204 against it. He's 29 and just made 30 starts for the first time. At $24M a year he's priced like a No. 2, which is what he is. The Cubs need him to pitch like a No. 1 until someone else arrives.",
    "verdict": "The No. 1 starter, for now. A fair price for the best lefty left."
   },
@@ -320,24 +320,6 @@
    "status": "Trade target (Guardians)",
    "take": "Kwan hit .282/.382/.349 with three homers and 5.3 bWAR in 2026, mostly leading off, and ranked sixth in the majors in fWAR from June 30 on. He's won four straight Gold Gloves in left. Cleveland is expected to shop him with one year of control left. For about $11M he'd keep the Cubs' defense elite, but he doesn't fix a lineup that's losing a 131-OPS+ bat.",
    "verdict": "Elite glove, contact bat, no power. A one-year bridge in left, not a Suzuki replacement."
-  },
-  "680776": {
-   "contract": "Arbitration-eligible; projected upward of $11M for 2027 (Bleacher Nation)",
-   "minus": [
-    "2026 production dropped off",
-    "Arbitration salary climbing",
-    "Costs prospects the Cubs need for pitching"
-   ],
-   "name": "Jarren Duran",
-   "plus": [
-    "Real everyday corner bat",
-    "Boston has to move an outfielder",
-    "No free-agent money required"
-   ],
-   "role": "OF",
-   "status": "Tendered by Boston, Nov. 20; trade candidate",
-   "take": "Mooney (The Athletic) says the Cubs have evaluated him as a change-of-scenery add before Friday's tender deadline. Boston's Bauers deal leaves no spot, and Bleacher Nation expects a non-tender. That's the Cubs' price: free agent money, no prospect. At $11M plus a chip, pass. As a cheap lefty bat against righties in left, he's worth it.",
-   "verdict": "Wait for the non-tender. Don't pay a prospect for him."
   },
   "682634": {
    "contract": "Pre-arbitration",
@@ -434,7 +416,7 @@
     "22 years old"
    ],
    "role": "UT",
-   "status": "Pre-arbitration",
+   "status": "Pre-arbitration · Trade chip: Cubs-Yankees talks for pitching (Trueblood, Dec. 1); extension also discussed",
    "take": "The 22-year-old switch-hitter covered short while Swanson was out and hit .261/.321/.402 (99 OPS+). His .315 wOBA sat 32 points above his .283 xwOBA, the biggest gap among Cubs regulars. He's a nice depth piece at 22. Penciling him in as a starting corner outfielder would be a mistake. Hawkins sees him as an outfielder but says he 'will need to put himself in a better position defensively.' He's barely played there. Hawkins now names him first among the in-house corner options.",
    "verdict": "Useful and versatile, riding the luckiest bat on the team."
   },
@@ -451,7 +433,7 @@
     "Versatile"
    ],
    "role": "UT · Corner OF candidate",
-   "status": "Pre-arbitration",
+   "status": "Pre-arbitration · Trade chip: Cubs-Yankees talks for pitching (Trueblood, Dec. 1)",
    "take": "Shaw played 77 games around the diamond and hit .237/.327/.410 (102 OPS+). Statcast thinks that was generous: a .303 xwOBA and .353 xSLG. He hit lefties (.841 OPS) and struggled against righties (.640). The glove in the outfield was real: +2 OAA and +3 DRS in 34 games, mostly in right (MLB.com). MLB.com now calls him the leading in-house option for the open corner. As an everyday corner bat, he's a downgrade from Happ or Suzuki.",
    "verdict": "Gets the first crack at a corner. Hasn't earned it yet."
   },
@@ -476,5 +458,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-12-01T09:42-05:00"
+ "updatedAt": "2026-12-01T22:44-05:00"
 }

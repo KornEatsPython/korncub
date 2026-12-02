@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:40-05:00",
+ "updatedAt": "2026-12-01T22:40-05:00",
  "season": 2026,
  "gameType": "Regular season",
  "team": {
@@ -738,7 +738,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Signed with Padres"
    },
    {
     "id": 664023,
@@ -966,7 +966,7 @@
     "min": 5,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Signed with Rays"
    }
   ]
  },

@@ -6,21 +6,21 @@
     "call": "Pass",
     "implied": "3.8%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings, Nov. 30. FanDuel's +2000 is the worse number; if you're ever going to bet it, shop for DK's. Not yet: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad.",
+    "note": "DraftKings, Nov. 30. FanDuel's +2000 is the worse number. Still no: they went into the lockout with Cabrera, Steele and Assad behind Rogers and Itoh.",
     "odds": "+2500"
    },
    {
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "The champs, and now in serious talks with Pivetta (Rosenthal). Still priced like a juggernaut.",
+    "note": "The champs added Soroka Tuesday (1 yr, $16.5M). Pivetta went to Washington instead. Still priced like a juggernaut; no value at +500.",
     "odds": "+500"
    },
    {
     "call": "Pass",
     "implied": "3.8%",
     "market": "Padres to win 2027 World Series",
-    "note": "Same price as the Cubs after adding Suzuki, King, Bieber and Abreu. If you want this tier, San Diego's roster got better this week and the Cubs' didn't.",
+    "note": "Added Duran and extended Mason Miller Tuesday, on top of Suzuki, King, Bieber and Abreu. Same price as the Cubs (Nov. 30) with a clearly better winter. If you want this tier, it's San Diego.",
     "odds": "+2500"
    },
    {
@@ -31,7 +31,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "DraftKings has the Cubs at +2500 (CBS Sports, Nov. 30), level with the Padres; FanDuel is +2000. No Cubs move since Holmes and Boyd left. Nothing here is worth a bet until the third starter exists, and after tonight nobody can sign one until the lockout ends.",
+  "note": "Odds as of Nov. 30 (DraftKings via CBS; FanDuel). The lockout froze the board's inputs: no Cubs starter move before it, and nobody can sign one until it ends. Nothing here is a bet until the rotation exists.",
   "status": "Posted"
  },
  "market": null,
@@ -39,6 +39,22 @@
  "pass": "No Cubs game until the spring opener on Feb. 19. No daily pick in the offseason.",
  "props": [],
  "sources": [
+  {
+   "title": "AP via Newsday: Brewers reach 1-year, $16.5M deal with Soroka (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632"
+  },
+  {
+   "title": "Field Level Media: Padres acquire Jarren Duran for 3 prospects (Dec. 1)",
+   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/"
+  },
+  {
+   "title": "ESPN: Mason Miller, Padres reach 6-year, $83M extension (Dec. 1)",
+   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension"
+  },
+  {
+   "title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"
+  },
   {
    "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 30)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds/"
@@ -72,5 +88,5 @@
    "url": "https://www.covers.com/mlb/world-series/odds"
   }
  ],
- "updatedAt": "2026-12-01T09:42-05:00"
+ "updatedAt": "2026-12-01T22:44-05:00"
 }
