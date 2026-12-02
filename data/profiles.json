@@ -47,7 +47,7 @@
     "1.9 bWAR"
    ],
    "role": "C",
-   "status": "Free agent · unsigned going into the lockout",
+   "status": "Free agent · unsigned at the lockout (sources expected a deal by Dec. 1; Trueblood)",
    "take": "Kelly gave the Cubs a .254/.335/.402 line with 27 homers over two years on an $11.5M deal, and a 97 OPS+ with 1.9 bWAR in 2026. With Jeffers back in Minnesota and Stephenson back in Cincinnati, he's the last starting catcher on the market, and a rival exec says three years is out there. The Cubs won't go there. Without him, catcher is the weakest spot in the lineup.",
    "verdict": "Give him the third year. There's nobody else."
   },
@@ -99,7 +99,7 @@
     "Lefty who can go multiple innings or spot start"
    ],
    "role": "LHP / swingman",
-   "status": "Agreed Nov. 27 · 1 yr, $2.5M + 2028 option (Murray; Sherman)",
+   "status": "Signed Dec. 1 (official) · 1 year, $2.5M, $3.5M 2028 option",
    "take": "Yarbrough gave the Yankees a 3.69 ERA over 63 1/3 innings in 38 games in 2026, with 49 strikeouts and 23 walks and two starts. He's 34 and has never been a strikeout pitcher. What he is: a lefty who can cover three innings, take a spot start and soak up the innings that a rotation full of rehabbing arms will leave behind.",
    "verdict": "Right buy at the right price. The long man and sixth starter, not the fifth."
   },
@@ -200,7 +200,7 @@
     ".816 OPS vs. righties"
    ],
    "role": "LF",
-   "status": "Free agent · Blue Jays interest (Bannon); not expected back (Jesse Rogers)",
+   "status": "Free agent · unsigned at the lockout; Blue Jays interest (Bannon)",
    "take": "Happ is a four-time Gold Glove winner and a finalist again, with a 103 OPS+ and 2.9 bWAR. He also hit .218, struck out 189 times, and posted a .484 OPS against lefties, which put him in a platoon by September. A $23.15M qualifying offer is more than he's worth, and he might accept it. The Cubs need a better left fielder, not a pricier version of this one. The Cubs passed on the QO Monday, which tells you they thought he'd take it.",
    "verdict": "Let him go unless the price drops."
   },
@@ -416,7 +416,7 @@
     "22 years old"
    ],
    "role": "UT",
-   "status": "Pre-arbitration · Trade chip: Cubs-Yankees talks for pitching (Trueblood, Dec. 1); extension also discussed",
+   "status": "Under control through 2032 · extension talks and trade chip; a Cubs trade got close Dec. 1 and died (Trueblood)",
    "take": "The 22-year-old switch-hitter covered short while Swanson was out and hit .261/.321/.402 (99 OPS+). His .315 wOBA sat 32 points above his .283 xwOBA, the biggest gap among Cubs regulars. He's a nice depth piece at 22. Penciling him in as a starting corner outfielder would be a mistake. Hawkins sees him as an outfielder but says he 'will need to put himself in a better position defensively.' He's barely played there. Hawkins now names him first among the in-house corner options.",
    "verdict": "Useful and versatile, riding the luckiest bat on the team."
   },
@@ -456,7 +456,26 @@
    "status": "Signed Nov. 25 (official) · 6 years, $120M · Introduced Nov. 30",
    "take": "Sato won the 2026 Central League Triple Crown for Hanshin: .306/.383/.609, 39 homers, 106 RBI in 143 games, after 40 homers and a .924 OPS in 2025. He led NPB in hard-hit rate with an 18.4% barrel rate. The holes are just as real: a 66% contact rate against a 77% MLB average, a 17.3% swinging-strike rate and a nearly 36% chase rate. He's a third baseman who committed an NPB-worst 43 errors in 2023-24, so he goes to a corner outfield spot. Murakami's 35 homers in 127 games last year say this profile can translate. Expect 30 homers and a strikeout rate near 30%.",
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
+  },
+  "808955": {
+   "name": "Hiromi Itoh",
+   "role": "SP",
+   "status": "Signed Dec. 1 (official) · 1 year, $8M",
+   "contract": "1 year, $8M guaranteed: $7M for 2027, $11M club option for 2028 with a $1M buyout, plus performance bonuses (Feinsand; Montemurro).",
+   "verdict": "Great value for a No. 4. Not the No. 3 they needed.",
+   "take": "Itoh starred for six years with Nippon-Ham. In 2026 he had a 3.18 ERA with 159 strikeouts and 34 walks in 172 2/3 innings, a 4.7% walk rate. In 2025 he won the Sawamura Award with a 2.52 ERA and 195 strikeouts in 196 2/3 innings. Hoyer called him an 'elite strike thrower' without top-end velocity. At 29, on one year and $8M with a cheap option, he's the best value deal of the Cubs' winter. Strike-throwers without velocity can get hit in their first MLB year, and that's the risk.",
+   "plus": [
+    "4.7% walk rate in 2026",
+    "2025 Sawamura Award (2.52 ERA, 195 K)",
+    "172 2/3 innings in 2026: built for volume",
+    "Cheap 2028 club option"
+   ],
+   "minus": [
+    "No top-end velocity (Hoyer)",
+    "First MLB season",
+    "Strikeouts dipped from 195 to 159"
+   ]
   }
  },
- "updatedAt": "2026-12-01T22:44-05:00"
+ "updatedAt": "2026-12-02T09:44-05:00"
 }

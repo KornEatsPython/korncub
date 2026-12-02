@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T22:40-05:00",
- "date": "2026-12-01",
+ "updatedAt": "2026-12-02T09:41-05:00",
+ "date": "2026-12-02",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,72 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Baseball goes dark at 12:01 a.m.: Manfred locked the players out over the cap, and the Padres spent the last day like the doors were closing.",
+ "headline": "Day 1 of the lockout: no games, no deals, no talks scheduled, and Marte, Arozarena and Happ all still waiting for a phone that can't ring.",
  "news": [
   {
-   "title": "MLB will lock out the players at 12:01 a.m. ET Wednesday",
-   "source": "RotoBaller (MLB letter)",
+   "title": "MLB locks out the players at 12:01 a.m. ET",
+   "source": "MLB.com",
+   "date": "2026-12-02",
+   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+   "note": "Tuesday's session broke off early with no more meetings set, and the owners locked out the players at midnight. Eight clubs, including the Dodgers, Mets, Yankees and Cubs, would have to cut payroll under MLB's proposed $258.2M cap."
+  },
+  {
+   "title": "Ketel Marte stays a Diamondback",
+   "source": "ClutchPoints",
    "date": "2026-12-01",
-   "url": "https://www.rotoballer.com/player-news/michael-soroka-agrees-to-contract-with-brewers/2009785",
-   "note": "Manfred says the lockout is meant to 'motivate the parties' and avoid a repeat of 1994. The union calls the cap 'the nuclear bomb' and says MLB is holding the game hostage."
+   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout",
+   "note": "Marte would only waive his no-trade rights before the lockout, and Arizona never brought him a deal (Heyman). Talks can resume once a new CBA is signed."
+  },
+  {
+   "title": "Cardinals sign Fairbanks; Blue Jays get Seymour",
+   "source": "CBS Sports",
+   "date": "2026-12-01",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "St. Louis signed Pete Fairbanks for one year and $4M (The Athletic). Toronto traded for Giants reliever Carson Seymour (ESPN) in one of the last deals before the freeze."
   },
   {
    "title": "Padres acquire Jarren Duran from the Red Sox",
-   "source": "Field Level Media",
+   "source": "CBS Sports",
    "date": "2026-12-01",
-   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/",
-   "note": "Boston gets prospects Ryan Lynch, Alex Conover and Kannon Kemp. Duran hit .207 with a .627 OPS in 2026 and joins Suzuki in a rebuilt San Diego outfield."
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
+   "note": "San Diego's last big swing before the lockout, on top of Suzuki, King, Bieber and the Mason Miller extension. The Padres moved to +2000 to win the World Series."
   },
   {
-   "title": "Brewers sign Michael Soroka: 1 year, $16.5M",
-   "source": "AP via Newsday",
-   "date": "2026-12-01",
-   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632",
-   "note": "The champs add a 3.41-ERA starter on a one-year deal with $2M in innings bonuses. Soroka declined a $10M mutual option with Arizona."
-  },
-  {
-   "title": "Nationals sign Nick Pivetta: 1 year, $10M plus bonuses",
-   "source": "AP via Newsday",
-   "date": "2026-12-01",
-   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781",
-   "note": "Up to $8.25M in performance bonuses and a conditional 2028 club option tied to his elbow. He made eight starts in 2026."
-  },
-  {
-   "title": "Mason Miller, Padres agree to 6-year, $83M extension",
-   "source": "ESPN",
-   "date": "2026-12-01",
-   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
-   "note": "Miller had a 1.67 ERA, 38 saves and 129 strikeouts in 70 innings. Another piece of San Diego's near-$400M two-day spree."
+   "title": "Post-lockout World Series board: Dodgers +350, Brewers +500",
+   "source": "SI",
+   "date": "2026-12-02",
+   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers",
+   "note": "The Mets are up to +1300 after Skubal. The Cubs sit at +2200, just behind the Padres and Phillies at +2000."
   }
  ],
  "sources": [
   {
-   "title": "RotoBaller: MLB says lockout is coming (Manfred letter, Dec. 1)",
-   "url": "https://www.rotoballer.com/player-news/michael-soroka-agrees-to-contract-with-brewers/2009785"
+   "title": "MLB.com: MLB locks out the players at 12:01 a.m. ET",
+   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
   },
   {
-   "title": "Field Level Media: Padres acquire Jarren Duran for 3 prospects (Dec. 1)",
-   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/"
+   "title": "ClutchPoints: Ketel Marte stays a Diamondback",
+   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout"
   },
   {
-   "title": "AP via Newsday: Brewers reach 1-year, $16.5M deal with Soroka (Dec. 1)",
-   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632"
-  },
-  {
-   "title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)",
-   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"
-  },
-  {
-   "title": "ESPN: Mason Miller, Padres reach 6-year, $83M extension (Dec. 1)",
-   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension"
-  },
-  {
-   "title": "CBS Sports: MLB rumors live (Dec. 1)",
+   "title": "CBS Sports: Cardinals sign Fairbanks; Blue Jays get Seymour",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   },
   {
-   "title": "MLB Stats API schedule",
-   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
+   "title": "CBS Sports: Padres acquire Jarren Duran from the Red Sox",
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
+  },
+  {
+   "title": "SI: Post-lockout World Series board: Dodgers +350, Brewers +500",
+   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"
   }
  ]
 }
