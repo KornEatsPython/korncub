@@ -1,12 +1,12 @@
 {
  "articles": [
   {
-   "source": "North Side Baseball",
    "author": "Matthew Trueblood",
    "date": "2026-12-02",
+   "source": "North Side Baseball",
+   "take": "Argues the Cubs ran the standard Hoyer play (two big deals for targeted players, then stop) and that the bet can't be graded until the thaw. The news inside it is better than the thesis: a Cubs trade got close and died, and Kelly, Happ and Lowe were expected to sign and didn't. He's right that the market they return to isn't empty, and right that a sprint is the worst setting for Hoyer. He's too kind in calling it a coin flip.",
    "title": "A Big Risk You Can't Evaluate for a While: Cubs Betting on Finishing Offseason After Lockout",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/a-big-risk-you-cant-evaluate-for-a-while-cubs-betting-on-finishing-offseason-after-lockout-r3604",
-   "take": "Argues the Cubs ran the standard Hoyer play (two big deals for targeted players, then stop) and that the bet can't be graded until the thaw. The news inside it is better than the thesis: a Cubs trade got close and died, and Kelly, Happ and Lowe were expected to sign and didn't. He's right that the market they return to isn't empty, and right that a sprint is the worst setting for Hoyer. He's too kind in calling it a coin flip.",
    "verdict": "Must read"
   },
   {
@@ -56,9 +56,6 @@
   }
  ],
  "column": {
-  "title": "The bet Hoyer made at midnight",
-  "dek": "The Cubs walked into the lockout with two big signings, two cheap ones and a trade that almost happened. Hoyer is betting he can finish the winter in a sprint. Nothing about his record says he sprints well.",
-  "date": "2026-12-02",
   "body": [
    {
     "h": "What the freeze locked in",
@@ -97,7 +94,10 @@
      "The futures market has the Cubs at +2200 this morning, a tick shorter than before the lockout, with the Padres at +2000 and the Brewers at +500. That price assumes Hoyer finishes the job. Nothing he did Tuesday night proves he will. Until there's a third starter on this roster, the Cubs are a team that spent $240M on two players and still has three question marks in its rotation."
     ]
    }
-  ]
+  ],
+  "date": "2026-12-02",
+  "dek": "The Cubs walked into the lockout with two big signings, two cheap ones and a trade that almost happened. Hoyer is betting he can finish the winter in a sprint. Nothing about his record says he sprints well.",
+  "title": "The bet Hoyer made at midnight"
  },
  "grades": {
   "groups": [
@@ -606,5 +606,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-02T09:44-05:00"
+ "updatedAt": "2026-12-02T22:42-05:00"
 }

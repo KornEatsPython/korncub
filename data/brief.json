@@ -114,10 +114,10 @@
     "slot": "SP1"
    },
    {
+    "id": 808955,
     "name": "Hiromi Itoh",
     "note": "Official Dec. 1: one year, $8M ($7M for 2027, $11M club option for 2028 with a $1M buyout, plus performance bonuses; Montemurro, Tribune; Jesse Rogers, ESPN). 29, 2025 Sawamura winner. 3.18 ERA, 159 K in 172 2/3 innings for Nippon-Ham in 2026. Hoyer: 'elite strike thrower... not top-end velocity.'",
-    "slot": "SP2",
-    "id": 808955
+    "slot": "SP2"
    },
    {
     "id": 665795,
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 1 of the lockout, and the Cubs are frozen a starter short. A trade got close Tuesday night and died (Trueblood), so the rotation behind Rogers and Itoh is Cabrera, Steele and Assad until the owners and players stop staring.",
+ "headline": "Day 1 of the lockout ended with the union swinging and the Cubs a starter short. Meyer says no cap, ever; talks are expected to resume this month, and Bruce Levine says the Cubs Convention is the first casualty.",
  "injuries": [
   {
    "id": 690990,
@@ -207,7 +207,7 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "The lockout started at 12:01 a.m. ET. No signings, no trades, no contact between clubs and 40-man players until there's a new CBA. No talks are scheduled.",
+  "The lockout started at 12:01 a.m. ET Wednesday. No signings, no trades, no contact between clubs and 40-man players until there's a new CBA. No session is scheduled, but both sides expect talks to resume this month (AP).",
   "Still open when it thaws: a third starter, a catcher, left field and DH. Kelly, Happ and Brandon Lowe were all expected to sign by Tuesday night (Trueblood). None did, so all three are still there.",
   "The money is there: roughly $15M under the $244M tax line the Cubs planned to stay below. The thaw will be a sprint, and Hoyer's value-first style is built for the opposite.",
   "Spring games are scheduled from Feb. 19. Whether they happen depends on the cap fight; the union calls a cap the 'nuclear bomb.'"
@@ -694,6 +694,22 @@
  ],
  "sources": [
   {
+   "title": "theScore (AP): MLBPA head: Players won't be bullied into salary cap (Dec. 2)",
+   "url": "https://www.thescore.com/mlb/news/3673477"
+  },
+  {
+   "title": "CubsHQ: Cubs expected to cancel 2027 Cubs Convention (Levine, Dec. 2)",
+   "url": "https://www.cubshq.com/cubs-baseball/news/cubs-expected-to-cancel-2027-cubs-convention-34392"
+  },
+  {
+   "title": "Baseball America: MLB Rule 5 draft postponed amid lockout (Dec. 2)",
+   "url": "https://www.baseballamerica.com/stories/mlb-rule-5-draft-postponed-amid-lockout/"
+  },
+  {
+   "title": "Heavy: Cubs sign Buddy Kennedy to minor league deal (Dec. 2)",
+   "url": "https://heavy.com/sports/mlb/toronto-blue-jays/buddy-kennedy-quietly-signs/"
+  },
+  {
    "title": "North Side Baseball: Cubs betting on finishing offseason after lockout (Trueblood, Dec. 2)",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/a-big-risk-you-cant-evaluate-for-a-while-cubs-betting-on-finishing-offseason-after-lockout-r3604"
   },
@@ -812,23 +828,31 @@
  ],
  "stats": [
   {
-   "value": "0 of 5",
-   "label": "Starters from the Cubs' final 2026 rotation who'll pitch for them in 2027: Holmes (Dodgers), Boyd (Rays), Imanaga (Rangers), Peterson (Rockies), Gausman (Tigers)."
+   "label": "Starters from the Cubs' final 2026 rotation who'll pitch for them in 2027: Holmes (Dodgers), Boyd (Rays), Imanaga (Rangers), Peterson (Rockies), Gausman (Tigers).",
+   "value": "0 of 5"
   },
   {
-   "value": "1 of 8",
-   "label": "The Cubs are one of eight clubs whose 2026 payroll sat above MLB's proposed $258.2M cap and would have to cut (MLB.com, Dec. 2). They ran a $265.6M tax payroll in 2026."
+   "label": "The Cubs are one of eight clubs whose 2026 payroll sat above MLB's proposed $258.2M cap and would have to cut (MLB.com, Dec. 2). They ran a $265.6M tax payroll in 2026.",
+   "value": "1 of 8"
   }
  ],
  "stove": {
   "items": [
    {
     "kind": "Front office",
-    "name": "A Cubs trade got close and didn't happen",
+    "name": "Cubs Convention expected to be canceled; Winter Meetings and Rule 5 off",
     "date": "2026-12-02",
-    "heat": "Warm",
+    "heat": "Cold",
+    "detail": "Bruce Levine (670 The Score): the Cubs are expected to cancel the Jan. 15-17 Cubs Convention this week, since locked-out players can't take part in club events. MLB canceled the big-league portion of next week's Winter Meetings in San Diego and postponed the major league Rule 5 draft indefinitely; the minor league phase goes ahead online Dec. 9 (Baseball America). The Cubs sent fans a letter saying a lockout 'does not necessarily mean games will be canceled.'",
+    "call": "No loss on the field. The real cost is the Rule 5: no free shot at a bullpen arm, and the 40-man protections the Cubs made don't matter until there's a deal."
+   },
+   {
+    "call": "Fine to walk away from a panic price. Not fine to walk into the thaw with the same hole. The Yankees talks (Shaw or Ramírez for pitching) are the ones to restart first.",
+    "date": "2026-12-02",
     "detail": "Trueblood (Dec. 2): several trades got relatively close in the final hours and didn't come together, 'including one involving the Cubs.' Hoyer sensed the market had turned to 'unhealthy desperation' in the last 48 hours. Only the Mets and Padres spent more than the Cubs in November; only the Padres did more.",
-    "call": "Fine to walk away from a panic price. Not fine to walk into the thaw with the same hole. The Yankees talks (Shaw or Ramírez for pitching) are the ones to restart first."
+    "heat": "Warm",
+    "kind": "Front office",
+    "name": "A Cubs trade got close and didn't happen"
    },
    {
     "call": "Let him go. A .218 average and 29.7% strikeout rate at 32 isn't worth three years, even with the glove.",
@@ -840,9 +864,9 @@
     "name": "Ian Happ (free agent)"
    },
    {
-    "call": "Settle in. Every hole the Cubs left open waits months, and a long freeze hurts a team with a rotation hole more than one without.",
+    "call": "Settle in. Meyer's tone says nobody blinks before February. A long freeze hurts a team with a rotation hole more than one without, and that's the Cubs.",
     "date": "2026-12-02",
-    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off early in the afternoon with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Eight clubs, the Cubs among them, would have to cut payroll to fit under the cap. The union: owners are 'holding the game and the fans hostage' for a cap.",
+    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off early in the afternoon with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Eight clubs, the Cubs among them, would have to cut payroll to fit under the cap. The union: owners are 'holding the game and the fans hostage' for a cap. Wednesday, interim union chief Bruce Meyer, with 30-plus players behind him in Scottsdale: 'This is a choice by the owners to try and bully and break the union.' He said 35 contracts signed this winter wouldn't have been allowed under MLB's plan, which also caps any free-agent offer at 15% of a team's payroll. Both sides expect talks to resume this month (AP).",
     "heat": "Hot",
     "kind": "Front office",
     "name": "The lockout is on"
@@ -858,19 +882,27 @@
    },
    {
     "kind": "Minor moves",
-    "name": "Yarbrough official; Justin Dean DFA'd",
+    "name": "Buddy Kennedy (minor-league deal)",
     "date": "2026-12-01",
-    "heat": "Cold",
-    "detail": "The Cubs announced Yarbrough's deal Tuesday night (1 yr, $2.5M, $3.5M 2028 option) and designated outfielder Justin Dean for assignment (MLB.com; RotoWire). Dean was 3-for-8 in 17 MLB games; his waiver process waits for the new CBA (MLBTR).",
-    "call": "Correct roster math. Dean was a pinch-runner."
+    "detail": "MLB.com's transaction log: the Cubs signed free-agent 3B Buddy Kennedy, 28, to a minor league contract. He hit .116 with no homers in 25 games for the Giants and Mariners in 2026 (Heavy).",
+    "call": "Iowa filler. Minor-league deals are the only shopping the lockout allows, and this is all it is.",
+    "heat": "Cold"
    },
    {
-    "kind": "League moves",
-    "name": "Marte stays in Arizona; Fairbanks to St. Louis; Seymour to Toronto",
+    "call": "Correct roster math. Dean was a pinch-runner.",
     "date": "2026-12-01",
+    "detail": "The Cubs announced Yarbrough's deal Tuesday night (1 yr, $2.5M, $3.5M 2028 option) and designated outfielder Justin Dean for assignment (MLB.com; RotoWire). Dean was 3-for-8 in 17 MLB games; his waiver process waits for the new CBA (MLBTR).",
     "heat": "Cold",
+    "kind": "Minor moves",
+    "name": "Yarbrough official; Justin Dean DFA'd"
+   },
+   {
+    "call": "No effect on the Cubs. Arozarena still out there is the name to watch if Shaw goes in a trade.",
+    "date": "2026-12-01",
     "detail": "Ketel Marte said he'd only waive his no-trade rights before the lockout; Arizona never brought him a deal (Heyman) and he stays a Diamondback. The Cardinals signed Pete Fairbanks (1 yr, $4M; Woo, The Athletic). The Blue Jays got reliever Carson Seymour from the Giants (Passan). Arozarena, Lowe and Happ are still unsigned (CBS).",
-    "call": "No effect on the Cubs. Arozarena still out there is the name to watch if Shaw goes in a trade."
+    "heat": "Cold",
+    "kind": "League moves",
+    "name": "Marte stays in Arizona; Fairbanks to St. Louis; Seymour to Toronto"
    },
    {
     "call": "Hoyer said the quiet part: the plan didn't finish. Rogers is the right No. 1-for-now; the problem is Nos. 3 through 5.",
@@ -1328,7 +1360,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Wednesday: the lockout is on and the Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and Moncada (minors) as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. A trade got close Tuesday night and didn't happen (Trueblood). The call: when it thaws, trade Shaw or Ramírez for a controllable starter and spend the $15M of room on Kelly."
+  "summary": "Wednesday night: the lockout is on, the union says it will never take a cap, and both sides expect talks to resume this month (AP). The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals for Moncada and Buddy Kennedy as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. The call: when it thaws, trade Shaw or Ramírez for a controllable starter and spend the $15M of room on Kelly."
  },
- "updatedAt": "2026-12-02T09:44-05:00"
+ "updatedAt": "2026-12-02T22:42-05:00"
 }

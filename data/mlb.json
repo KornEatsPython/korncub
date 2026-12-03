@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:41-05:00",
+ "updatedAt": "2026-12-02T22:40-05:00",
  "date": "2026-12-02",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,45 +8,53 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 1 of the lockout: no games, no deals, no talks scheduled, and Marte, Arozarena and Happ all still waiting for a phone that can't ring.",
+ "headline": "Night 1 of the lockout: the union called the cap an 'owner protection plan,' the Winter Meetings are gone, and both sides say they'll talk again this month.",
  "news": [
   {
-   "title": "MLB locks out the players at 12:01 a.m. ET",
+   "title": "Union vows it won't be bullied into a cap",
+   "source": "AP via theScore",
+   "date": "2026-12-02",
+   "url": "https://www.thescore.com/mlb/news/3673477",
+   "note": "Bruce Meyer, flanked by 30-plus players in Scottsdale, said 35 deals signed this winter would have been illegal under MLB's plan. Both sides expect talks to resume this month."
+  },
+  {
+   "title": "MLB Rule 5 draft postponed; Winter Meetings' MLB portion canceled",
+   "source": "Baseball America",
+   "date": "2026-12-02",
+   "url": "https://www.baseballamerica.com/stories/mlb-rule-5-draft-postponed-amid-lockout/",
+   "note": "The major league phase can't happen without a CBA. The minor league phase goes ahead online on Dec. 9."
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Tuesday's session broke off early with no more meetings set, and the owners locked out the players at midnight. Eight clubs, including the Dodgers, Mets, Yankees and Cubs, would have to cut payroll under MLB's proposed $258.2M cap.",
    "source": "MLB.com",
-   "date": "2026-12-02",
-   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-   "note": "Tuesday's session broke off early with no more meetings set, and the owners locked out the players at midnight. Eight clubs, including the Dodgers, Mets, Yankees and Cubs, would have to cut payroll under MLB's proposed $258.2M cap."
+   "title": "MLB locks out the players at 12:01 a.m. ET",
+   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
   },
   {
-   "title": "Ketel Marte stays a Diamondback",
+   "date": "2026-12-01",
+   "note": "Marte would only waive his no-trade rights before the lockout, and Arizona never brought him a deal (Heyman). Talks can resume once a new CBA is signed.",
    "source": "ClutchPoints",
-   "date": "2026-12-01",
-   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout",
-   "note": "Marte would only waive his no-trade rights before the lockout, and Arizona never brought him a deal (Heyman). Talks can resume once a new CBA is signed."
+   "title": "Ketel Marte stays a Diamondback",
+   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout"
   },
   {
+   "date": "2026-12-01",
+   "note": "St. Louis signed Pete Fairbanks for one year and $4M (The Athletic). Toronto traded for Giants reliever Carson Seymour (ESPN) in one of the last deals before the freeze.",
+   "source": "CBS Sports",
    "title": "Cardinals sign Fairbanks; Blue Jays get Seymour",
-   "source": "CBS Sports",
-   "date": "2026-12-01",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "St. Louis signed Pete Fairbanks for one year and $4M (The Athletic). Toronto traded for Giants reliever Carson Seymour (ESPN) in one of the last deals before the freeze."
-  },
-  {
-   "title": "Padres acquire Jarren Duran from the Red Sox",
-   "source": "CBS Sports",
-   "date": "2026-12-01",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/",
-   "note": "San Diego's last big swing before the lockout, on top of Suzuki, King, Bieber and the Mason Miller extension. The Padres moved to +2000 to win the World Series."
-  },
-  {
-   "title": "Post-lockout World Series board: Dodgers +350, Brewers +500",
-   "source": "SI",
-   "date": "2026-12-02",
-   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers",
-   "note": "The Mets are up to +1300 after Skubal. The Cubs sit at +2200, just behind the Padres and Phillies at +2000."
+   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   }
  ],
  "sources": [
+  {
+   "title": "AP via theScore: Union vows it won't be bullied into a cap",
+   "url": "https://www.thescore.com/mlb/news/3673477"
+  },
+  {
+   "title": "Baseball America: MLB Rule 5 draft postponed; Winter Meetings' MLB portion canceled",
+   "url": "https://www.baseballamerica.com/stories/mlb-rule-5-draft-postponed-amid-lockout/"
+  },
   {
    "title": "MLB.com: MLB locks out the players at 12:01 a.m. ET",
    "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
@@ -58,14 +66,6 @@
   {
    "title": "CBS Sports: Cardinals sign Fairbanks; Blue Jays get Seymour",
    "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-  },
-  {
-   "title": "CBS Sports: Padres acquire Jarren Duran from the Red Sox",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-  },
-  {
-   "title": "SI: Post-lockout World Series board: Dodgers +350, Brewers +500",
-   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"
   }
  ]
 }

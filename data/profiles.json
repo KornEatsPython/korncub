@@ -437,6 +437,25 @@
    "take": "Shaw played 77 games around the diamond and hit .237/.327/.410 (102 OPS+). Statcast thinks that was generous: a .303 xwOBA and .353 xSLG. He hit lefties (.841 OPS) and struggled against righties (.640). The glove in the outfield was real: +2 OAA and +3 DRS in 34 games, mostly in right (MLB.com). MLB.com now calls him the leading in-house option for the open corner. As an everyday corner bat, he's a downgrade from Happ or Suzuki.",
    "verdict": "Gets the first crack at a corner. Hasn't earned it yet."
   },
+  "808955": {
+   "contract": "1 year, $8M guaranteed: $7M for 2027, $11M club option for 2028 with a $1M buyout, plus performance bonuses (Feinsand; Montemurro).",
+   "minus": [
+    "No top-end velocity (Hoyer)",
+    "First MLB season",
+    "Strikeouts dipped from 195 to 159"
+   ],
+   "name": "Hiromi Itoh",
+   "plus": [
+    "4.7% walk rate in 2026",
+    "2025 Sawamura Award (2.52 ERA, 195 K)",
+    "172 2/3 innings in 2026: built for volume",
+    "Cheap 2028 club option"
+   ],
+   "role": "SP",
+   "status": "Signed Dec. 1 (official) · 1 year, $8M",
+   "take": "Itoh starred for six years with Nippon-Ham. In 2026 he had a 3.18 ERA with 159 strikeouts and 34 walks in 172 2/3 innings, a 4.7% walk rate. In 2025 he won the Sawamura Award with a 2.52 ERA and 195 strikeouts in 196 2/3 innings. Hoyer called him an 'elite strike thrower' without top-end velocity. At 29, on one year and $8M with a cheap option, he's the best value deal of the Cubs' winter. Strike-throwers without velocity can get hit in their first MLB year, and that's the risk.",
+   "verdict": "Great value for a No. 4. Not the No. 3 they needed."
+  },
   "831664": {
    "contract": "6 years, $120M ($20M AAV) (Passan; Feinsand). The Cubs also owe Hanshin a posting fee: 20% of the first $25M, 17.5% of the next $25M and 15% of the rest (CBS), about $19.9M. Backloaded, with a very small 2027 salary (Bleacher Nation, Dec. 1).",
    "minus": [
@@ -456,26 +475,7 @@
    "status": "Signed Nov. 25 (official) · 6 years, $120M · Introduced Nov. 30",
    "take": "Sato won the 2026 Central League Triple Crown for Hanshin: .306/.383/.609, 39 homers, 106 RBI in 143 games, after 40 homers and a .924 OPS in 2025. He led NPB in hard-hit rate with an 18.4% barrel rate. The holes are just as real: a 66% contact rate against a 77% MLB average, a 17.3% swinging-strike rate and a nearly 36% chase rate. He's a third baseman who committed an NPB-worst 43 errors in 2023-24, so he goes to a corner outfield spot. Murakami's 35 homers in 127 games last year say this profile can translate. Expect 30 homers and a strikeout rate near 30%.",
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
-  },
-  "808955": {
-   "name": "Hiromi Itoh",
-   "role": "SP",
-   "status": "Signed Dec. 1 (official) · 1 year, $8M",
-   "contract": "1 year, $8M guaranteed: $7M for 2027, $11M club option for 2028 with a $1M buyout, plus performance bonuses (Feinsand; Montemurro).",
-   "verdict": "Great value for a No. 4. Not the No. 3 they needed.",
-   "take": "Itoh starred for six years with Nippon-Ham. In 2026 he had a 3.18 ERA with 159 strikeouts and 34 walks in 172 2/3 innings, a 4.7% walk rate. In 2025 he won the Sawamura Award with a 2.52 ERA and 195 strikeouts in 196 2/3 innings. Hoyer called him an 'elite strike thrower' without top-end velocity. At 29, on one year and $8M with a cheap option, he's the best value deal of the Cubs' winter. Strike-throwers without velocity can get hit in their first MLB year, and that's the risk.",
-   "plus": [
-    "4.7% walk rate in 2026",
-    "2025 Sawamura Award (2.52 ERA, 195 K)",
-    "172 2/3 innings in 2026: built for volume",
-    "Cheap 2028 club option"
-   ],
-   "minus": [
-    "No top-end velocity (Hoyer)",
-    "First MLB season",
-    "Strikeouts dipped from 195 to 159"
-   ]
   }
  },
- "updatedAt": "2026-12-02T09:44-05:00"
+ "updatedAt": "2026-12-02T22:42-05:00"
 }
