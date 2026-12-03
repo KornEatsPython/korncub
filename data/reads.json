@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "source": "Chicago Tribune (via Daily Herald)",
+   "author": "Paul Sullivan",
+   "date": "2026-12-02",
+   "title": "Looking for signs of intelligence on Day 1 of the MLB owners lockout",
+   "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/",
+   "take": "A lockout diary: a walk past All-Star bollards going in at Wrigley, two Cubs stores with no fire sales, and no jersey numbers yet for Sato or Rogers. Funny, and it lands the point that the business never stops even when the baseball does. No argument about the roster, which is the only thing that matters this winter.",
+   "verdict": "Soft"
+  },
+  {
    "author": "Matthew Trueblood",
    "date": "2026-12-02",
    "source": "North Side Baseball",
@@ -35,15 +44,6 @@
    "title": "Cubs Could Look to Trade Young Utility Player for Pitching",
    "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/",
    "verdict": "Nails it"
-  },
-  {
-   "author": "Jordan Bastian",
-   "date": "2026-12-01",
-   "source": "MLB.com",
-   "take": "A press-conference write-up with the useful details: Hoyer tried to trade for Rogers several times, and Rogers admits the early-2026 command problems. Calling him a 'new ace' is a stretch for a 101-ERA+ season.",
-   "title": "New ace Rogers hits the Windy City, discusses joining Cubs",
-   "url": "https://www.mlb.com/cubs/news/trevor-rogers-cubs-rotation-free-agent-signing",
-   "verdict": "Soft"
   },
   {
    "author": "Brett Taylor",
@@ -491,7 +491,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 2: the lockout is on. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 3: Day 2 of the lockout, nothing can move. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -513,6 +513,10 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Tribune via Daily Herald: Day 1 of the MLB owners lockout (Sullivan, Dec. 2)",
+   "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
+  },
   {
    "title": "North Side Baseball: Cubs betting on finishing offseason after lockout (Trueblood, Dec. 2)",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/a-big-risk-you-cant-evaluate-for-a-while-cubs-betting-on-finishing-offseason-after-lockout-r3604"
@@ -606,5 +610,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-02T22:42-05:00"
+ "updatedAt": "2026-12-03T09:43-05:00"
 }

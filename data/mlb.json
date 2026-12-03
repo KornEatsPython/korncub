@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T22:40-05:00",
- "date": "2026-12-02",
+ "updatedAt": "2026-12-03T09:40-05:00",
+ "date": "2026-12-03",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,21 +8,35 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Night 1 of the lockout: the union called the cap an 'owner protection plan,' the Winter Meetings are gone, and both sides say they'll talk again this month.",
+ "headline": "Day 2 of the lockout: no talks scheduled, players say they're being lied to about the cap, and a Brooklyn jury now has the Clase-Ortiz pitch-rigging case.",
  "news": [
   {
-   "title": "Union vows it won't be bullied into a cap",
-   "source": "AP via theScore",
+   "title": "Players on Day 1: 'We're being told lies'",
+   "source": "Spokesman-Review",
    "date": "2026-12-02",
-   "url": "https://www.thescore.com/mlb/news/3673477",
-   "note": "Bruce Meyer, flanked by 30-plus players in Scottsdale, said 35 deals signed this winter would have been illegal under MLB's plan. Both sides expect talks to resume this month."
+   "url": "https://www.spokesman.com/stories/2026/dec/02/were-being-told-lies-on-day-1-of-lockout-mlb-playe/",
+   "note": "With 30-plus players behind him in Scottsdale, Bruce Meyer said MLB admitted at the table that players' share would drop under its cap. Marcus Semien and Chris Bassitt said the league's '50-50' split and 'partnership' pitch are false."
   },
   {
-   "title": "MLB Rule 5 draft postponed; Winter Meetings' MLB portion canceled",
-   "source": "Baseball America",
+   "title": "Union calls MLB's lawsuit 'ridiculous and frivolous'",
+   "source": "Yahoo Sports",
    "date": "2026-12-02",
-   "url": "https://www.baseballamerica.com/stories/mlb-rule-5-draft-postponed-amid-lockout/",
-   "note": "The major league phase can't happen without a CBA. The minor league phase goes ahead online on Dec. 9."
+   "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlbpa-responds-to-mlb-lockout-calls-leagues-lawsuit-against-union-ridiculous-and-frivolous-163225772.html",
+   "note": "MLB sued the union before Thanksgiving to block it from dissolving and suing on antitrust grounds. Meyer: owners think 'this generation of players is weak.'"
+  },
+  {
+   "title": "Clase-Ortiz pitch-rigging case goes to the jury",
+   "source": "Covers",
+   "date": "2026-12-02",
+   "url": "https://www.covers.com/industry/prosectors-defense-complete-closing-arguments-in-clase-ortiz-gambling-scheme-trial-dec-2-2026",
+   "note": "Closing arguments are done in Brooklyn. The ex-Guardians pitchers face fraud, bribery and money laundering charges over 20 pitches prosecutors say were rigged for bettors."
+  },
+  {
+   "date": "2026-12-02",
+   "note": "The major league phase can't happen without a CBA. The minor league phase goes ahead online on Dec. 9.",
+   "source": "Baseball America",
+   "title": "MLB Rule 5 draft postponed; Winter Meetings' MLB portion canceled",
+   "url": "https://www.baseballamerica.com/stories/mlb-rule-5-draft-postponed-amid-lockout/"
   },
   {
    "date": "2026-12-02",
@@ -30,26 +44,20 @@
    "source": "MLB.com",
    "title": "MLB locks out the players at 12:01 a.m. ET",
    "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-  },
-  {
-   "date": "2026-12-01",
-   "note": "Marte would only waive his no-trade rights before the lockout, and Arizona never brought him a deal (Heyman). Talks can resume once a new CBA is signed.",
-   "source": "ClutchPoints",
-   "title": "Ketel Marte stays a Diamondback",
-   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout"
-  },
-  {
-   "date": "2026-12-01",
-   "note": "St. Louis signed Pete Fairbanks for one year and $4M (The Athletic). Toronto traded for Giants reliever Carson Seymour (ESPN) in one of the last deals before the freeze.",
-   "source": "CBS Sports",
-   "title": "Cardinals sign Fairbanks; Blue Jays get Seymour",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   }
  ],
  "sources": [
   {
-   "title": "AP via theScore: Union vows it won't be bullied into a cap",
-   "url": "https://www.thescore.com/mlb/news/3673477"
+   "title": "Spokesman-Review: Players on Day 1: 'We're being told lies'",
+   "url": "https://www.spokesman.com/stories/2026/dec/02/were-being-told-lies-on-day-1-of-lockout-mlb-playe/"
+  },
+  {
+   "title": "Yahoo Sports: Union calls MLB's lawsuit 'ridiculous and frivolous'",
+   "url": "https://sports.yahoo.com/mlb/breaking-news/article/mlbpa-responds-to-mlb-lockout-calls-leagues-lawsuit-against-union-ridiculous-and-frivolous-163225772.html"
+  },
+  {
+   "title": "Covers: Clase-Ortiz pitch-rigging case goes to the jury",
+   "url": "https://www.covers.com/industry/prosectors-defense-complete-closing-arguments-in-clase-ortiz-gambling-scheme-trial-dec-2-2026"
   },
   {
    "title": "Baseball America: MLB Rule 5 draft postponed; Winter Meetings' MLB portion canceled",
@@ -58,14 +66,6 @@
   {
    "title": "MLB.com: MLB locks out the players at 12:01 a.m. ET",
    "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-  },
-  {
-   "title": "ClutchPoints: Ketel Marte stays a Diamondback",
-   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout"
-  },
-  {
-   "title": "CBS Sports: Cardinals sign Fairbanks; Blue Jays get Seymour",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
   }
  ]
 }
