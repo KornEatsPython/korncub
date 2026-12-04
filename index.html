@@ -1886,6 +1886,8 @@ else{try{
 /* The Korn Column: Alex's long-form pieces on anything Cubs. Posts live in column/posts.json;
    comments and Agree / Bad take live in Firestore (colComments, colReacts). Opens at #column or #column/<id>. */
 (function(){
+  const KORN_COLUMN_ON=false; // Hidden until the first column is ready; set to true to bring it back.
+  if(!KORN_COLUMN_ON)return;
   const row=document.querySelector(".alertRow");if(!row)return;
   const btn=h("button",{type:"button",class:"alertBtn colBtn"});
   btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 11h6"/></svg><span>The Korn Column</span>';
