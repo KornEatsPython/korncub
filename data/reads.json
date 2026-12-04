@@ -1,12 +1,12 @@
 {
  "articles": [
   {
-   "source": "CBS Sports",
    "author": "Mike Axisa, Dayn Perry and Matt Snyder",
    "date": "2026-12-03",
+   "source": "CBS Sports",
+   "take": "Gives the Cubs a C: A-level adds in Rogers, Sato and Itoh, offset by six departures from the 2026 staff and lineup, with Happ likely next. That's the right frame, and a useful corrective to The Athletic's A-. It undersells one thing: the 'exodus' was mostly old or overpriced arms the Cubs should have let go. The problem isn't who left, it's that nobody replaced the third starter.",
    "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
    "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
-   "take": "Gives the Cubs a C: A-level adds in Rogers, Sato and Itoh, offset by six departures from the 2026 staff and lineup, with Happ likely next. That's the right frame, and a useful corrective to The Athletic's A-. It undersells one thing: the 'exodus' was mostly old or overpriced arms the Cubs should have let go. The problem isn't who left, it's that nobody replaced the third starter.",
    "verdict": "Half right"
   },
   {
@@ -491,7 +491,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 3 (evening): Day 2 of the lockout, the Convention is canceled and nothing can move. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 4: Day 3 of the lockout, no talks scheduled and nothing can move. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -614,5 +614,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-03T22:41-05:00"
+ "updatedAt": "2026-12-04T09:47-05:00"
 }

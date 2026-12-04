@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T22:40-05:00",
- "date": "2026-12-03",
+ "updatedAt": "2026-12-04T09:40-05:00",
+ "date": "2026-12-04",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,41 +8,56 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 2 of the lockout: MLB wipes active players off its websites, the Clase-Ortiz jury says it's at an impasse, and Congress starts making noise.",
+ "headline": "Day 3 of the lockout: no talks on the calendar, the union's stars dug in, and the Clase-Ortiz jury sent home for the weekend at an impasse.",
  "news": [
   {
-   "title": "Clase-Ortiz jury tells the judge it's at an impasse",
-   "source": "AP (via WTOP)",
+   "title": "No lockout talks scheduled; MLB and the union take the cap fight to fans",
+   "source": "Inquisitr (AP, MLB.com)",
+   "date": "2026-12-04",
+   "url": "https://www.inquisitr.com/mlb-lockout-salary-cap-players-union/",
+   "note": "Manfred says MLB will offer dates to resume, but nothing is set and the AP reports the sides may not meet until the new year. MLB is running influencer ads for its $258.2M cap; the union calls a cap a non-starter."
+  },
+  {
+   "title": "Clase-Ortiz jury reports an impasse; deliberations resume Monday",
+   "source": "AP (via WRAL)",
+   "date": "2026-12-04",
+   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/",
+   "note": "The foreperson said jurors were 'too fried' to listen to one another after two days on four conspiracy charges. One juror is away Friday, so they return Monday."
+  },
+  {
+   "title": "Skenes: the cap fight is for 'the 11-year-olds'",
+   "source": "AP (via Alpena News)",
    "date": "2026-12-03",
-   "url": "https://wtop.com/national/2026/12/jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse",
-   "note": "After two days, the foreperson said jurors were 'too fried' to listen to one another. They return Monday to keep deliberating on the four conspiracy charges."
+   "url": "https://www.thealpenanews.com/sports/2026/12/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap",
+   "note": "Paul Skenes stood with Bruce Meyer and 30-plus players and said he's talked to Glavine, Fielder and Magadan about 1994-95. Meyer: 35 contracts signed this winter would have been illegal under MLB's plan."
   },
   {
    "title": "Congressional Democrats blast owners over the lockout",
    "source": "RG (via Front Office Sports)",
    "date": "2026-12-03",
    "url": "https://rg.org/news/baseball/congressional-democrats-criticize-mlb-owners-lockout-el-sayed-valdez-deluzio",
-   "note": "Sen.-elect Abdul El-Sayed called a cap 'anti-worker' and is joining Dick Durbin's push to end baseball's antitrust exemption. Its effect on the labor fight is likely limited, since the Curt Flood Act already covers player employment."
+   "note": "Sen.-elect Abdul El-Sayed called a cap 'anti-worker' and is joining Dick Durbin's push to end baseball's antitrust exemption. Its effect on the labor fight is likely limited."
   },
   {
    "title": "CBS grades every pre-lockout offseason",
    "source": "CBS Sports",
    "date": "2026-12-03",
    "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
-   "note": "The Mets get an A for Skubal and the Benge and Ewing extensions; the Phillies get an F for half-measures. More than $3 billion was spent and 41 of CBS's top 50 free agents signed before the freeze."
-  },
-  {
-   "title": "MLB scrubs active players from its websites",
-   "source": "CBS Sports",
-   "date": "2026-12-03",
-   "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026",
-   "note": "Headshots are now a home-plate icon, all 30 team sites redirect to an MLB.com facsimile and the video archive is down. A deal by mid-March is the line for an on-time 2027 season."
+   "note": "The Mets get an A for Skubal and the Benge and Ewing extensions; the Phillies get an F. More than $3 billion was spent before the freeze."
   }
  ],
  "sources": [
   {
-   "title": "AP (via WTOP): Clase-Ortiz jury tells the judge it's at an impasse",
-   "url": "https://wtop.com/national/2026/12/jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse"
+   "title": "Inquisitr (AP, MLB.com): No lockout talks scheduled; MLB and the union take the cap fight to fans",
+   "url": "https://www.inquisitr.com/mlb-lockout-salary-cap-players-union/"
+  },
+  {
+   "title": "AP (via WRAL): Clase-Ortiz jury reports an impasse; deliberations resume Monday",
+   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/"
+  },
+  {
+   "title": "AP (via Alpena News): Skenes: the cap fight is for 'the 11-year-olds'",
+   "url": "https://www.thealpenanews.com/sports/2026/12/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap"
   },
   {
    "title": "RG (via Front Office Sports): Congressional Democrats blast owners over the lockout",
@@ -51,10 +66,6 @@
   {
    "title": "CBS Sports: CBS grades every pre-lockout offseason",
    "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
-  },
-  {
-   "title": "CBS Sports: MLB scrubs active players from its websites",
-   "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026"
   }
  ]
 }
