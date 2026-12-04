@@ -1,12 +1,21 @@
 {
  "articles": [
   {
-   "source": "Chicago Tribune (via Daily Herald)",
+   "source": "CBS Sports",
+   "author": "Mike Axisa, Dayn Perry and Matt Snyder",
+   "date": "2026-12-03",
+   "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
+   "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
+   "take": "Gives the Cubs a C: A-level adds in Rogers, Sato and Itoh, offset by six departures from the 2026 staff and lineup, with Happ likely next. That's the right frame, and a useful corrective to The Athletic's A-. It undersells one thing: the 'exodus' was mostly old or overpriced arms the Cubs should have let go. The problem isn't who left, it's that nobody replaced the third starter.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Paul Sullivan",
    "date": "2026-12-02",
+   "source": "Chicago Tribune (via Daily Herald)",
+   "take": "A lockout diary: a walk past All-Star bollards going in at Wrigley, two Cubs stores with no fire sales, and no jersey numbers yet for Sato or Rogers. Funny, and it lands the point that the business never stops even when the baseball does. No argument about the roster, which is the only thing that matters this winter.",
    "title": "Looking for signs of intelligence on Day 1 of the MLB owners lockout",
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/",
-   "take": "A lockout diary: a walk past All-Star bollards going in at Wrigley, two Cubs stores with no fire sales, and no jersey numbers yet for Sato or Rogers. Funny, and it lands the point that the business never stops even when the baseball does. No argument about the roster, which is the only thing that matters this winter.",
    "verdict": "Soft"
   },
   {
@@ -44,15 +53,6 @@
    "title": "Cubs Could Look to Trade Young Utility Player for Pitching",
    "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/",
    "verdict": "Nails it"
-  },
-  {
-   "author": "Brett Taylor",
-   "date": "2026-12-01",
-   "source": "Bleacher Nation",
-   "take": "Taylor gets the Holmes trade exactly right: either letting him walk at two years and $34M was wrong, or acquiring him for Rojas was. It can't be both. The Sato structure read is smart. The rest is lockout mood and clubhouse color, and it never presses the front office on the empty rotation spot.",
-   "title": "The Final Day Arrives, Uninspiring Moments, Holmes, Phillies, Sato, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/01/final-day-arrives-uninspiring-moments-holmes-phillies-sato-and-other-cubs-bullets/",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -452,7 +452,7 @@
      {
       "grade": "C+",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. Only the Mets and Padres spent more in November. But they froze with no third starter and no catcher, lost Boyd at one year and Soroka with $15M of room left, and the one trade that got close died (Trueblood). It moves when the lockout ends, not before."
+      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. Only the Mets and Padres spent more in November. But they froze with no third starter, no catcher and no closer, lost Boyd at one year and Soroka with $15M of room left, and the one trade that got close died (Trueblood). CBS says C, The Athletic says A-. It moves when the lockout ends, not before."
      },
      {
       "grade": "C",
@@ -491,7 +491,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 3: Day 2 of the lockout, nothing can move. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 3 (evening): Day 2 of the lockout, the Convention is canceled and nothing can move. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -513,6 +513,10 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "CBS Sports: Grading every team's pre-lockout offseason (Dec. 3)",
+   "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
+  },
   {
    "title": "Tribune via Daily Herald: Day 1 of the MLB owners lockout (Sullivan, Dec. 2)",
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
@@ -610,5 +614,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-03T09:43-05:00"
+ "updatedAt": "2026-12-03T22:41-05:00"
 }

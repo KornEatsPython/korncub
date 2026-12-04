@@ -2,7 +2,7 @@
  "depth": {
   "closer": {
    "name": "Open",
-   "note": "No incumbent. Jacob Webb re-signed ($2M for 2027, $4M club option for 2028) as the cheap bridge.",
+   "note": "No incumbent. Jacob Webb re-signed ($2M for 2027, $4M club option for 2028) as the cheap bridge. Jesse Rogers (ESPN 1000, Dec. 2): bullpen work was always planned for after the lockout. Raisel Iglesias is the last real closer on the market.",
    "open": true
   },
   "label": "Projected 2027 starters",
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 2 of the lockout: players call MLB's cap pitch 'lies,' the Winter Meetings go remote, and the Cubs are still a starter and a catcher short.",
+ "headline": "Day 2 of the lockout: the Cubs cancel the Convention, CBS grades their winter a C, and the rotation and catcher holes stay frozen in place.",
  "injuries": [
   {
    "id": 690990,
@@ -207,8 +207,8 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Day 2 of the lockout. No signings, no trades, no contact with 40-man players. No session is scheduled; both sides expect talks to resume this month (AP). The union called MLB's pre-lockout lawsuit 'frivolous' and its cap pitch 'lies.'",
-  "Still open when it thaws: a third starter, a catcher, left field and DH. Kelly, Happ and Brandon Lowe were all expected to sign by Tuesday night (Trueblood). None did, so all three are still there.",
+  "Day 2 of the lockout. No signings, no trades, no contact with 40-man players. No session is scheduled; both sides expect talks to resume this month (AP). The Cubs made it official Thursday: no Cubs Convention in January, full refunds.",
+  "Still open when it thaws: a third starter, a catcher, left field, DH and the back of the bullpen. Jesse Rogers (ESPN 1000): the Cubs always planned to do 'a lot of bullpen work after the lockout,' and one of Shaw or Ramírez 'has to bring you pitching.' Kelly and Happ are still unsigned.",
   "The money is there: roughly $15M under the $244M tax line the Cubs planned to stay below. The thaw will be a sprint, and Hoyer's value-first style is built for the opposite.",
   "Spring games are scheduled from Feb. 19. Whether they happen depends on the cap fight; the union calls a cap the 'nuclear bomb.'"
  ],
@@ -694,6 +694,22 @@
  ],
  "sources": [
   {
+   "title": "MLB.com: Cubs statement on the 2027 Cubs Convention (Dec. 3)",
+   "url": "https://www.mlb.com/cubs/news/cubs-cancel-2027-cubs-convention"
+  },
+  {
+   "title": "Chicago Sun-Times: Cubs Convention canceled (Duber, Dec. 3)",
+   "url": "https://chicago.suntimes.com/cubs/2026/12/03/cubs-convention-canceled-mlb-lockout-dates-hotel-refund"
+  },
+  {
+   "title": "CBS Sports: Grading every team's pre-lockout offseason (Dec. 3)",
+   "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
+  },
+  {
+   "title": "Roundtable: Jesse Rogers on the Cubs' post-lockout plans (Phalen, Dec. 2)",
+   "url": "https://roundtable.io/sports/mlb/cubs/news/mlb-insider-reveals-cubs-post-lockout-offseason-plans"
+  },
+  {
    "title": "Bleacher Nation: Winter Meetings update, minor league baseball (Taylor, Dec. 3)",
    "url": "https://www.bleachernation.com/cubs/2026/12/03/winter-meetings-update-minor-league-baseball-and-other-cubs-bullets/"
   },
@@ -859,12 +875,28 @@
  "stove": {
   "items": [
    {
-    "call": "No loss on the field. The real cost is the Rule 5: no free shot at a bullpen arm, and the 40-man protections the Cubs made don't matter until there's a deal.",
+    "kind": "Front office",
+    "name": "Bullpen work waits for the thaw (Jesse Rogers)",
+    "date": "2026-12-02",
+    "heat": "Warm",
+    "detail": "ESPN's Jesse Rogers on ESPN 1000: 'I reported early on they were going to do a lot of bullpen work after the lockout.' On Shaw and Ramírez: 'One of them has to bring you pitching... Other teams think more of Pedro Ramírez, just like the Cubs think more of Pedro Ramírez' (via Roundtable). Raisel Iglesias is the only real closer still unsigned.",
+    "call": "Fine plan on paper, bad timing in practice: every team with a bullpen hole will be shopping the same week. Trade Shaw, not Ramírez, and go get Iglesias on one year the day it thaws."
+   },
+   {
+    "kind": "Front office",
+    "name": "CBS grades the Cubs' winter a C",
     "date": "2026-12-03",
-    "detail": "Bruce Levine (670 The Score): the Cubs are expected to cancel the Jan. 15-17 Cubs Convention this week, since locked-out players can't take part in club events. MLB canceled the big-league portion of next week's Winter Meetings in San Diego and postponed the major league Rule 5 draft indefinitely; the minor league phase goes ahead online Dec. 9 (Baseball America). The Cubs sent fans a letter saying a lockout 'does not necessarily mean games will be canceled.' Dec. 3 (Taylor, Bleacher Nation): the official Convention cancellation will come eventually, the second in six years. The minor league side of the Winter Meetings goes ahead, mostly remote, with nothing touching 40-man rosters. Minor leaguers have their own CBA through 2027, so Iowa's spring and season go on, minus every 40-man player.",
+    "heat": "Cold",
+    "detail": "Dayn Perry (CBS, Dec. 3): an A 'in a vacuum' for Rogers, Sato, Itoh and Yarbrough, dragged to a C by the departures of Suzuki, Imanaga, Boyd, Holmes, Gausman and Civale, with Happ likely next. 'They may have lost value on balance thus far.' The Athletic graded the same winter an A- (Dec. 2). CBS gave the Mets an A, the Brewers a B, the Pirates a C- and the Phillies an F.",
+    "call": "Closer to right than the A-. The adds are real, but you can't grade the winter without the rotation spots that walked out. It's a C+ until a third starter shows up."
+   },
+   {
+    "call": "No loss on the field. The real cost is the Rule 5: no free shot at a bullpen arm. The All-Star Game is the next thing at stake, and that's a July problem, not a January one.",
+    "date": "2026-12-03",
+    "detail": "Official Thursday: the Cubs canceled the Jan. 15-17 Cubs Convention because locked-out players can't attend club events. Hotel packages won't be charged and weekend passes get full refunds in 7-10 business days (Cubs statement, MLB.com). First cancellation since 2021-22. MLB canceled the big-league portion of next week's Winter Meetings in San Diego and postponed the major league Rule 5 draft indefinitely; the minor league phase goes ahead online Dec. 9 (Baseball America). Minor leaguers have their own CBA through 2027, so Iowa's spring and season go on, minus every 40-man player (Taylor, Bleacher Nation). One report has the Cubs hosting the 2029 All-Star Game if the 2027 game at Wrigley is lost (Duber, Sun-Times).",
     "heat": "Cold",
     "kind": "Front office",
-    "name": "Cubs Convention cancellation coming; Winter Meetings go remote"
+    "name": "Cubs Convention canceled; Winter Meetings go remote"
    },
    {
     "call": "Fine to walk away from a panic price. Not fine to walk into the thaw with the same hole. The Yankees talks (Shaw or Ramírez for pitching) are the ones to restart first.",
@@ -1371,7 +1403,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Thursday, Day 2 of the lockout: the union is dug in, calling MLB's cap pitch 'lies' and its lawsuit 'frivolous,' and no talks are scheduled. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals for Moncada and Buddy Kennedy as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. The call: when it thaws, trade Shaw or Ramírez for a controllable starter and spend the $15M of room on Kelly."
+  "summary": "Thursday, Day 2 of the lockout: the Cubs canceled January's Convention, no talks are scheduled, and the union is dug in against a cap. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals for Moncada and Buddy Kennedy as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. Jesse Rogers says the bullpen work was always planned for after the freeze. The call: when it thaws, trade Shaw for a controllable starter, spend the $15M of room on Kelly and a one-year closer."
  },
- "updatedAt": "2026-12-03T09:43-05:00"
+ "updatedAt": "2026-12-03T22:41-05:00"
 }
