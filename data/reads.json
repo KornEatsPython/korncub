@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "source": "Chicago Tribune",
+   "author": "Meghan Montemurro",
+   "date": "2026-12-04",
+   "title": "Chicago Cubs filled some needs before the MLB lockout. Where the roster stands — and what's still missing.",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-filled-needs-mlb-120000948.html",
+   "take": "The news is buried in the middle: the Cubs 'appear comfortable' letting Carson Kelly go and riding Amaya and Bart until Owen Ayers is ready, and they expect the bullpen to stay largely internal. Montemurro is right that Rogers and Itoh 'won't be enough.' The piece reports the plan straight; the plan itself is the problem.",
+   "verdict": "Must read"
+  },
+  {
+   "source": "Yahoo Sports",
+   "author": "Jordan Shusterman",
+   "date": "2026-12-03",
+   "title": "MLB lockout power rankings: Ranking all 30 rosters, from Brewers to Angels, at the transaction freeze",
+   "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-power-rankings-ranking-all-30-rosters-from-brewers-to-angels-at-the-transaction-freeze-214136385.html",
+   "take": "Tenth, with a rotation that 'lags far behind the other contenders in the National League' and a bullpen nowhere near San Diego's. That's correct, and if anything generous: the 10 spot leans on the MVP and the infield, not the staff. Sato as a fascinating bet, not a sure replacement for Suzuki, is the right framing.",
+   "verdict": "Strong"
+  },
+  {
    "author": "Mike Axisa, Dayn Perry and Matt Snyder",
    "date": "2026-12-03",
    "source": "CBS Sports",
@@ -35,24 +53,6 @@
    "title": "No, the Cubs Aren't Out of Money Ahead of MLB Lockout",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/no-the-cubs-arent-out-of-money-ahead-of-mlb-lockout-r3601",
    "verdict": "Must read"
-  },
-  {
-   "author": "Vinnie Duber",
-   "date": "2026-12-01",
-   "source": "Chicago Sun-Times",
-   "take": "Gets the Hoyer quotes that matter ('We have not filled every hole') and says plainly it'll take much more than Rogers to catch Milwaukee. Too generous calling it 'victory laps' and 'a good start' without counting what they lost.",
-   "title": "Cubs strike with free-agent wins before lockout strikes back and puts Jed Hoyer's offseason on pause",
-   "url": "https://chicago.suntimes.com/cubs/2026/12/01/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-trevor-rogers-teruaki-sato-hiromi-itoh-contract",
-   "verdict": "Strong"
-  },
-  {
-   "author": "Evan Altman",
-   "date": "2026-12-01",
-   "source": "Cubs Insider",
-   "take": "Right call: move Shaw while his value is high and cover with a cheap one-year bat. Smart on Webb too: two top-100 prospects for a 30-year-old off his worst year would be insane. The Holmes paragraph is guesswork, and the Grisham fallback is thin.",
-   "title": "Cubs Could Look to Trade Young Utility Player for Pitching",
-   "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/",
-   "verdict": "Nails it"
   }
  ],
  "column": {
@@ -262,6 +262,16 @@
    },
    {
     "items": [
+     {
+      "name": "Letting Kelly walk (Tribune, Dec. 4: 'comfortable' with Amaya and Bart)",
+      "grade": "D",
+      "note": "The best catcher on the market and a 64-29 challenger, for a third year they won't give. Saving the money only helps if it goes somewhere better, and nothing's lined up."
+     },
+     {
+      "name": "Owen Miller and Michael Kelly minor-league deals",
+      "grade": "C",
+      "note": "Allowed, cheap, harmless. Kelly's 18.8% walk rate in 2026 says lottery ticket."
+     },
      {
       "grade": "C",
       "name": "The trade that almost happened (Trueblood, Dec. 2)",
@@ -491,7 +501,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 4: Day 3 of the lockout, no talks scheduled and nothing can move. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 4 (evening): Day 3 of the lockout, union stipends approved, no talks scheduled. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -614,5 +624,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-04T09:47-05:00"
+ "updatedAt": "2026-12-04T22:55-05:00"
 }

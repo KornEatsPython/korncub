@@ -47,9 +47,9 @@
     "1.9 bWAR"
    ],
    "role": "C",
-   "status": "Free agent · unsigned at the lockout (sources expected a deal by Dec. 1; Trueblood)",
+   "status": "Free agent · unsigned at the lockout; the Tribune says the Cubs appear comfortable letting him go (Dec. 4)",
    "take": "Kelly gave the Cubs a .254/.335/.402 line with 27 homers over two years on an $11.5M deal, and a 97 OPS+ with 1.9 bWAR in 2026. With Jeffers back in Minnesota and Stephenson back in Cincinnati, he's the last starting catcher on the market, and a rival exec says three years is out there. The Cubs won't go there. Without him, catcher is the weakest spot in the lineup.",
-   "verdict": "Give him the third year. There's nobody else."
+   "verdict": "Give him the third year. There's nobody else, and the Cubs seem ready to find that out the hard way."
   },
   "621020": {
    "contract": "7 years, $177M (2023-29)",
@@ -273,7 +273,8 @@
    "minus": [
     "41.1% ground-ball rate in a homer-friendly park",
     "Cost two draft picks and $1M in pool money",
-    "30 starts in 2026 was a career first"
+    "30 starts in 2026 was a career first",
+    "The Athletic (Sarris) ranks the deal among the winter's worst: fewer innings, fewer strikeouts and weaker Stuff+ than his best comp, Ranger Suárez"
    ],
    "name": "Trevor Rogers",
    "plus": [
@@ -477,5 +478,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-12-04T09:47-05:00"
+ "updatedAt": "2026-12-04T22:55-05:00"
 }

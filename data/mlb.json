@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T09:40-05:00",
+ "updatedAt": "2026-12-04T22:40-05:00",
  "date": "2026-12-04",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,64 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 3 of the lockout: no talks on the calendar, the union's stars dug in, and the Clase-Ortiz jury sent home for the weekend at an impasse.",
+ "headline": "Day 3 of the lockout: the union funded a two-year wait, Manfred shrugged at the 60-game TV clause, and the Hall of Fame vote Sunday is the only thing on the calendar.",
  "news": [
   {
-   "title": "No lockout talks scheduled; MLB and the union take the cap fight to fans",
-   "source": "Inquisitr (AP, MLB.com)",
+   "title": "MLBPA approves lockout stipends of up to $225,000 a player",
+   "source": "ESPN (via RG)",
    "date": "2026-12-04",
-   "url": "https://www.inquisitr.com/mlb-lockout-salary-cap-players-union/",
-   "note": "Manfred says MLB will offer dates to resume, but nothing is set and the AP reports the sides may not meet until the new year. MLB is running influencer ads for its $258.2M cap; the union calls a cap a non-starter."
+   "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028",
+   "note": "The union's executive board voted unanimously for $15,000 payments starting in January, doubling to $30,000 a month in-season. It told players its reserves can last through 2028."
   },
   {
-   "title": "Clase-Ortiz jury reports an impasse; deliberations resume Monday",
-   "source": "AP (via WRAL)",
+   "title": "Manfred: the 60-game TV clause won't drive the owners",
+   "source": "SBJ (via RG)",
    "date": "2026-12-04",
-   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/",
-   "note": "The foreperson said jurors were 'too fried' to listen to one another after two days on four conspiracy charges. One juror is away Friday, so they return Monday."
+   "url": "https://rg.org/news/baseball/update-manfred-60-games-tv-deal-clause-lockout-siriusxm",
+   "note": "National TV deals extend a year if 60 games are lost, around Memorial Day. Manfred called anyone counting on that pressure 'making a terrible miscalculation.'"
   },
   {
-   "title": "Skenes: the cap fight is for 'the 11-year-olds'",
-   "source": "AP (via Alpena News)",
-   "date": "2026-12-03",
-   "url": "https://www.thealpenanews.com/sports/2026/12/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap",
-   "note": "Paul Skenes stood with Bruce Meyer and 30-plus players and said he's talked to Glavine, Fielder and Magadan about 1994-95. Meyer: 35 contracts signed this winter would have been illegal under MLB's plan."
+   "title": "Lockout wipes out every club fanfest and the big-league Winter Meetings",
+   "source": "Front Office Sports",
+   "date": "2026-12-04",
+   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/",
+   "note": "The Cubs Convention is gone and other fanfests will follow without a deal. Pre-lockout commitments neared $3.2 billion."
   },
   {
-   "title": "Congressional Democrats blast owners over the lockout",
-   "source": "RG (via Front Office Sports)",
-   "date": "2026-12-03",
-   "url": "https://rg.org/news/baseball/congressional-democrats-criticize-mlb-owners-lockout-el-sayed-valdez-deluzio",
-   "note": "Sen.-elect Abdul El-Sayed called a cap 'anti-worker' and is joining Dick Durbin's push to end baseball's antitrust exemption. Its effect on the labor fight is likely limited."
-  },
-  {
-   "title": "CBS grades every pre-lockout offseason",
+   "title": "Hall of Fame's Contemporary Era vote is Sunday",
    "source": "CBS Sports",
-   "date": "2026-12-03",
-   "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/",
-   "note": "The Mets get an A for Skubal and the Benge and Ewing extensions; the Phillies get an F. More than $3 billion was spent before the freeze."
+   "date": "2026-12-04",
+   "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/",
+   "note": "Alderson, Baker, Bochy, Maddon, Piniella, Sabean, Turner and White need 12 of 16 votes. Results at 8 p.m. ET on MLB Network."
+  },
+  {
+   "date": "2026-12-04",
+   "note": "The foreperson said jurors were 'too fried' to listen to one another after two days on four conspiracy charges. One juror is away Friday, so they return Monday.",
+   "source": "AP (via WRAL)",
+   "title": "Clase-Ortiz jury reports an impasse; deliberations resume Monday",
+   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/"
   }
  ],
  "sources": [
   {
-   "title": "Inquisitr (AP, MLB.com): No lockout talks scheduled; MLB and the union take the cap fight to fans",
-   "url": "https://www.inquisitr.com/mlb-lockout-salary-cap-players-union/"
+   "title": "ESPN (via RG): MLBPA approves lockout stipends of up to $225,000 a player",
+   "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028"
+  },
+  {
+   "title": "SBJ (via RG): Manfred: the 60-game TV clause won't drive the owners",
+   "url": "https://rg.org/news/baseball/update-manfred-60-games-tv-deal-clause-lockout-siriusxm"
+  },
+  {
+   "title": "Front Office Sports: Lockout wipes out every club fanfest and the big-league Winter Meetings",
+   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
+  },
+  {
+   "title": "CBS Sports: Hall of Fame's Contemporary Era vote is Sunday",
+   "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/"
   },
   {
    "title": "AP (via WRAL): Clase-Ortiz jury reports an impasse; deliberations resume Monday",
    "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/"
-  },
-  {
-   "title": "AP (via Alpena News): Skenes: the cap fight is for 'the 11-year-olds'",
-   "url": "https://www.thealpenanews.com/sports/2026/12/hours-after-mlb-starts-lockout-union-head-vows-players-will-not-be-bullied-into-salary-cap"
-  },
-  {
-   "title": "RG (via Front Office Sports): Congressional Democrats blast owners over the lockout",
-   "url": "https://rg.org/news/baseball/congressional-democrats-criticize-mlb-owners-lockout-el-sayed-valdez-deluzio"
-  },
-  {
-   "title": "CBS Sports: CBS grades every pre-lockout offseason",
-   "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
   }
  ]
 }
