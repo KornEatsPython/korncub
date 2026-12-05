@@ -85,7 +85,7 @@
    {
     "id": 831664,
     "name": "Teruaki Sato",
-    "note": "Signed Nov. 25 (official): six years, $120M. Introduced Nov. 30 ('Hello, Chi-Town! Call me Teru'). 2026 Central League Triple Crown: .306/.383/.609, 39 HR, 106 RBI. Hoyer says he played the outfield regularly in 2021-22 and his right-field numbers were good in 2026. Will train in Arizona with Bregman in February.",
+    "note": "Signed Nov. 25 (official): six years, $120M. 2026 Central League Triple Crown: .306/.383/.609, 39 HR, 106 RBI. Said goodbye at a Hanshin press conference Dec. 4, and can keep training at the Tigers' facilities while the lockout bars him from the Cubs'. Hoyer says his right-field numbers were good in 2026. Will train in Arizona with Bregman in February.",
     "slot": "RF"
    },
    {
@@ -105,7 +105,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Dec. 4 (evening): the lockout is on. The Tribune says the Cubs appear comfortable letting Kelly go and riding Amaya and Bart until Ayers is ready. No third starter, no catcher. Rogers (5 yr, $120M) and Sato (6 yr, $120M) were introduced at Wrigley. Itoh is official: 1 yr, $8M ($7M salary, $11M 2028 club option, $1M buyout). Yarbrough is official: 1 yr, $2.5M plus a $3.5M 2028 option; Justin Dean was designated for assignment to make room. Moncada on a minor-league deal. A trade involving the Cubs got relatively close before the deadline and fell through (Trueblood, Dec. 2). Kelly unsigned. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Dec. 5 (morning): Day 4 of the lockout, nothing has moved. The Tribune says the Cubs appear comfortable letting Kelly go and riding Amaya and Bart until Ayers is ready. No third starter, no catcher. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Sato is training at Hanshin's facilities in Japan. Itoh is official: 1 yr, $8M ($11M 2028 club option, $1M buyout). Yarbrough: 1 yr, $2.5M plus a $3.5M 2028 option. Moncada on a minor-league deal. Kelly unsigned. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 3 ends with the union paying its players to wait, the Tribune saying the Cubs are fine letting Carson Kelly walk, and the rotation hole exactly where it was.",
+ "headline": "Day 4 of the lockout: the president says 'let them fight,' Sato says goodbye in Osaka, and the Cubs' rotation is still two arms and three question marks.",
  "injuries": [
   {
    "id": 690990,
@@ -207,9 +207,9 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Day 3 of the lockout ended with no talks set. The union approved stipends of up to $225,000 a player and says its war chest lasts through 2028 (ESPN). Manfred says a TV clause that kicks in at 60 lost games, around Memorial Day, won't move the owners.",
-  "Sunday, 8 p.m. ET: the Contemporary Era Hall of Fame vote. Three ex-Cubs managers are on the ballot: Joe Maddon, Lou Piniella and Dusty Baker.",
-  "Still open when it thaws: a third starter, catcher, left field, DH and the back of the bullpen. The Tribune says the Cubs appear comfortable letting Kelly go and riding Amaya and Bart until Owen Ayers is ready, and expect the bullpen to stay largely internal.",
+  "Day 4 of the lockout, no talks scheduled. Trump said Friday he's been asked to get involved and will 'at the right point,' but 'for a while, we're going to have to let them fight' (Reuters). He has backed a salary cap since June.",
+  "Sunday, 8 p.m. ET: the Contemporary Era Hall of Fame vote. Three ex-Cubs managers are on the ballot: Joe Maddon, Lou Piniella and Dusty Baker. Twelve of 16 votes elect.",
+  "Still open when it thaws: a third starter, catcher, left field, DH and the back of the bullpen. The Tribune says the Cubs appear comfortable letting Kelly go and riding Amaya and Bart until Owen Ayers is ready.",
   "Dates that matter: pitchers and catchers are due Feb. 9, spring games from Feb. 19, Opening Day March 24. A deal by mid-March is the line for an on-time season."
  ],
  "roster": [
@@ -694,6 +694,18 @@
  ],
  "sources": [
   {
+   "title": "Reuters via U.S. News: 'Let them fight': Trump on the MLB lockout (Dec. 4)",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
+  },
+  {
+   "title": "Bleacher Nation via PressBee: Sato says goodbye, Bregman gets to work (Dec. 4)",
+   "url": "https://eng.pressbee.net/show4998929.html"
+  },
+  {
+   "title": "Stay Current News (AP): Lockout enters third day, no talks set (Dec. 4)",
+   "url": "https://staycurrentnews.com/update-mlb-lockout-third-day-no-talks-set/"
+  },
+  {
    "title": "Chicago Tribune via Yahoo: Where the Cubs roster stands, and what's still missing (Montemurro, Dec. 4)",
    "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-filled-needs-mlb-120000948.html"
   },
@@ -923,25 +935,34 @@
  "stove": {
   "items": [
    {
-    "kind": "Minor moves",
-    "name": "Owen Miller back; Michael Kelly signed (minor-league deals)",
+    "kind": "Front office",
+    "name": "Sato says goodbye to Hanshin",
+    "id": 831664,
+    "detail": "Teruaki Sato held a farewell press conference at the Hanshin Tigers' offices Friday ('I'm really glad I joined the Tigers'). Locked out of Cubs facilities a week after signing, he's been told he can keep using all of Hanshin's facilities to train this winter (Bleacher Nation, Dec. 4).",
+    "call": "Good. The lockout bars the Cubs from coaching him, so a Triple Crown winner training in Hanshin's building is the best-case winter. The real test, right field at Wrigley, waits for February.",
+    "heat": "Warm",
+    "date": "2026-12-04"
+   },
+   {
+    "call": "Fine. Depth signings are the only moves allowed, and Kelly is a free look at a mid-90s sinker. Neither changes the 2027 picture.",
     "date": "2026-12-04",
     "detail": "Utility man Owen Miller re-signed on a minor-league deal (Robert Murray, FanSided; Dec. 2). He hit .295/.345/.443 with seven homers at Iowa in 2026 and has a career .238/.287/.342 line in the majors. Righty reliever Michael Kelly, released by the A's in July, also signed a minor-league deal (Cubbies Crib, Dec. 4): 3.18 ERA in 42 games in 2025, then a 16.20 ERA and 18.8% walk rate in five 2026 games. Minor-league deals are still allowed for eligible players during the lockout.",
-    "call": "Fine. Depth signings are the only moves allowed, and Kelly is a free look at a mid-90s sinker. Neither changes the 2027 picture.",
-    "heat": "Cold"
+    "heat": "Cold",
+    "kind": "Minor moves",
+    "name": "Owen Miller back; Michael Kelly signed (minor-league deals)"
    },
    {
-    "kind": "Awards",
-    "name": "Maddon, Piniella and Baker on Sunday's Hall of Fame ballot",
+    "call": "Bochy is the lock. Baker should go in with him. Maddon gets there eventually but not this year; Piniella is the one Cubs fans should root for and the one most likely to fall short.",
     "date": "2026-12-04",
     "detail": "The 16-member Contemporary Baseball Era committee votes Sunday in San Diego; results on MLB Network at 8 p.m. ET. Eight candidates: Sandy Alderson, Dusty Baker, Bruce Bochy, Joe Maddon, Lou Piniella, Brian Sabean, Ted Turner and Bill White. Twelve of 16 votes elect. Maddon won the 2016 title with the Cubs; Piniella won the 2007-08 division titles; Baker managed the 2003 team (Hall of Fame; CBS, Dec. 4).",
-    "call": "Bochy is the lock. Baker should go in with him. Maddon gets there eventually but not this year; Piniella is the one Cubs fans should root for and the one most likely to fall short.",
-    "heat": "Warm"
+    "heat": "Warm",
+    "kind": "Awards",
+    "name": "Maddon, Piniella and Baker on Sunday's Hall of Fame ballot"
    },
    {
-    "call": "Settle in. The union just funded a two-year wait and Manfred says the TV clause won't move him. Nobody blinks before February, and a long freeze hurts a team with a rotation hole more than one without. That's the Cubs.",
+    "call": "Settle in. The union just funded a two-year wait, Manfred says the TV clause won't move him, and the White House is openly on the owners' side but staying out for now. Nobody blinks before February, and a long freeze hurts a team with a rotation hole more than one without. That's the Cubs.",
     "date": "2026-12-04",
-    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Interim union chief Bruce Meyer, with 30-plus players behind him: 'This is a choice by the owners to try and bully and break the union.' He said 35 contracts signed this winter wouldn't have been allowed under MLB's plan, which also caps any free-agent offer at 15% of a team's payroll. Paul Skenes, on the union's executive committee, said he's talked to Tom Glavine, Cecil Fielder and Dave Magadan about 1994-95 (AP). The sides have met 25 times since May. Manfred says MLB will offer dates to resume; as of Friday nothing is scheduled, and the AP reports they may not return to the table until the new year (via Inquisitr, Dec. 4). Opening Day is March 24. Friday: the MLBPA's 38-member executive board unanimously approved stipends of $15,000 in early January, Feb. 1 and March 1, then $30,000 a month April through September, up to $225,000 a player, and told players its reserves can carry them through the 2028 season (Passan, ESPN). Manfred, on the TV clause that extends national deals a year if 60 games are lost: anyone who thinks it drives the owners is 'making a terrible miscalculation' (SiriusXM, via SBJ).",
+    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Interim union chief Bruce Meyer, with 30-plus players behind him: 'This is a choice by the owners to try and bully and break the union.' He said 35 contracts signed this winter wouldn't have been allowed under MLB's plan, which also caps any free-agent offer at 15% of a team's payroll. Paul Skenes, on the union's executive committee, said he's talked to Tom Glavine, Cecil Fielder and Dave Magadan about 1994-95 (AP). The sides have met 25 times since May. Manfred says MLB will offer dates to resume; as of Friday nothing is scheduled, and the AP reports they may not return to the table until the new year (via Inquisitr, Dec. 4). Opening Day is March 24. Friday: the MLBPA's 38-member executive board unanimously approved stipends of $15,000 in early January, Feb. 1 and March 1, then $30,000 a month April through September, up to $225,000 a player, and told players its reserves can carry them through the 2028 season (Passan, ESPN). Manfred, on the TV clause that extends national deals a year if 60 games are lost: anyone who thinks it drives the owners is 'making a terrible miscalculation' (SiriusXM, via SBJ). Friday (Reuters, Dec. 4): President Trump, who has backed a cap since June ('if you don't have a salary cap, you don't have a sport'), said both sides have asked him to get involved and he will 'at the right point, if it helps,' but 'for a while, we're going to have to let them fight.'",
     "heat": "Hot",
     "kind": "Front office",
     "name": "The lockout is on"
@@ -956,13 +977,13 @@
     "name": "Carson Kelly (free agent)"
    },
    {
-    "kind": "Front office",
-    "name": "The Athletic: Rogers among the winter's worst deals",
-    "id": 669432,
+    "call": "Overstated. The price is a No. 2's price and the last 20 starts (2.90 ERA, 2.89 FIP) were a No. 2's work. The real worry isn't Rogers' deal; it's that he's the No. 1 by default.",
     "date": "2026-12-03",
     "detail": "Eno Sarris (The Athletic, Dec. 3) listed Rogers' five-year, $120M deal among the worst contracts of the pre-lockout winter. His best comp is Ranger Suárez, but Suárez threw 30 more innings in his run-up, struck out more, walked fewer and had better Stuff+ and locations: 'Rogers' ranking among his peers in terms of contracts is at least a little worrisome' (via Sporting News, Dec. 4).",
-    "call": "Overstated. The price is a No. 2's price and the last 20 starts (2.90 ERA, 2.89 FIP) were a No. 2's work. The real worry isn't Rogers' deal; it's that he's the No. 1 by default.",
-    "heat": "Warm"
+    "heat": "Warm",
+    "id": 669432,
+    "kind": "Front office",
+    "name": "The Athletic: Rogers among the winter's worst deals"
    },
    {
     "call": "Right, and it's the strongest argument against the Cubs sitting $15M under the line on purpose. If a cap is coming in 2028, 2027 is the last year their money is a weapon. Use it when it thaws.",
@@ -1374,56 +1395,6 @@
     "id": 831664,
     "kind": "Free agents",
     "name": "Teruaki Sato (signed, Cubs: 6 yr, $120M)"
-   },
-   {
-    "call": "Fair for a righty bench outfielder coming off a career year. The Cubs had Shaw and Ramírez for those at-bats anyway. Fine to let him go.",
-    "date": "2026-11-24",
-    "detail": "Agreed Nov. 24 (Heyman first; Feinsand had the terms). .279/.325/.502, 11 HR, 128 OPS+ in 97 games for the Mets and Cubs; .351 with a 144 OPS+ in 30 games after the August trade. .921 OPS against lefties. His xwOBA (.309) and xSLG (.416) sat well under the results (South Side Sox).",
-    "heat": "Cold",
-    "id": 621438,
-    "kind": "Free agents",
-    "name": "Tyrone Taylor (signed, White Sox: 2 yr, $17M)"
-   },
-   {
-    "call": "Nothing here touches the Cubs. Seager moving would pull Philadelphia's money into the infield instead of the arms the Cubs want.",
-    "date": "2026-11-24",
-    "detail": "Corey Seager is willing to waive his no-trade clause for Philadelphia, which is open to moving Trea Turner off shortstop (NBC Sports Philadelphia, via CBS). He's owed $155M through 2031. The Tigers and Ha-Seong Kim agreed to one year, $5M (Passan). The Mets may add a short-term starter after Skubal (The Athletic, via CBS).",
-    "heat": "Cold",
-    "kind": "League moves",
-    "name": "Seager open to the Phillies; Ha-Seong Kim to Detroit"
-   },
-   {
-    "call": "Free depth for a pen with almost no lefties. It costs nothing. It's not the bullpen fix.",
-    "date": "2026-11-24",
-    "detail": "Agreed Nov. 24, minor-league deal with an invite to big-league camp (Jon Heyman, NY Post, via MLBTR). Lefty reliever, 34, turns 35 in January; 65 appearances for the Reds in 2026. Garrett and Jordan Wicks are the only other lefty relief options on the 40-man (MLBTR). Thielbar just left for Kansas City.",
-    "heat": "Cold",
-    "id": 594580,
-    "kind": "Minor moves",
-    "name": "Sam Moll (minor-league deal, spring invite)"
-   },
-   {
-    "call": "That's the one-year bounce-back price now: $17.5M. Another SP5 option the Cubs didn't take, and it makes Peterson on two years look cheap.",
-    "date": "2026-11-24",
-    "detail": "Agreed Nov. 24 (Rosenthal, via Yahoo). 29, a one-year reset after only 55 innings in 2026 around elbow trouble; 2.98 ERA and a 25.5% strikeout rate over 217 1/3 innings since 2023.",
-    "heat": "Cold",
-    "kind": "League moves",
-    "name": "Kris Bubic (signed, Guardians: 1 yr, $17.5M)"
-   },
-   {
-    "call": "Five years for a 30-year-old coming off a 4.42 ERA. Baltimore paid for October. The Cubs were right not to go there, but they lost an arm off a short list.",
-    "date": "2026-11-24",
-    "detail": "Agreed Nov. 24, five years and $125M (Rosenthal, The Athletic); Baltimore announced it the same day. $10M signing bonus and $23M a year, the biggest deal ever for an Orioles pitcher (MLB.com). Reigning ALCS MVP: 0.75 ERA over 12 innings against Cleveland. 2026: 5-9, 4.99 ERA in 22 Mets starts, then 5-2 with a 3.25 ERA in 10 for Tampa Bay (Yahoo). The Cubs had held 'extensive talks' (Nightengale, Nov. 23).",
-    "heat": "Cold",
-    "kind": "Targets linked so far",
-    "name": "Freddy Peralta (signed, Orioles: 5 yr, $125M)"
-   },
-   {
-    "call": "This was the one to get, and the Cubs lost him. Fair price, too: $16M a year with an opt-out. It's the biggest miss of the winter so far.",
-    "date": "2026-11-24",
-    "detail": "Agreed Nov. 24: five years, $80M with an opt-out after the third season and a $5M signing bonus (Passan, via Japan Times; Feinsand, MLB.com). 27, a 1.36 ERA over 146 innings for Seibu in 2026, best in NPB; fastball touches 99. Toronto plans to use him as a starter but won't push his pitch counts (MLB.com). The Cubs had made a video-conference pitch (Mooney, The Athletic).",
-    "heat": "Cold",
-    "kind": "Targets linked so far",
-    "name": "Kaima Taira (signed, Blue Jays: 5 yr, $80M)"
    }
   ],
   "payroll": [
@@ -1468,7 +1439,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Friday, Day 3 of the lockout: no talks scheduled, the union approved stipends that it says can last through 2028, and Manfred says lost games won't change the owners' math. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals (Moncada, Buddy Kennedy, Owen Miller, Michael Kelly) as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. The Tribune says they're comfortable letting Kelly walk. The call: when it thaws, trade Shaw for a controllable starter and spend the $15M of room on Kelly and a one-year closer."
+  "summary": "Saturday, Day 4 of the lockout: no talks scheduled, the union funded a wait it says can last through 2028, Manfred says lost games won't change the owners' math, and Trump says he'll 'let them fight' for now. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals (Moncada, Buddy Kennedy, Owen Miller, Michael Kelly) as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. The call: when it thaws, trade Shaw for a controllable starter and spend the $15M of room on Kelly and a one-year closer."
  },
- "updatedAt": "2026-12-04T22:55-05:00"
+ "updatedAt": "2026-12-05T09:58-05:00"
 }

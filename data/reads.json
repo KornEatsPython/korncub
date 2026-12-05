@@ -1,21 +1,21 @@
 {
  "articles": [
   {
-   "source": "Chicago Tribune",
    "author": "Meghan Montemurro",
    "date": "2026-12-04",
+   "source": "Chicago Tribune",
+   "take": "The news is buried in the middle: the Cubs 'appear comfortable' letting Carson Kelly go and riding Amaya and Bart until Owen Ayers is ready, and they expect the bullpen to stay largely internal. Montemurro is right that Rogers and Itoh 'won't be enough.' The piece reports the plan straight; the plan itself is the problem.",
    "title": "Chicago Cubs filled some needs before the MLB lockout. Where the roster stands — and what's still missing.",
    "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-filled-needs-mlb-120000948.html",
-   "take": "The news is buried in the middle: the Cubs 'appear comfortable' letting Carson Kelly go and riding Amaya and Bart until Owen Ayers is ready, and they expect the bullpen to stay largely internal. Montemurro is right that Rogers and Itoh 'won't be enough.' The piece reports the plan straight; the plan itself is the problem.",
    "verdict": "Must read"
   },
   {
-   "source": "Yahoo Sports",
    "author": "Jordan Shusterman",
    "date": "2026-12-03",
+   "source": "Yahoo Sports",
+   "take": "Tenth, with a rotation that 'lags far behind the other contenders in the National League' and a bullpen nowhere near San Diego's. That's correct, and if anything generous: the 10 spot leans on the MVP and the infield, not the staff. Sato as a fascinating bet, not a sure replacement for Suzuki, is the right framing.",
    "title": "MLB lockout power rankings: Ranking all 30 rosters, from Brewers to Angels, at the transaction freeze",
    "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-power-rankings-ranking-all-30-rosters-from-brewers-to-angels-at-the-transaction-freeze-214136385.html",
-   "take": "Tenth, with a rotation that 'lags far behind the other contenders in the National League' and a bullpen nowhere near San Diego's. That's correct, and if anything generous: the 10 spot leans on the MVP and the infield, not the staff. Sato as a fascinating bet, not a sure replacement for Suzuki, is the right framing.",
    "verdict": "Strong"
   },
   {
@@ -263,13 +263,13 @@
    {
     "items": [
      {
-      "name": "Letting Kelly walk (Tribune, Dec. 4: 'comfortable' with Amaya and Bart)",
       "grade": "D",
+      "name": "Letting Kelly walk (Tribune, Dec. 4: 'comfortable' with Amaya and Bart)",
       "note": "The best catcher on the market and a 64-29 challenger, for a third year they won't give. Saving the money only helps if it goes somewhere better, and nothing's lined up."
      },
      {
-      "name": "Owen Miller and Michael Kelly minor-league deals",
       "grade": "C",
+      "name": "Owen Miller and Michael Kelly minor-league deals",
       "note": "Allowed, cheap, harmless. Kelly's 18.8% walk rate in 2026 says lottery ticket."
      },
      {
@@ -501,7 +501,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 4 (evening): Day 3 of the lockout, union stipends approved, no talks scheduled. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 5 (morning): Day 4 of the lockout, no talks scheduled, nothing graded has changed. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -624,5 +624,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-04T22:55-05:00"
+ "updatedAt": "2026-12-05T09:58-05:00"
 }

@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T22:40-05:00",
- "date": "2026-12-04",
+ "updatedAt": "2026-12-05T09:40-05:00",
+ "date": "2026-12-05",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,35 +8,42 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 3 of the lockout: the union funded a two-year wait, Manfred shrugged at the 60-game TV clause, and the Hall of Fame vote Sunday is the only thing on the calendar.",
+ "headline": "Day 4 of the lockout: Trump says 'let them fight,' the union has its war chest, and Sunday's Hall of Fame vote is the only thing on the calendar.",
  "news": [
   {
-   "title": "MLBPA approves lockout stipends of up to $225,000 a player",
+   "date": "2026-12-04",
+   "source": "Reuters (via U.S. News)",
+   "title": "Trump on the lockout: 'For a while, we're going to have to let them fight'",
+   "note": "The president said both sides have asked him to get involved and he will 'at the right point, if it helps.' He has backed the owners' salary cap since June.",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "The union's executive board voted unanimously for $15,000 payments starting in January, doubling to $30,000 a month in-season. It told players its reserves can last through 2028.",
    "source": "ESPN (via RG)",
-   "date": "2026-12-04",
-   "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028",
-   "note": "The union's executive board voted unanimously for $15,000 payments starting in January, doubling to $30,000 a month in-season. It told players its reserves can last through 2028."
+   "title": "MLBPA approves lockout stipends of up to $225,000 a player",
+   "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028"
   },
   {
-   "title": "Manfred: the 60-game TV clause won't drive the owners",
+   "date": "2026-12-04",
+   "note": "National TV deals extend a year if 60 games are lost, around Memorial Day. Manfred called anyone counting on that pressure 'making a terrible miscalculation.'",
    "source": "SBJ (via RG)",
-   "date": "2026-12-04",
-   "url": "https://rg.org/news/baseball/update-manfred-60-games-tv-deal-clause-lockout-siriusxm",
-   "note": "National TV deals extend a year if 60 games are lost, around Memorial Day. Manfred called anyone counting on that pressure 'making a terrible miscalculation.'"
+   "title": "Manfred: the 60-game TV clause won't drive the owners",
+   "url": "https://rg.org/news/baseball/update-manfred-60-games-tv-deal-clause-lockout-siriusxm"
   },
   {
-   "title": "Lockout wipes out every club fanfest and the big-league Winter Meetings",
+   "date": "2026-12-04",
+   "note": "The Cubs Convention is gone and other fanfests will follow without a deal. Pre-lockout commitments neared $3.2 billion.",
    "source": "Front Office Sports",
-   "date": "2026-12-04",
-   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/",
-   "note": "The Cubs Convention is gone and other fanfests will follow without a deal. Pre-lockout commitments neared $3.2 billion."
+   "title": "Lockout wipes out every club fanfest and the big-league Winter Meetings",
+   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
   },
   {
-   "title": "Hall of Fame's Contemporary Era vote is Sunday",
-   "source": "CBS Sports",
    "date": "2026-12-04",
-   "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/",
-   "note": "Alderson, Baker, Bochy, Maddon, Piniella, Sabean, Turner and White need 12 of 16 votes. Results at 8 p.m. ET on MLB Network."
+   "note": "Alderson, Baker, Bochy, Maddon, Piniella, Sabean, Turner and White need 12 of 16 votes. Results at 8 p.m. ET on MLB Network.",
+   "source": "CBS Sports",
+   "title": "Hall of Fame's Contemporary Era vote is Sunday",
+   "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/"
   },
   {
    "date": "2026-12-04",
@@ -47,6 +54,10 @@
   }
  ],
  "sources": [
+  {
+   "title": "Reuters (via U.S. News): Trump on the MLB lockout",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
+  },
   {
    "title": "ESPN (via RG): MLBPA approves lockout stipends of up to $225,000 a player",
    "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028"
