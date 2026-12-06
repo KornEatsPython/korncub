@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T22:38-05:00",
+ "updatedAt": "2026-12-06T09:38-05:00",
  "season": 2026,
  "hitters": [
   {
@@ -2656,7 +2656,7 @@
     "k_percent": 29,
     "bb_percent": 91,
     "sprint_speed": 63,
-    "oaa": 88,
+    "oaa": 89,
     "arm_strength": 85
    }
   },
@@ -9952,7 +9952,7 @@
      "use": 2.9,
      "mph": 74.4,
      "whiff": 15.8,
-     "xwoba": 0.461,
+     "xwoba": 0.462,
      "rv": 0.0,
      "pa": 6.0
     },

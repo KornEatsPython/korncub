@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "source": "Cubbies Crib",
+   "author": "Brandon Glick",
+   "date": "2026-12-05",
+   "title": "Cubs can't afford to let Justin Steele optimism dictate their pitching plans",
+   "url": "https://cubbiescrib.com/cubs-can-t-afford-to-let-justin-steele-optimism-dictate-their-pitching-plans",
+   "take": "Argues Steele's health is real but his rehab stuff looked diminished and his last full season was 2023, so the Cubs must keep buying rotation help. It holds up completely, and it widens the point correctly: Horton, Brown and Cabrera are just as unreliable. The best Cubs piece of the weekend.",
+   "verdict": "Nails it"
+  },
+  {
+   "source": "North Side Baseball",
+   "author": "Robert Conan Ryan",
+   "date": "2026-12-05",
+   "title": "Cubs' Roster Foundation, Even Before Free Agency, Was Incredibly Strong (Part I)",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-roster-foundation-even-before-free-agency-was-incredibly-strong-part-i-r3579/",
+   "take": "Tallies Fielding Run Value and projected WAR to argue the position players still lead MLB even after losing Suzuki, Happ, Conforto and Kelly (31.0 projected WAR before signings). The defensive math is persuasive. The projections are hand-built and generous to Shaw and Alcántara, and the piece's own conclusion, that pitching decides 2027, undercuts the cheer.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Meghan Montemurro",
    "date": "2026-12-04",
    "source": "Chicago Tribune",
@@ -28,15 +46,6 @@
    "verdict": "Half right"
   },
   {
-   "author": "Paul Sullivan",
-   "date": "2026-12-02",
-   "source": "Chicago Tribune (via Daily Herald)",
-   "take": "A lockout diary: a walk past All-Star bollards going in at Wrigley, two Cubs stores with no fire sales, and no jersey numbers yet for Sato or Rogers. Funny, and it lands the point that the business never stops even when the baseball does. No argument about the roster, which is the only thing that matters this winter.",
-   "title": "Looking for signs of intelligence on Day 1 of the MLB owners lockout",
-   "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/",
-   "verdict": "Soft"
-  },
-  {
    "author": "Matthew Trueblood",
    "date": "2026-12-02",
    "source": "North Side Baseball",
@@ -44,60 +53,57 @@
    "title": "A Big Risk You Can't Evaluate for a While: Cubs Betting on Finishing Offseason After Lockout",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/a-big-risk-you-cant-evaluate-for-a-while-cubs-betting-on-finishing-offseason-after-lockout-r3604",
    "verdict": "Must read"
-  },
-  {
-   "author": "Matthew Trueblood",
-   "date": "2026-12-01",
-   "source": "North Side Baseball",
-   "take": "The most useful Cubs piece of the day: real numbers ($230M CBT, about $15M under the $244M line) and a clear explanation that the ceiling is a choice, not a budget wall. He's fair to Jesse Rogers and right that the Cubs have room. What he doesn't do is grade the choice, and Soroka at $16.5M is the case against it.",
-   "title": "No, the Cubs Aren't Out of Money Ahead of MLB Lockout",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/no-the-cubs-arent-out-of-money-ahead-of-mlb-lockout-r3601",
-   "verdict": "Must read"
   }
  ],
  "column": {
+  "title": "Justin Steele is not a plan",
+  "date": "2026-12-06",
+  "dek": "Hoyer says his old ace should report ready. Good. The Cubs are treating a pitcher with no big-league inning in 20 months like a rotation spot, and the lockout gives them three months to stop.",
   "body": [
    {
-    "h": "What the freeze locked in",
+    "h": "What Hoyer actually said",
     "p": [
-     "At 12:01 a.m. Wednesday the owners locked the players out, and the Cubs' 2027 roster stopped where it stood. The adds: Trevor Rogers (five years, $120M), Teruaki Sato (six years, $120M), Hiromi Itoh (one year, $8M) and Ryan Yarbrough (one year, $2.5M). The losses: all five pitchers who finished 2026 in the rotation, plus Seiya Suzuki, with Carson Kelly and Ian Happ unsigned.",
-     "That leaves a rotation of Rogers, Itoh, Edward Cabrera, Justin Steele and Javier Assad. Cabrera had a 71 ERA+ and -1.4 bWAR and got left off the Wild Card roster. Steele hasn't made an MLB start since April 2025. Assad's 3.63 ERA came with a 4.92 FIP. Ben Brown, the one arm who was actually great (228 ERA+ in 68 innings), had neck surgery and is out until about midseason. Cade Horton is out until the second half at the earliest.",
-     "That's not a rotation. It's two starters and a waiting room."
+     "On 104.3 The Score, Jed Hoyer gave the most optimistic Justin Steele update in two years. 'He did end the season healthy, which was really good to see.' 'He had a normal offseason, so he should be coming to camp ready to go.' 'I think he can really help us. We just need to make sure he's healthy.'",
+     "Read it twice and the last sentence is the honest one. Steele's last major-league start was April 7, 2025. He had elbow surgery that spring, a flexor strain wiped out his 2026 return, and the Cubs talked about him for the Wild Card roster and passed because, in Hoyer's words, it would have been unfair to everyone to hand October innings to a pitcher who hadn't thrown one in the big leagues all year. By Opening Day, if there is one on March 24, it will be nearly two years."
     ]
    },
    {
-    "h": "The trade that didn't happen",
+    "h": "Why it matters more than it should",
     "p": [
-     "Matthew Trueblood's Wednesday piece at North Side Baseball has the detail that matters most: several trades got relatively close in the final hours and didn't come together, 'including one involving the Cubs.' He also says Hoyer sensed the market had tipped into 'unhealthy desperation' over the last 48 hours and wouldn't chase it.",
-     "I'll give Hoyer half of that. Walking away from a panic price is a skill. Paying a desperation tax for a No. 4 starter on Dec. 1 would have been a bad trade. But the Cubs weren't a team that could afford to be choosy about timing. They had about $15M of room under the $244M tax line, a stated plan to add a third starter, and 36 hours. Michael Soroka took one year and $16.5M from Milwaukee. That was the exact shape of deal the Cubs say they like, and the champions took it."
+     "This would be a nice story on a team with five starters. The Cubs have two. Trevor Rogers (five years, $120M) and Hiromi Itoh (one year, $8M) are the only adds. Behind them: Edward Cabrera, who posted a 5.96 ERA, a 5.35 FIP, a 71 ERA+ and -1.4 bWAR in 80 innings and got left off the Wild Card roster; Javier Assad, whose 3.63 ERA came with a 4.92 FIP and a 16.7% strikeout rate; and Steele.",
+     "Ben Brown, the best pitcher on the staff when healthy (228 ERA+, 2.50 FIP in 68 innings), had neck surgery Nov. 9 and isn't due back until around midseason. Cade Horton is out until the second half at the earliest. So Steele isn't the sixth starter here. He's the fourth, by default, and Hoyer's comments are the first public sign the front office is comfortable with that.",
+     "ChiCitySports asked the obvious question Saturday: was skipping a third starter a bet on Steele? The Cubs had about $15M of room below the $244M line they chose to stay under, Michael Soroka went to Milwaukee for $16.5M, Matthew Boyd took one year and $13M from Tampa, and no starter came before the freeze. If the bet was Steele, it was made by not making one."
     ]
    },
    {
-    "h": "The case for waiting, and why I don't buy it",
+    "h": "The case for him",
     "p": [
-     "Trueblood's best point is that nobody can grade this yet. Kelly, Happ and Brandon Lowe were all expected to sign by Tuesday night, by several league sources including one with the Cubs. None did. So the market the Cubs walk back into still has a starting catcher, a left fielder and a second baseman in it, plus Randy Arozarena. If the owners win a cap, Trueblood figures the number would land near $300M for 2027, which would give the Cubs room to add one of those bats and still fix the pitching.",
-     "That's a real argument. It's also a bet on two things outside Hoyer's control: the lockout ending in time for an orderly market, and the Cubs winning a sprint. Trueblood says it himself: when the sport reopens there will be very little time to get deals done and the competition will be fierce. Hoyer's whole method is patience. He likes to wait for the right price and let the market come to him. A compressed thaw is the one setting where that method is weakest.",
-     "And the cap fight cuts the other way too. MLB's own release says eight clubs, the Cubs among them, finished 2026 above the proposed $258.2M cap and would have to cut payroll to fit under it. The Cubs ran a $265.6M tax payroll last year. A team that already sits near the ceiling doesn't get more flexible when a ceiling appears."
+     "There is a real pitcher in there. From 2022 through 2024 Steele had a 3.10 ERA over 427 innings and 78 starts. In four rehab outings at Iowa in September he struck out 32.4% of hitters with a 1.40 FIP, and his last one was two hitless innings with five strikeouts. He's 31, not 36. He was activated off the 60-day IL Nov. 2 and, per Hoyer, has had a normal winter.",
+     "If that version shows up for 25 starts, the Cubs' rotation goes from thin to fine. That's the upside, and it's why the club tendered him at all."
     ]
    },
    {
-    "h": "What they did right",
+    "h": "The case against planning on him",
     "p": [
-     "This isn't an F. Only the Mets and Padres spent more than the Cubs in November, and only the Padres did more. Sato is the best bat they could have bought at 27 for $20M a year. Rogers is a fair price for the best left-hander left: a 3.16 ERA over 48 starts since 2025 and a 2.90 ERA over his last 20. Itoh at $8M with an $11M option is the best value deal of their winter. Letting Suzuki go at five years through age 36 was right, and so was letting Clay Holmes walk after an 8.24 September.",
-     "The problem isn't the moves they made. It's the moves they priced themselves out of. No three-year deals for catchers cost them Tyler Stephenson and probably Kelly. No third year for Patrick Sandoval sent him to Colorado. Staying under the line kept them off Soroka. Each of those rules is defensible on its own. Together they produced a winter with a $15M cushion and a hole where the No. 3 starter should be."
+     "Everything else. Brandon Glick at Cubbies Crib put it right: the rehab stuff looked diminished, and it has been since 2024 that Steele was healthy for an extended stretch and 2023 for a full season. Two elbow procedures and a flexor strain is not a profile you pencil into 150 innings. And 2027 is his walk year, so the Cubs aren't even buying future control with the patience.",
+     "Worse, Steele isn't the only fragile piece. Horton, Brown and Cabrera all missed big chunks of 2026. A rotation built on the hope that three of those four stay upright is the same rotation that ran out of arms by June last year, when Hoyer had to trade for David Peterson. The Cubs led baseball in runs and still didn't win a playoff game. Pitching depth is the reason, and this winter has made it thinner, not thicker."
+    ]
+   },
+   {
+    "h": "The lineup can carry a lot, not this",
+    "p": [
+     "North Side Baseball's Robert Conan Ryan made the optimist's case Saturday: the position-player core projects around 31 WAR before a single new signing, and even after losing Suzuki, Happ, Conforto and Kelly, the Cubs may still have the best position group in baseball. I mostly buy it. Crow-Armstrong, Bregman, Swanson and Hoerner are elite with the glove, and Sato is a Triple Crown bat.",
+     "But his conclusion is the point: pitching decides it. A lineup that scores like 2026's buys you a playoff spot. It doesn't buy you a series against Milwaukee's or San Diego's rotation, and that's the only bar that matters after last October."
     ]
    },
    {
     "h": "The call",
     "p": [
-     "The grade stays a C+. It moves the day the lockout ends, and here's the to-do list in order. One: restart the Yankees talks and trade Matt Shaw or Pedro Ramírez for a controllable starter. Ramírez has the biggest gap between his results and his expected numbers on the team (.315 wOBA, .283 xwOBA). Sell high. Two: give Kelly the third year. Amaya and Joey Bart is a 98 OPS+ catcher with a lucky BABIP and an 82 OPS+ backup. Three: if Shaw goes, Arozarena or a one-year bat for left field.",
-     "The futures market has the Cubs at +2200 this morning, a tick shorter than before the lockout, with the Padres at +2000 and the Brewers at +500. That price assumes Hoyer finishes the job. Nothing he did Tuesday night proves he will. Until there's a third starter on this roster, the Cubs are a team that spent $240M on two players and still has three question marks in its rotation."
+     "Celebrate Steele. Don't count him. When the lockout lifts, the Cubs need one more real starter, and they should go get him the first week, by trade (Matt Shaw for a controllable arm like the Yankees' Will Warren) or with the $15M they left on the table. If Steele is the pitcher he was in 2023, they'll have six starters and a problem every contender would want. If he isn't, they'll have a rotation.",
+     "Grade the plan now: C-. Hoping on a healthy Steele is fine. Building around one is how 2026 happened."
     ]
    }
-  ],
-  "date": "2026-12-02",
-  "dek": "The Cubs walked into the lockout with two big signings, two cheap ones and a trade that almost happened. Hoyer is betting he can finish the winter in a sprint. Nothing about his record says he sprints well.",
-  "title": "The bet Hoyer made at midnight"
+  ]
  },
  "grades": {
   "groups": [
@@ -262,6 +268,12 @@
    },
    {
     "items": [
+     {
+      "grade": "C-",
+      "id": 657006,
+      "name": "Leaning on Steele at No. 4 (Hoyer: 'should be coming to camp ready to go')",
+      "note": "Hoping for a healthy Steele is fine. Treating a pitcher with no MLB inning since April 2025 as a rotation spot, while $15M of room sat unused, is how 2026 happened."
+     },
      {
       "grade": "D",
       "name": "Letting Kelly walk (Tribune, Dec. 4: 'comfortable' with Amaya and Bart)",
@@ -462,7 +474,7 @@
      {
       "grade": "C+",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. Only the Mets and Padres spent more in November. But they froze with no third starter, no catcher and no closer, lost Boyd at one year and Soroka with $15M of room left, and the one trade that got close died (Trueblood). CBS says C, The Athletic says A-. It moves when the lockout ends, not before."
+      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. Only the Mets and Padres spent more in November. But they froze with no third starter, no catcher and no closer, lost Boyd at one year and Soroka with $15M of room left, and Hoyer's Steele update reads like the No. 4 plan. CBS says C, The Athletic says A-. It moves when the lockout ends, not before."
      },
      {
       "grade": "C",
@@ -501,7 +513,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 5 (morning): Day 4 of the lockout, no talks scheduled, nothing graded has changed. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 6 (morning): Day 5 of the lockout, no talks scheduled. New front-office grade on the Steele plan. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -523,6 +535,22 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Cubbies Crib: Cubs can't afford to let Justin Steele optimism dictate their pitching plans (Dec. 5)",
+   "url": "https://cubbiescrib.com/cubs-can-t-afford-to-let-justin-steele-optimism-dictate-their-pitching-plans"
+  },
+  {
+   "title": "North Side Baseball: Cubs' Roster Foundation Was Incredibly Strong, Part I (Dec. 5)",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-roster-foundation-even-before-free-agency-was-incredibly-strong-part-i-r3579/"
+  },
+  {
+   "title": "ChiCitySports: Hoyer cautiously optimistic about Steele (Dec. 5)",
+   "url": "https://www.chicitysports.com/chicago-cubs-jed-hoyer-justin-steele-return-2027-cautiously-optimistic/"
+  },
+  {
+   "title": "MLB.com: Cubs determining next steps for Steele (Bastian, Sept. 23)",
+   "url": "https://www.mlb.com/cubs/news/justin-steele-return-cubs-2026-season"
+  },
   {
    "title": "CBS Sports: Grading every team's pre-lockout offseason (Dec. 3)",
    "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
@@ -624,5 +652,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-05T22:55-05:00"
+ "updatedAt": "2026-12-06T09:43-05:00"
 }

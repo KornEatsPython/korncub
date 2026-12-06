@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "SI/sportsbook board after the lockout (Dec. 2), shorter than DraftKings' +2500 from Nov. 30. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and nobody can fix it until the lockout ends.",
+    "note": "DraftKings +2200 (CBS, Dec. 3), same as the post-lockout SI board. Kalshi about 5 cents (Dec. 5). Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and nobody can fix it until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -31,7 +31,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Odds from the post-lockout board (SI, Dec. 2); no book has moved since. The lockout froze every input: no Cubs starter move before it, and nobody can sign one until it ends. Nothing here is a bet until the rotation exists.",
+  "note": "DraftKings still had the Cubs at +2200 on Dec. 3 (CBS), and nothing has moved since: the lockout froze every input. Kalshi had the Cubs around 5 cents on Dec. 5. Hoyer leaning on a healthy Steele doesn't change the read. Nothing here is a bet until the rotation exists.",
   "status": "Posted"
  },
  "market": null,
@@ -39,6 +39,14 @@
  "pass": "No Cubs game until the spring opener on Feb. 19, and the lockout puts even that in doubt. No daily pick in the offseason.",
  "props": [],
  "sources": [
+  {
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 3)",
+   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+  },
+  {
+   "title": "Prediction Markets Picks: Kalshi vs Polymarket World Series board (Dec. 5)",
+   "url": "https://predictionmarketspicks.com/mlb/world-series-odds"
+  },
   {
    "title": "SI: World Series odds for every team following lockout (Dec. 2)",
    "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"
@@ -58,10 +66,6 @@
   {
    "title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)",
    "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"
-  },
-  {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Nov. 30)",
-   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
   },
   {
    "title": "FanDuel Sportsbook: World Series 2027 (Nov. 30)",
@@ -92,5 +96,5 @@
    "url": "https://www.covers.com/mlb/world-series/odds"
   }
  ],
- "updatedAt": "2026-12-05T22:55-05:00"
+ "updatedAt": "2026-12-06T09:43-05:00"
 }
