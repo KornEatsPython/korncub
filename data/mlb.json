@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:40-05:00",
+ "updatedAt": "2026-12-05T22:40-05:00",
  "date": "2026-12-05",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,13 +8,27 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 4 of the lockout: Trump says 'let them fight,' the union has its war chest, and Sunday's Hall of Fame vote is the only thing on the calendar.",
+ "headline": "Day 4 of the lockout: no games, no talks, Kalshi is taking bets on when it ends, and Sunday's Hall of Fame vote is the only thing on the calendar.",
  "news": [
   {
+   "title": "Kalshi and Polymarket open markets on the lockout",
+   "source": "RG (via Front Office Sports)",
+   "date": "2026-12-05",
+   "url": "https://rg.org/news/prediction-markets/kalshi-polymarket-mlb-lockout-markets-insider-trading",
+   "note": "Kalshi has eight markets on the 2027 season, from games played to whether the new CBA has a hard cap. Players, club staff and anyone in the bargaining are barred from trading them."
+  },
+  {
+   "title": "Suzuki's Padres deal defers $21M to 2050",
+   "source": "AP (via Yahoo Sports)",
    "date": "2026-12-04",
+   "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-paid-deferred-money-232619604.html",
+   "note": "$5.25M a year from 2028-31 is deferred without interest and paid out through Dec. 1, 2050, when Suzuki is 56. He has a full no-trade through 2028."
+  },
+  {
+   "date": "2026-12-04",
+   "note": "The president said both sides have asked him to get involved and he will 'at the right point, if it helps.' He has backed the owners' salary cap since June.",
    "source": "Reuters (via U.S. News)",
    "title": "Trump on the lockout: 'For a while, we're going to have to let them fight'",
-   "note": "The president said both sides have asked him to get involved and he will 'at the right point, if it helps.' He has backed the owners' salary cap since June.",
    "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
   },
   {
@@ -33,50 +47,36 @@
   },
   {
    "date": "2026-12-04",
-   "note": "The Cubs Convention is gone and other fanfests will follow without a deal. Pre-lockout commitments neared $3.2 billion.",
-   "source": "Front Office Sports",
-   "title": "Lockout wipes out every club fanfest and the big-league Winter Meetings",
-   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
-  },
-  {
-   "date": "2026-12-04",
    "note": "Alderson, Baker, Bochy, Maddon, Piniella, Sabean, Turner and White need 12 of 16 votes. Results at 8 p.m. ET on MLB Network.",
    "source": "CBS Sports",
    "title": "Hall of Fame's Contemporary Era vote is Sunday",
    "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/"
-  },
-  {
-   "date": "2026-12-04",
-   "note": "The foreperson said jurors were 'too fried' to listen to one another after two days on four conspiracy charges. One juror is away Friday, so they return Monday.",
-   "source": "AP (via WRAL)",
-   "title": "Clase-Ortiz jury reports an impasse; deliberations resume Monday",
-   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/"
   }
  ],
  "sources": [
   {
-   "title": "Reuters (via U.S. News): Trump on the MLB lockout",
+   "title": "Kalshi and Polymarket open markets on the lockout",
+   "url": "https://rg.org/news/prediction-markets/kalshi-polymarket-mlb-lockout-markets-insider-trading"
+  },
+  {
+   "title": "Suzuki's Padres deal defers $21M to 2050",
+   "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-paid-deferred-money-232619604.html"
+  },
+  {
+   "title": "Trump on the lockout: 'For a while, we're going to have to let them fight'",
    "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
   },
   {
-   "title": "ESPN (via RG): MLBPA approves lockout stipends of up to $225,000 a player",
+   "title": "MLBPA approves lockout stipends of up to $225,000 a player",
    "url": "https://rg.org/news/baseball/update-mlbpa-lockout-stipends-225000-war-chest-2028"
   },
   {
-   "title": "SBJ (via RG): Manfred: the 60-game TV clause won't drive the owners",
+   "title": "Manfred: the 60-game TV clause won't drive the owners",
    "url": "https://rg.org/news/baseball/update-manfred-60-games-tv-deal-clause-lockout-siriusxm"
   },
   {
-   "title": "Front Office Sports: Lockout wipes out every club fanfest and the big-league Winter Meetings",
-   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
-  },
-  {
-   "title": "CBS Sports: Hall of Fame's Contemporary Era vote is Sunday",
+   "title": "Hall of Fame's Contemporary Era vote is Sunday",
    "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/"
-  },
-  {
-   "title": "AP (via WRAL): Clase-Ortiz jury reports an impasse; deliberations resume Monday",
-   "url": "https://www.wral.com/news/ap/c42f4-jury-in-betting-trial-of-guardians-pitchers-emmanuel-clase-and-luis-ortiz-says-its-at-an-impasse/"
   }
  ]
 }

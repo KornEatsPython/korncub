@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 4 of the lockout: the president says 'let them fight,' Sato says goodbye in Osaka, and the Cubs' rotation is still two arms and three question marks.",
+ "headline": "Day 4 of the lockout ends quiet: Suzuki's Padres money now runs to 2050, Sunday's Hall vote is the only date on the board, and the Cubs' rotation is still two arms and three question marks.",
  "injuries": [
   {
    "id": 690990,
@@ -694,6 +694,10 @@
  ],
  "sources": [
   {
+   "title": "AP (via Yahoo Sports): Seiya Suzuki will be paid deferred money by San Diego Padres until 2050",
+   "url": "https://sports.yahoo.com/mlb/articles/seiya-suzuki-paid-deferred-money-232619604.html"
+  },
+  {
    "title": "Reuters via U.S. News: 'Let them fight': Trump on the MLB lockout (Dec. 4)",
    "url": "https://www.usnews.com/news/top-news/articles/2026-12-04/baseball-let-them-fight-trump-says-owners-players-must-battle-through-mlb-lockout"
   },
@@ -935,13 +939,21 @@
  "stove": {
   "items": [
    {
-    "kind": "Front office",
-    "name": "Sato says goodbye to Hanshin",
-    "id": 831664,
-    "detail": "Teruaki Sato held a farewell press conference at the Hanshin Tigers' offices Friday ('I'm really glad I joined the Tigers'). Locked out of Cubs facilities a week after signing, he's been told he can keep using all of Hanshin's facilities to train this winter (Bleacher Nation, Dec. 4).",
-    "call": "Good. The lockout bars the Cubs from coaching him, so a Triple Crown winner training in Hanshin's building is the best-case winter. The real test, right field at Wrigley, waits for February.",
-    "heat": "Warm",
+    "kind": "League moves",
+    "name": "Suzuki's Padres deal: $21M deferred to 2050",
+    "detail": "AP (Ronald Blum, Dec. 4) got the contract: $10M in 2027, then $25M a year from 2028-31 with $5.25M of each deferred without interest, paid in installments every Dec. 1 from 2038 through 2050, when Suzuki will be 56. Full no-trade through 2028, limited after that. Earlier reporting had Suzuki wanting to top Sato's $120M with the Cubs; he took $110M with deferrals.",
+    "call": "It confirms the Cubs read the market right: San Diego only got to five years by pushing money two decades out. Letting Suzuki go and buying Sato was the correct swap. The question was never right field.",
+    "heat": "Cold",
     "date": "2026-12-04"
+   },
+   {
+    "call": "Good. The lockout bars the Cubs from coaching him, so a Triple Crown winner training in Hanshin's building is the best-case winter. The real test, right field at Wrigley, waits for February.",
+    "date": "2026-12-04",
+    "detail": "Teruaki Sato held a farewell press conference at the Hanshin Tigers' offices Friday ('I'm really glad I joined the Tigers'). Locked out of Cubs facilities a week after signing, he's been told he can keep using all of Hanshin's facilities to train this winter (Bleacher Nation, Dec. 4).",
+    "heat": "Warm",
+    "id": 831664,
+    "kind": "Front office",
+    "name": "Sato says goodbye to Hanshin"
    },
    {
     "call": "Fine. Depth signings are the only moves allowed, and Kelly is a free look at a mid-90s sinker. Neither changes the 2027 picture.",
@@ -1439,7 +1451,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Saturday, Day 4 of the lockout: no talks scheduled, the union funded a wait it says can last through 2028, Manfred says lost games won't change the owners' math, and Trump says he'll 'let them fight' for now. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals (Moncada, Buddy Kennedy, Owen Miller, Michael Kelly) as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. The call: when it thaws, trade Shaw for a controllable starter and spend the $15M of room on Kelly and a one-year closer."
+  "summary": "Saturday night, Day 4 of the lockout: no talks scheduled, the union funded a wait it says can last through 2028, and Trump says he'll 'let them fight' for now. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals (Moncada, Buddy Kennedy, Owen Miller, Michael Kelly) as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. Sunday's Hall of Fame vote (Maddon, Piniella, Baker) is the only Cubs-adjacent date on the calendar. The call: when it thaws, trade Shaw for a controllable starter and spend the $15M of room on Kelly and a one-year closer."
  },
- "updatedAt": "2026-12-05T09:58-05:00"
+ "updatedAt": "2026-12-05T22:55-05:00"
 }
