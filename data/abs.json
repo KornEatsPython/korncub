@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T09:40-05:00",
+ "updatedAt": "2026-12-06T22:40-05:00",
  "season": 2026,
  "gameType": "Regular season",
  "team": {
@@ -794,7 +794,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Now with Angels"
+    "status": "Not on 40-man"
    },
    {
     "id": 621020,
@@ -922,7 +922,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Now with Angels"
+    "status": "Not on 40-man"
    },
    {
     "id": 663698,
