@@ -1,1 +1,82 @@
-{"updatedAt": "2026-12-06T22:40-05:00", "date": "2026-12-06", "games": [], "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.", "next": {"date": "2027-02-19", "count": 17, "first": "Toronto Blue Jays at Pittsburgh Pirates"}, "headline": "Cooperstown was the only scoreboard on Day 5 of the lockout: Bochy and Baker went in unanimously, and Piniella came up short again.", "news": [{"title": "Baker and Bochy elected to the Hall of Fame, both unanimously", "source": "CBS Sports", "date": "2026-12-06", "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-dusty-baker-bruce-bochy-era-committee/", "note": "The Contemporary Era committee named Baker and Bochy on all 16 ballots. Piniella got seven votes and Bill White five; Maddon, Alderson, Sabean and Turner got fewer than five."}, {"date": "2026-12-05", "note": "The former Reds star called a salary cap 'un-American' and joked that fans will get 'you're welcome' and an eye roll under the new CBA. Fans did not take it well.", "source": "EssentiallySports", "title": "Votto draws fan backlash over lockout posts", "url": "https://www.essentiallysports.com/mlb-baseball-news-you-are-one-of-the-most-selfish-baseball-fans-lash-out-at-former-reds-star-over-latest-lockout-comments"}, {"date": "2026-12-05", "note": "MLB is running fan-facing videos on the cap and parity; the union's pitch is that it won't break. With no talks scheduled, the sides may not meet until the new year.", "source": "AP (via Arizona Sports)", "title": "Owners and union take the lockout to the public", "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion"}, {"date": "2026-12-05", "note": "$5.25M a year from 2028-31 is deferred without interest and paid out through December 2050, when Suzuki is 56.", "source": "RG (via AP)", "title": "Suzuki's Padres deal defers $21M to 2050", "url": "https://rg.org/news/baseball/update-padres-seiya-suzuki-contract-deferred-money-2050"}, {"date": "2026-12-04", "note": "Jurors in the Guardians pitchers' pitch-rigging trial said they were too 'fried' to listen to one another. They return Monday morning in Brooklyn.", "source": "RG (via AP)", "title": "Clase-Ortiz jury at an impasse; deliberations resume Monday", "url": "https://rg.org/news/gambling-industry/clase-ortiz-betting-trial-jury-impasse-deliberations-resume-monday"}], "sources": [{"title": "CBS Sports: Baker, Bochy elected to Hall of Fame (Dec. 6)", "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-dusty-baker-bruce-bochy-era-committee/"}, {"title": "Sun-Times: Baker in, Maddon and Piniella miss (Dec. 6)", "url": "https://chicago.suntimes.com/cubs/2026/12/06/cubs-hall-of-fame-managers-dusty-baker-lou-piniella-joe-maddon-contemporary-baseball-era-bruce-bochy"}, {"title": "Votto draws fan backlash over lockout posts", "url": "https://www.essentiallysports.com/mlb-baseball-news-you-are-one-of-the-most-selfish-baseball-fans-lash-out-at-former-reds-star-over-latest-lockout-comments"}, {"title": "Owners and union take the lockout to the public", "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion"}, {"title": "Suzuki's Padres deal defers $21M to 2050", "url": "https://rg.org/news/baseball/update-padres-seiya-suzuki-contract-deferred-money-2050"}, {"title": "Clase-Ortiz jury at an impasse; deliberations resume Monday", "url": "https://rg.org/news/gambling-industry/clase-ortiz-betting-trial-jury-impasse-deliberations-resume-monday"}]}
+{
+ "updatedAt": "2026-12-07T09:40-05:00",
+ "date": "2026-12-07",
+ "games": [],
+ "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Day 6 of the lockout: the Winter Meetings should be opening in San Diego and aren't, and the only verdict baseball might get today is from a jury in Brooklyn.",
+ "news": [
+  {
+   "title": "Lockout nears one week and the pettiness is the story",
+   "source": "Bleed Cubbie Blue (via Yahoo)",
+   "date": "2026-12-07",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-news-dusty-baker-bruce-130000799.html",
+   "note": "With the union saying it can pay players through 2028 and MLB enforcing rules down to player parking, Monday's roundup says it'll get worse before it gets better."
+  },
+  {
+   "title": "Baker and Bochy elected to the Hall of Fame, both unanimously",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-06",
+   "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html",
+   "note": "Both got all 16 committee votes. Bochy (2,252-2,266) joins Connie Mack and Bucky Harris as Hall of Fame managers without a winning record; induction is July 25."
+  },
+  {
+   "title": "Votto draws fan backlash over lockout posts",
+   "source": "EssentiallySports",
+   "date": "2026-12-05",
+   "url": "https://www.essentiallysports.com/mlb-baseball-news-you-are-one-of-the-most-selfish-baseball-fans-lash-out-at-former-reds-star-over-latest-lockout-comments",
+   "note": "The former Reds star called a salary cap 'un-American' and joked that fans will get 'you're welcome' and an eye roll under the new CBA. Fans did not take it well."
+  },
+  {
+   "title": "Owners and union take the lockout to the public",
+   "source": "AP (via Arizona Sports)",
+   "date": "2026-12-05",
+   "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion",
+   "note": "MLB is running fan-facing videos on the cap and parity; the union's pitch is that it won't break. With no talks scheduled, the sides may not meet until the new year."
+  },
+  {
+   "title": "Clase-Ortiz jury at an impasse; deliberations resume Monday",
+   "source": "RG (via AP)",
+   "date": "2026-12-04",
+   "url": "https://rg.org/news/gambling-industry/clase-ortiz-betting-trial-jury-impasse-deliberations-resume-monday",
+   "note": "Jurors in the Guardians pitchers' pitch-rigging trial said they were too 'fried' to listen to one another. They're back in Brooklyn this morning."
+  },
+  {
+   "title": "Big-league Winter Meetings canceled; MLB Rule 5 draft shelved",
+   "source": "Front Office Sports",
+   "date": "2026-12-04",
+   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/",
+   "note": "The Dec. 7-9 meetings in San Diego go on only for the minor leagues. The MLB phase of the Rule 5 draft, set for Dec. 9, is on hold indefinitely."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lockout nears one week and the pettiness is the story",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-news-dusty-baker-bruce-130000799.html"
+  },
+  {
+   "title": "Baker and Bochy elected to the Hall of Fame, both unanimously",
+   "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html"
+  },
+  {
+   "title": "Votto draws fan backlash over lockout posts",
+   "url": "https://www.essentiallysports.com/mlb-baseball-news-you-are-one-of-the-most-selfish-baseball-fans-lash-out-at-former-reds-star-over-latest-lockout-comments"
+  },
+  {
+   "title": "Owners and union take the lockout to the public",
+   "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion"
+  },
+  {
+   "title": "Clase-Ortiz jury at an impasse; deliberations resume Monday",
+   "url": "https://rg.org/news/gambling-industry/clase-ortiz-betting-trial-jury-impasse-deliberations-resume-monday"
+  },
+  {
+   "title": "Big-league Winter Meetings canceled; MLB Rule 5 draft shelved",
+   "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
+  }
+ ]
+}
