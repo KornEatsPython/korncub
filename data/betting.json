@@ -6,8 +6,15 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings +2200 (ESPN futures board, Dec. 7), Bovada +2000 (Dec. 5), Kalshi about 5 cents. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and nobody can fix it until the lockout ends.",
+    "note": "DraftKings +2200 (CBS, Dec. 7), Bovada +2000 (Dec. 5), Kalshi about 4 cents. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and Monday's report says the pen is basically set too.",
     "odds": "+2200"
+   },
+   {
+    "market": "Cubs to win 2027 NL Central",
+    "odds": "+270",
+    "implied": "27.0%",
+    "call": "Pass",
+    "note": "Bovada (via LVSB, Dec. 7): Brewers -130, Cubs +270, Pirates +550, Cardinals +1200. Fair on paper for the clear No. 2, but they finished 14 games back and the gap hasn't closed. Wait for the post-lockout starter; this number won't run away during a freeze."
    },
    {
     "call": "Pass",
@@ -31,7 +38,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Still frozen on Day 6 of the lockout: DraftKings has the Cubs at +2200 (ESPN board, Dec. 7), Bovada +2000 (Dec. 5), Kalshi about 5 cents. No talks scheduled and nothing can move the rotation, so nothing here is a bet.",
+  "note": "Day 7 of the lockout and the board hasn't moved: DraftKings has the Cubs +2200 to win it all (CBS, Dec. 7) and Bovada +270 for the division. No talks scheduled, nothing can change the rotation, so nothing here is a bet.",
   "status": "Posted"
  },
  "market": null,
@@ -40,16 +47,20 @@
  "props": [],
  "sources": [
   {
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 7)",
+   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+  },
+  {
+   "title": "LVSB: 2027 MLB division odds (Bovada, Dec. 7)",
+   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-divisions-odds"
+  },
+  {
    "title": "ESPN: MLB futures, 2027 World Series (DraftKings, Dec. 7)",
    "url": "https://www.espn.com/mlb/futures"
   },
   {
    "title": "LVSB: 2027 World Series odds (Bovada, Dec. 5)",
    "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-world-series-odds"
-  },
-  {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 3)",
-   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
   },
   {
    "title": "Prediction Markets Picks: Kalshi vs Polymarket World Series board (Dec. 5)",
@@ -104,5 +115,5 @@
    "url": "https://www.covers.com/mlb/world-series/odds"
   }
  ],
- "updatedAt": "2026-12-07T22:55-05:00"
+ "updatedAt": "2026-12-08T10:25-05:00"
 }

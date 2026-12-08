@@ -2,7 +2,7 @@
  "depth": {
   "closer": {
    "name": "Open",
-   "note": "No incumbent. Jacob Webb re-signed ($2M for 2027, $4M club option for 2028) as the cheap bridge. Jesse Rogers (ESPN 1000, Dec. 2): bullpen work was always planned for after the lockout. Raisel Iglesias is the last real closer on the market.",
+   "note": "No incumbent, and per North Side Baseball (Trueblood, Dec. 7) maybe no outside answer either: the Cubs checked on Vesia, Phillips and Abreu but wouldn't go three years, and never considered Bednar or Morejón because of the draft picks. Trueblood's top right-handers are Palencia, Zeferjahn and a rebuilt Shelby Miller; Yarbrough and Rolison are the top lefties. Raisel Iglesias is the last real closer on the market.",
    "open": true
   },
   "label": "Projected 2027 starters",
@@ -105,7 +105,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Dec. 7 (morning): Day 6 of the lockout, nothing has moved. Hoyer says Steele ended 2026 healthy and should report ready, which is the closest thing to a No. 4 plan. No third starter, no catcher: the Tribune says the Cubs appear comfortable letting Kelly go and riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Sato is training at Hanshin's facilities and Cubs players plan to work out at Bregman's place in Arizona. Itoh: 1 yr, $8M ($11M 2028 club option). Yarbrough: 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Dec. 8 (morning): Day 7 of the lockout, nothing has moved. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "One week into the lockout and still no talks: the Winter Meetings came and went without a single big-league move, and the Cubs are still one starter, one catcher and one closer short.",
+ "headline": "Day 7 of the lockout, and the Cubs' bullpen shopping may already be over: they checked on Vesia, Phillips and Abreu, let all three go, and are set to run back the 2026 pen plus Yarbrough.",
  "injuries": [
   {
    "id": 690990,
@@ -185,7 +185,7 @@
    "id": 571946,
    "injury": "UCL and flexor tendon repair (October 2025)",
    "name": "Shelby Miller",
-   "note": "9.35 ERA in 11 Triple-A rehab outings.",
+   "note": "9.35 ERA in 11 Triple-A rehab outings, but the Cubs held him back on purpose. North Side Baseball (Dec. 7): he did everything the team asked, now has an above-average fastball, a plus splitter, a slider and a sweeper, and counts as one of their top three right-handed relievers for 2027.",
    "return": "2027, final year of a two-year deal",
    "status": "Rehab"
   },
@@ -207,10 +207,10 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Day 6 of the lockout, and no bargaining session is scheduled (South Side Sox, Dec. 7). The big-league Winter Meetings are canceled and the MLB Rule 5 draft is postponed indefinitely.",
-  "Only the minor-league phase of the Rule 5 goes on this week. Hoyer's Cubs pick there every year, mostly right-handed arms; don't expect it to matter.",
-  "Still open when it thaws: a third starter, catcher, left field, DH and the back of the bullpen. Steele is a bonus, not the answer to any of them.",
-  "Dates that matter: BBWAA Hall of Fame results Jan. 19, pitchers and catchers Feb. 9, spring games Feb. 19, Opening Day March 24."
+  "Day 7 of the lockout. Still no bargaining session on the calendar, and with the joint drug agreement expired, MLB drug testing is suspended too (AP, Dec. 7).",
+  "Thursday: the minor-league phase of the Rule 5 draft, the only piece of the Winter Meetings left standing (Cubbies Crib, Dec. 8). The MLB phase stays postponed.",
+  "North Side Baseball (Trueblood, Dec. 7) says Justin Lawrence is probably the last semi-significant bullpen add before Opening Day. Any real money left goes to a starter.",
+  "Still open when it thaws: a third starter, catcher, left field, DH and a closer. Dates: Hall of Fame results Jan. 19, pitchers and catchers Feb. 9, spring games Feb. 19, Opening Day March 24."
  ],
  "roster": [
   {
@@ -694,6 +694,34 @@
  ],
  "sources": [
   {
+   "title": "North Side Baseball: The Cubs' bullpen shopping for 2027 might be finished already (Trueblood, Dec. 7)",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/"
+  },
+  {
+   "title": "ChiCitySports: Cubs had shown interest in these free agent relievers before moving on (Magno, Dec. 7)",
+   "url": "https://www.chicitysports.com/chicago-cubs-free-agent-relievers-bullpen-interest-2027/"
+  },
+  {
+   "title": "Cubbies Crib: Cubs' Winter Meetings that never were (Campbell, Dec. 8)",
+   "url": "https://cubbiescrib.com/cubs-winter-meetings-that-never-were-offer-3-moves-jed-hoyer-would-have-loved"
+  },
+  {
+   "title": "Cubbies Crib: Cubs may come to regret the one move they didn't make (Misener, Dec. 6)",
+   "url": "https://cubbiescrib.com/cubs-may-come-to-regret-the-one-move-they-didnt-make-before-mlb-lockout"
+  },
+  {
+   "title": "Cubbies Crib: A sobering reminder about the Cardinals (Misener, Dec. 7)",
+   "url": "https://cubbiescrib.com/cubs-get-a-sobering-reminder-about-cardinals-from-one-prospect-expert"
+  },
+  {
+   "title": "World Baseball News (AP): MLB drug testing suspended during lockout (Dec. 7)",
+   "url": "https://worldbaseballnews.org/news/mlb/mlb-drug-testing-suspended-joint-agreement-lockout/"
+  },
+  {
+   "title": "Roundtable via Yahoo: Cubs players set for more opportunities in 2027 (Dec. 5)",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-players-set-more-opportunities-230033600.html"
+  },
+  {
    "title": "South Side Sox via Yahoo: No additional CBA progress one week into MLB lockout (Dec. 7)",
    "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
   },
@@ -904,46 +932,6 @@
   {
    "title": "RotoWire: Justin Dean DFA'd by Cubs (Dec. 1)",
    "url": "https://www.rotowire.com/baseball/headlines/justin-dean-news-dfad-by-cubs-1028790"
-  },
-  {
-   "title": "CBS Sports: MLB rumors live, lockout night (Dec. 1-2)",
-   "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-  },
-  {
-   "title": "ClutchPoints: Arizona doesn't trade Marte before lockout (Dec. 1)",
-   "url": "https://clutchpoints.com/mlb/arizona-diamondbacks/diamondbacks-rumors-arizona-unlikely-to-trade-ketel-marte-before-mlb-lockout"
-  },
-  {
-   "title": "Baseball-Reference: Ryan Yarbrough",
-   "url": "https://www.baseball-reference.com/players/y/yarbrry01.shtml"
-  },
-  {
-   "title": "Chicago Sun-Times: Cubs strike before lockout puts Hoyer's offseason on pause (Duber, Dec. 1)",
-   "url": "https://chicago.suntimes.com/cubs/2026/12/01/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-trevor-rogers-teruaki-sato-hiromi-itoh-contract"
-  },
-  {
-   "title": "MLB.com: Rogers hits the Windy City (Bastian, Dec. 1)",
-   "url": "https://www.mlb.com/cubs/news/trevor-rogers-cubs-rotation-free-agent-signing"
-  },
-  {
-   "title": "AP via Newsday: Rogers looking to pitch deep into October (Dec. 1)",
-   "url": "https://www.newsday.com/sports/baseball/cubs-trevor-rogers-d92736"
-  },
-  {
-   "title": "RotoBaller / ESPN (Jesse Rogers): Itoh signs one-year deal (Dec. 1)",
-   "url": "https://www.rotoballer.com/player-news/hiromi-itoh-signs-1-year-8m-deal-with-cubs/2009571"
-  },
-  {
-   "title": "North Side Baseball: Cubs still intend to make significant move (Trueblood, Dec. 1)",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/cubs-still-intend-to-make-significant-move-before-mlb-lockout%E2%80%94but-maybe-not-the-kind-fans-crave-r3600"
-  },
-  {
-   "title": "North Side Baseball: No, the Cubs aren't out of money (Trueblood, Dec. 1)",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/no-the-cubs-arent-out-of-money-ahead-of-mlb-lockout-r3601"
-  },
-  {
-   "title": "Cubs Insider: Cubs could trade young utility player for pitching (Altman, Dec. 1)",
-   "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/"
   }
  ],
  "stats": [
@@ -959,12 +947,20 @@
  "stove": {
   "items": [
    {
-    "kind": "Minor moves",
-    "name": "Minor-league Rule 5 draft this week",
+    "kind": "Front office",
+    "name": "Bullpen shopping may already be over (Trueblood)",
+    "heat": "Warm",
     "date": "2026-12-07",
+    "detail": "Matthew Trueblood (North Side Baseball, Dec. 7): Justin Lawrence, a minor-league signing with a 5.34 career ERA over 236 games, is probably the last semi-significant bullpen add before Opening Day. The Cubs never considered David Bednar or Adrián Morejón because of the draft picks and their reluctance to bid high dollars and multiple years on relievers. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal. They see Yarbrough as a left-handed Colin Rea. Projected pen: Palencia, Zeferjahn and Shelby Miller from the right, Yarbrough and Rolison from the left, then Webb, Maton and Martin; Hodge, Wiggins and maybe Brown later. Any money left goes to a starter.",
+    "call": "Right priority, wrong conclusion. A starter does come first. But this is the same pen that blew 28 saves, with a rehabbing Miller promoted to the late innings. One one-year closer, Iglesias if he's still there, costs no picks and no third year. Do both."
+   },
+   {
+    "call": "Ignore it. It's lottery tickets for Iowa and South Bend, and the recent tickets all lost. The only roster work that matters waits for the thaw.",
+    "date": "2026-12-08",
+    "detail": "The MLB phase is shelved, but the minor-league phase goes ahead Thursday (Cubbies Crib, Dec. 8), and Roundtable (Sam Phalen, Dec. 7) expects new Cubs faces from it. Five of the Cubs' last six picks were right-handed pitchers. The last three went nowhere: Adam Stone (2.20 ERA in 49 innings at South Bend) was released after 2026, Zane Mills made one appearance before the IL, and Devin Ortiz posted a .451 OPS at Knoxville and was let go.",
     "heat": "Cold",
-    "detail": "The MLB phase is shelved, but the minor-league phase goes on, and Roundtable (Sam Phalen, Dec. 7) expects new Cubs faces later this week. Five of the Cubs' last six picks were right-handed pitchers. The last three went nowhere: Adam Stone (2.20 ERA in 49 innings at South Bend) was released after 2026, Zane Mills made one appearance before the IL, and Devin Ortiz posted a .451 OPS at Knoxville and was let go.",
-    "call": "Ignore it. It's lottery tickets for Iowa and South Bend, and the recent tickets all lost. The only roster work that matters waits for the thaw."
+    "kind": "Minor moves",
+    "name": "Minor-league Rule 5 draft Thursday"
    },
    {
     "call": "Right on Bochy and Baker. Piniella going from 11 votes to 7 is the surprise and the miss: two-time Cubs division winner, 1990 champion, 116 wins in Seattle. Maddon under five votes says the committee still sees 2016 as one great October, not a Hall of Fame career.",
@@ -1004,7 +1000,7 @@
    {
     "call": "Settle in. The union just funded a two-year wait, Manfred says the TV clause won't move him, and the White House is openly on the owners' side but staying out for now. Nobody blinks before February, and a long freeze hurts a team with a rotation hole more than one without. That's the Cubs.",
     "date": "2026-12-07",
-    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Interim union chief Bruce Meyer, with 30-plus players behind him: 'This is a choice by the owners to try and bully and break the union.' He said 35 contracts signed this winter wouldn't have been allowed under MLB's plan, which also caps any free-agent offer at 15% of a team's payroll. Paul Skenes, on the union's executive committee, said he's talked to Tom Glavine, Cecil Fielder and Dave Magadan about 1994-95 (AP). The sides have met 25 times since May. Manfred says MLB will offer dates to resume; as of Friday nothing is scheduled, and the AP reports they may not return to the table until the new year (via Inquisitr, Dec. 4). Opening Day is March 24. Friday: the MLBPA's 38-member executive board unanimously approved stipends of $15,000 in early January, Feb. 1 and March 1, then $30,000 a month April through September, up to $225,000 a player, and told players its reserves can carry them through the 2028 season (Passan, ESPN). Manfred, on the TV clause that extends national deals a year if 60 games are lost: anyone who thinks it drives the owners is 'making a terrible miscalculation' (SiriusXM, via SBJ). Friday (Reuters, Dec. 4): President Trump, who has backed a cap since June ('if you don't have a salary cap, you don't have a sport'), said both sides have asked him to get involved and he will 'at the right point, if it helps,' but 'for a while, we're going to have to let them fight.' Saturday (AP, Dec. 5): with no talks planned, the fight has turned to public opinion. MLB is running fan-facing videos built on 'salary cap' and 'parity'; the union's message, as one analyst put it, boiled down to 'our players are solid. Our union is not going to break.' Monday, one week in (South Side Sox via Yahoo, Dec. 7): still no progress and no session on the calendar. Jim Bowden (GM Territory podcast) says neither side caves quickly and the players have more to lose, with careers averaging three to five years.",
+    "detail": "Owners locked out the players at 12:01 a.m. ET Wednesday after Tuesday's session in Scottsdale broke off with no further meetings set (MLB.com). Signings and trades are frozen and clubs can't talk to 40-man players. MLB's offer: a $258.2M cap and $180.2M floor from 2028, a $1M minimum salary and five-year free agency for players 30 and over. Interim union chief Bruce Meyer, with 30-plus players behind him: 'This is a choice by the owners to try and bully and break the union.' He said 35 contracts signed this winter wouldn't have been allowed under MLB's plan, which also caps any free-agent offer at 15% of a team's payroll. Paul Skenes, on the union's executive committee, said he's talked to Tom Glavine, Cecil Fielder and Dave Magadan about 1994-95 (AP). The sides have met 25 times since May. Manfred says MLB will offer dates to resume; as of Friday nothing is scheduled, and the AP reports they may not return to the table until the new year (via Inquisitr, Dec. 4). Opening Day is March 24. Friday: the MLBPA's 38-member executive board unanimously approved stipends of $15,000 in early January, Feb. 1 and March 1, then $30,000 a month April through September, up to $225,000 a player, and told players its reserves can carry them through the 2028 season (Passan, ESPN). Manfred, on the TV clause that extends national deals a year if 60 games are lost: anyone who thinks it drives the owners is 'making a terrible miscalculation' (SiriusXM, via SBJ). Friday (Reuters, Dec. 4): President Trump, who has backed a cap since June ('if you don't have a salary cap, you don't have a sport'), said both sides have asked him to get involved and he will 'at the right point, if it helps,' but 'for a while, we're going to have to let them fight.' Saturday (AP, Dec. 5): with no talks planned, the fight has turned to public opinion. MLB is running fan-facing videos built on 'salary cap' and 'parity'; the union's message, as one analyst put it, boiled down to 'our players are solid. Our union is not going to break.' Monday, one week in (South Side Sox via Yahoo, Dec. 7): still no progress and no session on the calendar. Jim Bowden (GM Territory podcast) says neither side caves quickly and the players have more to lose, with careers averaging three to five years. Monday (AP, via World Baseball News, Dec. 7): with the joint drug agreement expired alongside the CBA, MLB drug testing is suspended, the second pause in five years. MLB ran a record 2,331 offseason tests last winter. Tuesday is Day 7; still nothing scheduled. The Athletic's Evan Drellich (Dec. 4) reported the sides were expected to meet again this week, which would be far sooner than 2021-22; as of Tuesday morning no session has been announced.",
     "heat": "Hot",
     "kind": "Front office",
     "name": "The lockout is on"
@@ -1218,13 +1214,13 @@
     "name": "Logan Webb (trade, Giants)"
    },
    {
-    "call": "The trade to make when the freeze ends. Shaw for Warren plus a little is fair; don't add Ayers or a top prospect.",
-    "date": "2026-12-01",
-    "detail": "Cubs and Yankees spoke multiple times this week; Shaw or Ramírez for pitching is 'a legitimate (if not especially strong) possibility' (Trueblood, Dec. 1). Altman (Cubs Insider) puts the odds 'strong to quite strong' that one of the two is moved for pitching; Warren is controlled through 2030.",
+    "call": "Still the trade to make when it thaws. Warren's four years of control beat Weathers' two; Shaw for Warren plus a little is fair. Don't add Ayers or a top prospect.",
+    "date": "2026-12-06",
+    "detail": "Cubs and Yankees spoke multiple times before the lockout; Shaw or Ramírez for pitching is 'a legitimate (if not especially strong) possibility' (Trueblood, Dec. 1). Altman (Cubs Insider) puts the odds 'strong to quite strong' that one of the two is moved for pitching. Jake Misener (Cubbies Crib, Dec. 6) calls a post-lockout Shaw trade 'a near-certainty' and names Warren (controlled through 2030) or Ryan Weathers (two years of control left) as the Yankees targets. Seattle is out after landing Maikel Garcia.",
     "heat": "Warm",
     "id": 807713,
     "kind": "Ideas floated",
-    "name": "Matt Shaw for Will Warren (trade idea, Yankees)"
+    "name": "Matt Shaw for Will Warren or Ryan Weathers (trade idea, Yankees)"
    },
    {
     "call": "Fine to miss on a .627 OPS. San Diego now has Suzuki and Duran; the Cubs' LF answer is still internal.",
@@ -1360,49 +1356,6 @@
     "id": 641816,
     "kind": "Free agents",
     "name": "Tyler Mahle (signed, Braves: 2 yr, $40M)"
-   },
-   {
-    "call": "Not a Cubs fit with Hoerner locked in at second. It does pull Toronto's money toward the infield, which leaves Suzuki's market a little thinner.",
-    "date": "2026-11-27",
-    "detail": "Agreed Friday (Passan, ESPN): $6M signing bonus and a $12.5M salary in 2027, a $16M player option for 2028 that becomes a $40M club option if he declines it, and a $1.5M buyout. 28; career-low .231/.711 OPS in 2026 after a 31-31 season in 2025. Toronto also announced Taira (5 yr, $80M) the same day.",
-    "heat": "Warm",
-    "kind": "League moves",
-    "name": "Jazz Chisholm Jr. to the Blue Jays (1 yr, $20M; $34.5M guaranteed)"
-   },
-   {
-    "call": "Takahashi at $3M was a cheap fifth-starter flier the Cubs could have used. Davis was one of the few young catchers who moved this winter, and the Cubs weren't in it.",
-    "date": "2026-11-27",
-    "detail": "Takahashi, 29, agreed to one year, $3M with Arizona on Friday (Will Sammon, The Athletic, via RotoBaller); 2.54 ERA in 22 starts for Seibu in 2026. Earlier, Pittsburgh sent catcher Henry Davis, the 2021 No. 1 pick, to Arizona for utility man Tim Tawa (ESPN).",
-    "heat": "Cold",
-    "kind": "League moves",
-    "name": "Kona Takahashi to Arizona; Henry Davis traded to the D-backs"
-   },
-   {
-    "call": "Right to let him go at $25M. The Cubs bid about $20M for one year and stopped. That's the correct number for a 36-year-old with a 4.83 ERA as a Cub.",
-    "date": "2026-11-27",
-    "detail": "Agreed Nov. 25, pending a physical (Jeff Passan, ESPN). 35, turns 36 in January. 9-12, 4.51 ERA, 184 K in 177 2/3 innings across 32 starts for Toronto and the Cubs in 2026; 4.83 ERA in nine Cubs starts, then three runs in 3 1/3 innings in the Wild Card loss. The only pitcher with 30-plus starts every season since 2021 (MLB.com). Toronto had 'mutual' interest in a reunion (Nicholson-Smith). Nov. 27: the Cubs checked in earlier in the week and made one of several one-year offers in the $20M range; Gausman also had a multi-year offer from one team. Detroit's $25M was more than the Cubs thought he was worth (Trueblood, North Side Baseball).",
-    "heat": "Cold",
-    "id": 592332,
-    "kind": "Free agents",
-    "name": "Kevin Gausman (signed, Tigers: 1 yr, $25M)"
-   },
-   {
-    "call": "Gone, and $16M a year is more than the Cubs should have paid. The problem is the fallback list is now Itoh, Martinez and Holmes.",
-    "date": "2026-11-27",
-    "detail": "Agreed Nov. 25: two years, $32M (Jeff Passan, ESPN). 31, grew up in the Denver area. 114 ERA+ in 15 starts for the Cubs after the June trade, 4.06 FIP, 10.2% walk rate. MLBTR had projected two years, $24M. Jesse Rogers (ESPN) had him in play for the Cubs as recently as Nov. 24. Nov. 27: the Cubs liked him and wanted him back, but Colorado 'paid the Coors Field premium,' higher than the Cubs would go (Trueblood).",
-    "heat": "Cold",
-    "id": 656849,
-    "kind": "Free agents",
-    "name": "David Peterson (signed, Rockies: 2 yr, $32M)"
-   },
-   {
-    "call": "Fine to lose a lefty coming off injury at three years. But it's the second starter this week the Cubs lost over year three. That line needs to bend for Itoh.",
-    "date": "2026-11-27",
-    "detail": "Agreed Nov. 25 (MLB Trade Rumors). Nov. 27: the Cubs were in on the lefty, and Colorado didn't beat them on salary (no more than $15M a year) but by guaranteeing a third year, which the Cubs wouldn't do (Trueblood, North Side Baseball). Colorado also signed Peterson the same night.",
-    "heat": "Cold",
-    "id": 663776,
-    "kind": "League moves",
-    "name": "Patrick Sandoval (signed, Rockies: 3 yr, $42M)"
    }
   ],
   "payroll": [
@@ -1447,7 +1400,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Monday night, Day 6 of the lockout: the Winter Meetings that should have opened in San Diego today came and went with nothing, and no bargaining session is scheduled. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. Only the minor-league Rule 5 runs this week. The call hasn't changed: Steele is a bonus, not a starter you plan around. When it thaws, trade Shaw for a controllable arm and spend the $15M on Kelly and a one-year closer."
+  "summary": "Tuesday, Day 7 of the lockout: no talks scheduled, the Winter Meetings never happened, and drug testing is now paused too. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals as the winter's adds, and Kelly, Happ, Suzuki and all five 2026 starters gone. New Monday: North Side Baseball says the bullpen shopping is likely over, with the money held for a starter. The call hasn't changed: when it thaws, trade Shaw for a controllable arm and spend the ~$15M on Kelly and a one-year closer. Steele is a bonus, not a plan."
  },
- "updatedAt": "2026-12-07T22:55-05:00"
+ "updatedAt": "2026-12-08T10:25-05:00"
 }

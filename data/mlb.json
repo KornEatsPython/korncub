@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T22:40-05:00",
- "date": "2026-12-07",
+ "updatedAt": "2026-12-08T09:40-05:00",
+ "date": "2026-12-08",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,28 +8,35 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "The only verdict baseball got today came from a jury in Brooklyn: Emmanuel Clase guilty on all four counts, while the lockout hit one week with no talks.",
+ "headline": "Day 7 of the lockout: no talks, no Winter Meetings, and now no drug testing, while baseball digests the first modern conviction of a player for rigging pitches.",
  "news": [
   {
+   "title": "MLB drug testing suspended as the joint agreement lapses",
+   "source": "World Baseball News (AP)",
+   "date": "2026-12-07",
+   "url": "https://worldbaseballnews.org/news/mlb/mlb-drug-testing-suspended-joint-agreement-lockout/",
+   "note": "The joint drug agreement expired with the CBA on Dec. 1, so testing and discipline are on hold, the second pause in five years. MLB ran a record 2,331 offseason tests last winter."
+  },
+  {
    "title": "Clase guilty on all four counts; Ortiz convicted only of money laundering",
-   "source": "MLB.com",
+   "source": "CBS Sports",
    "date": "2026-12-07",
-   "url": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict",
-   "note": "A Brooklyn jury convicted the Guardians closer of wire fraud, honest services fraud, sports bribery and money laundering conspiracies; Luis Ortiz was acquitted on three counts. No sentencing date yet, and MLB says it will 'monitor the sentencing process.'"
+   "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
+   "note": "Prosecutors said Clase rigged 18 pitches over three seasons and bettors won about $450,000. MLB can still suspend or ban both pitchers, but CBS notes it's unclear whether the lockout lets it act."
   },
   {
-   "title": "No CBA progress one week into the lockout",
+   "date": "2026-12-07",
+   "note": "No session on the calendar. Jim Bowden says neither side caves quickly and that the players, with short careers, have more at risk.",
    "source": "South Side Sox (via Yahoo)",
-   "date": "2026-12-07",
-   "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html",
-   "note": "No session on the calendar. Jim Bowden says neither side caves quickly and that the players, with short careers, have more at risk."
+   "title": "No CBA progress one week into the lockout",
+   "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
   },
   {
-   "title": "What baseball loses without the Winter Meetings",
-   "source": "ESPN",
    "date": "2026-12-07",
-   "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout",
-   "note": "The meetings were supposed to open in San Diego today. ESPN's writers look back at the megadeals and chaos the week usually brings."
+   "note": "The meetings were supposed to open in San Diego today. ESPN's writers look back at the megadeals and chaos the week usually brings.",
+   "source": "ESPN",
+   "title": "What baseball loses without the Winter Meetings",
+   "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout"
   },
   {
    "date": "2026-12-07",
@@ -44,19 +51,16 @@
    "source": "MLB Trade Rumors",
    "title": "Baker and Bochy elected to the Hall of Fame, both unanimously",
    "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html"
-  },
-  {
-   "date": "2026-12-05",
-   "note": "MLB is running fan-facing videos on the cap and parity; the union's pitch is that it won't break. With no talks scheduled, the sides may not meet until the new year.",
-   "source": "AP (via Arizona Sports)",
-   "title": "Owners and union take the lockout to the public",
-   "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion"
   }
  ],
  "sources": [
   {
+   "title": "MLB drug testing suspended as the joint agreement lapses",
+   "url": "https://worldbaseballnews.org/news/mlb/mlb-drug-testing-suspended-joint-agreement-lockout/"
+  },
+  {
    "title": "Clase guilty on all four counts; Ortiz convicted only of money laundering",
-   "url": "https://www.mlb.com/news/emmanuel-clase-luis-ortiz-trial-verdict"
+   "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/"
   },
   {
    "title": "No CBA progress one week into the lockout",
@@ -75,12 +79,8 @@
    "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html"
   },
   {
-   "title": "Owners and union take the lockout to the public",
-   "url": "https://arizonasports.com/mlb/mlb-lockout-owners-players-public-opinion"
-  },
-  {
-   "title": "ESPN: Jury finds Clase, Ortiz guilty (Dec. 7)",
-   "url": "https://www.espn.com/mlb/story/_/id/50715063/emmanuel-clase-luis-ortiz-verdict-guilty"
+   "title": "MLB.com: Clase found guilty on all counts (Dec. 7)",
+   "url": "https://www.mlb.com/milb/news/emmanuel-clase-luis-ortiz-trial-verdict"
   }
  ]
 }

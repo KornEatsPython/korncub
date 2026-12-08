@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "Bleed Cubbie Blue",
+   "source": "North Side Baseball",
+   "author": "Matthew Trueblood",
+   "date": "2026-12-07",
+   "title": "The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/",
+   "take": "The best-sourced Cubs piece of the week: they checked on Vesia, Phillips and Abreu, never considered Bednar or Morejón, and Lawrence is likely the last real add. The reporting is solid. The conclusion that the pen has 'good depth' leans hard on Shelby Miller's rehab stuff and Palencia staying healthy. Read it for the facts, argue with the verdict.",
+   "verdict": "Must read"
+  },
+  {
    "author": "Al Yellon",
    "date": "2026-12-07",
+   "source": "Bleed Cubbie Blue",
+   "take": "Ten of MLBTR's top 50 free agents are still unsigned, and three matter to the Cubs: Happ, Casey Mize and Carson Kelly. Yellon pitches Happ back as a left-field platoon bat, which is the right shape for a reunion but ignores that Shaw is the in-house plan. Mize gets a mention and no real case. Useful inventory, thin argument.",
    "title": "Cubs BCB This Morning: What about the free agents who didn't sign before the lockout?",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-free-agents-150000587.html",
-   "take": "Ten of MLBTR's top 50 free agents are still unsigned, and three matter to the Cubs: Happ, Casey Mize and Carson Kelly. Yellon pitches Happ back as a left-field platoon bat, which is the right shape for a reunion but ignores that Shaw is the in-house plan. Mize gets a mention and no real case. Useful inventory, thin argument.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Cubbies Crib",
+   "author": "Jake Misener",
+   "date": "2026-12-06",
+   "title": "Cubs may come to regret the one move they didn't make before MLB lockout",
+   "url": "https://cubbiescrib.com/cubs-may-come-to-regret-the-one-move-they-didnt-make-before-mlb-lockout",
+   "take": "Argues a Shaw trade is 'a near-certainty' after the lockout and names Will Warren or Ryan Weathers as the Yankees' return. Right target, thin support: the Yankees link rests on 'unconfirmed reports,' and there's no case for why Warren's four years beat Weathers' two. The instinct is right.",
    "verdict": "Half right"
   },
   {
@@ -28,15 +46,6 @@
    "verdict": "Strong"
   },
   {
-   "author": "Brandon Glick",
-   "date": "2026-12-05",
-   "source": "Cubbies Crib",
-   "take": "Argues Steele's health is real but his rehab stuff looked diminished and his last full season was 2023, so the Cubs must keep buying rotation help. It holds up completely, and it widens the point correctly: Horton, Brown and Cabrera are just as unreliable. The best Cubs piece of the weekend.",
-   "title": "Cubs can't afford to let Justin Steele optimism dictate their pitching plans",
-   "url": "https://cubbiescrib.com/cubs-can-t-afford-to-let-justin-steele-optimism-dictate-their-pitching-plans",
-   "verdict": "Nails it"
-  },
-  {
    "author": "David Laurila",
    "date": "2026-12-04",
    "source": "FanGraphs",
@@ -44,66 +53,56 @@
    "title": "A Conversation With Chicago Cubs Catching Prospect Owen Ayers",
    "url": "https://blogs.fangraphs.com/a-conversation-with-chicago-cubs-catching-prospect-owen-ayers/",
    "verdict": "Must read"
-  },
-  {
-   "author": "Meghan Montemurro",
-   "date": "2026-12-04",
-   "source": "Chicago Tribune",
-   "take": "The news is buried in the middle: the Cubs 'appear comfortable' letting Carson Kelly go and riding Amaya and Bart until Owen Ayers is ready, and they expect the bullpen to stay largely internal. Montemurro is right that Rogers and Itoh 'won't be enough.' The piece reports the plan straight; the plan itself is the problem.",
-   "title": "Chicago Cubs filled some needs before the MLB lockout. Where the roster stands — and what's still missing.",
-   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-filled-needs-mlb-120000948.html",
-   "verdict": "Must read"
   }
  ],
  "column": {
+  "title": "The bullpen they promised to fix is the one they're keeping",
+  "dek": "Hoyer said he did a poor job on the 2026 pen, full stop. Seven days into the lockout, the plan for 2027 is the same arms, one cheap lefty and a rehabbing Shelby Miller in the late innings.",
+  "date": "2026-12-08",
   "body": [
    {
-    "h": "What Hoyer actually said",
+    "h": "What changed Monday",
     "p": [
-     "On 104.3 The Score, Jed Hoyer gave the most optimistic Justin Steele update in two years. 'He did end the season healthy, which was really good to see.' 'He had a normal offseason, so he should be coming to camp ready to go.' 'I think he can really help us. We just need to make sure he's healthy.'",
-     "Read it twice and the last sentence is the honest one. Steele's last major-league start was April 7, 2025. He had elbow surgery that spring, a flexor strain wiped out his 2026 return, and the Cubs talked about him for the Wild Card roster and passed because, in Hoyer's words, it would have been unfair to everyone to hand October innings to a pitcher who hadn't thrown one in the big leagues all year. By Opening Day, if there is one on March 24, it will be nearly two years."
+     "Nothing was signed. That's the point. Matthew Trueblood at North Side Baseball laid out where the Cubs' bullpen work stands, and the short version is that it's done. Justin Lawrence, a sidearm righty on a minor-league deal with a 5.34 career ERA over 236 games, is probably the last semi-significant reliever they add before Opening Day.",
+     "It's not that they didn't look. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal elsewhere. They never considered David Bednar or Adrián Morejón because of the draft picks attached and their reluctance to pay high dollars for multiple years on relievers. The market for high-leverage arms, in Trueblood's words, was still far beyond their comfort zone."
     ]
    },
    {
-    "h": "Why it matters more than it should",
+    "h": "Remember what they're running back",
     "p": [
-     "This would be a nice story on a team with five starters. The Cubs have two. Trevor Rogers (five years, $120M) and Hiromi Itoh (one year, $8M) are the only adds. Behind them: Edward Cabrera, who posted a 5.96 ERA, a 5.35 FIP, a 71 ERA+ and -1.4 bWAR in 80 innings and got left off the Wild Card roster; Javier Assad, whose 3.63 ERA came with a 4.92 FIP and a 16.7% strikeout rate; and Steele.",
-     "Ben Brown, the best pitcher on the staff when healthy (228 ERA+, 2.50 FIP in 68 innings), had neck surgery Nov. 9 and isn't due back until around midseason. Cade Horton is out until the second half at the earliest. So Steele isn't the sixth starter here. He's the fourth, by default, and Hoyer's comments are the first public sign the front office is comfortable with that.",
-     "ChiCitySports asked the obvious question Saturday: was skipping a third starter a bet on Steele? The Cubs had about $15M of room below the $244M line they chose to stay under, Michael Soroka went to Milwaukee for $16.5M, Matthew Boyd took one year and $13M from Tampa, and no starter came before the freeze. If the bet was Steele, it was made by not making one."
+     "The 2026 pen blew 28 saves. A third of inherited runners scored. Fourteen different pitchers got a save, which isn't depth, it's a search party. Jacob Webb went nine-for-17 on save chances. Hoyer's own end-of-season verdict was 'I did a poor job on the bullpen this year, full stop,' and he promised a different way to build it.",
+     "To be fair, they did try a different way. They shopped the top shelf. Then they saw the prices and walked back to the old way: buy durable, versatile innings cheap and hope the stuff shows up. Yarbrough is the purest version of it. The Cubs see him as a left-handed Colin Rea. Rea gave them 137 innings at a 97 ERA+ in 2026. That's a fine thing to own. It isn't a fix."
     ]
    },
    {
-    "h": "The case for him",
+    "h": "The projected late innings",
     "p": [
-     "There is a real pitcher in there. From 2022 through 2024 Steele had a 3.10 ERA over 427 innings and 78 starts. In four rehab outings at Iowa in September he struck out 32.4% of hitters with a 1.40 FIP, and his last one was two hitless innings with five strikeouts. He's 31, not 36. He was activated off the 60-day IL Nov. 2 and, per Hoyer, has had a normal winter.",
-     "If that version shows up for 25 starts, the Cubs' rotation goes from thin to fine. That's the upside, and it's why the club tendered him at all."
+     "Trueblood's top three right-handers are Daniel Palencia, Ryan Zeferjahn and Shelby Miller. Yarbrough and Ryan Rolison are the top lefties, with Webb, Phil Maton and Riley Martin behind them. Porter Hodge, Jaxon Wiggins and maybe Ben Brown come later.",
+     "Go down that list honestly. Palencia threw 29 2/3 innings around a flexor strain and gave up the hit to Gavin Sheets that ended the season. Zeferjahn cost two good prospects at the deadline and still has to prove the potential is a role. Miller is coming off UCL and flexor repair and posted a 9.35 ERA in 11 Triple-A rehab outings. Maton had knee surgery in September. Martin's elbow has no timeline. Hodge is mid-2027 at best. Rolison's 135 ERA+ came with a 4.24 xFIP; he's a middle-relief arm being promoted by default."
     ]
    },
    {
-    "h": "The case against planning on him",
+    "h": "The case for Miller is real, and it's not enough",
     "p": [
-     "Everything else. Brandon Glick at Cubbies Crib put it right: the rehab stuff looked diminished, and it has been since 2024 that Steele was healthy for an extended stretch and 2023 for a full season. Two elbow procedures and a flexor strain is not a profile you pencil into 150 innings. And 2027 is his walk year, so the Cubs aren't even buying future control with the patience.",
-     "Worse, Steele isn't the only fragile piece. Horton, Brown and Cabrera all missed big chunks of 2026. A rotation built on the hope that three of those four stay upright is the same rotation that ran out of arms by June last year, when Hoyer had to trade for David Peterson. The Cubs led baseball in runs and still didn't win a playoff game. Pitching depth is the reason, and this winter has made it thinner, not thicker."
+     "The most interesting part of Trueblood's piece is Miller. The rehab ERA was ugly, but the club held him back on purpose so a 2026 pennant race couldn't wreck his 2027. He did everything they asked. He now shows an above-average fastball with good ride, a plus splitter, a tight slider and a sweeper. On stuff, he's a late-inning arm.",
+     "Fine. Pencil him in as one of three. But a bullpen whose second-best right-hander is a 30-something coming off his second elbow surgery, with no big-league innings on the new profile, is a bullpen built on the same hope that sank 2026. The Cubs keep doing this: Steele in the rotation, Miller in the eighth. Each bet is reasonable. Stack enough of them and you get last year."
     ]
    },
    {
-    "h": "The lineup can carry a lot, not this",
+    "h": "The money argument, and where it breaks",
     "p": [
-     "North Side Baseball's Robert Conan Ryan made the optimist's case Saturday: the position-player core projects around 31 WAR before a single new signing, and even after losing Suzuki, Happ, Conforto and Kelly, the Cubs may still have the best position group in baseball. I mostly buy it. Crow-Armstrong, Bregman, Swanson and Hoerner are elite with the glove, and Sato is a Triple Crown bat.",
-     "But his conclusion is the point: pitching decides it. A lineup that scores like 2026's buys you a playoff spot. It doesn't buy you a series against Milwaukee's or San Diego's rotation, and that's the only bar that matters after last October."
+     "Trueblood's best point is the defense of the plan: avoiding big money on relievers leaves the Cubs ready to spend on a starter when the market reopens, where the prices better match their willingness to pay. That's correct as far as it goes. A starter is the bigger hole. Steele hasn't thrown a big-league pitch since April 2025, and Cabrera gave them a 5.96 ERA.",
+     "But the room is about $15M under the line they've chosen to stay under. A real starter eats most of it. Kelly at catcher would eat the rest. That means the pen isn't being deferred, it's being decided. And the cheapest fix on the board doesn't need a third year or a draft pick: one year of a proven closer. Raisel Iglesias is still out there. So is the option of moving Shaw for a controllable arm and freeing salary room for both."
     ]
    },
    {
     "h": "The call",
     "p": [
-     "Celebrate Steele. Don't count him. When the lockout lifts, the Cubs need one more real starter, and they should go get him the first week, by trade (Matt Shaw for a controllable arm like the Yankees' Will Warren) or with the $15M they left on the table. If Steele is the pitcher he was in 2023, they'll have six starters and a problem every contender would want. If he isn't, they'll have a rotation.",
-     "Grade the plan now: C-. Hoping on a healthy Steele is fine. Building around one is how 2026 happened."
+     "Grade the priority an A and the outcome a D-plus. Starting pitching first is right. Calling the pen finished is wrong. When the freeze ends, the order should be: trade Shaw for a starter with years of control, sign Kelly, and buy one year of a closer so Palencia and Miller can pitch the seventh and eighth instead of auditioning for the ninth.",
+     "If the Cubs open 2027 with this exact bullpen, they'll have spent a winter admitting the problem and then betting on it anyway. They have three months of frozen calendar to change their minds. They should use it."
     ]
    }
-  ],
-  "date": "2026-12-06",
-  "dek": "Hoyer says his old ace should report ready. Good. The Cubs are treating a pitcher with no big-league inning in 20 months like a rotation spot, and the lockout gives them three months to stop.",
-  "title": "Justin Steele is not a plan"
+  ]
  },
  "grades": {
   "groups": [
@@ -268,6 +267,11 @@
    },
    {
     "items": [
+     {
+      "name": "Calling the bullpen finished (Trueblood, Dec. 7)",
+      "grade": "D+",
+      "note": "Checked on Vesia, Phillips and Abreu, then walked. Saving money for a starter is the right order; running back a 28-blown-save pen with a rehabbing Miller in the eighth isn't a plan. One year of Iglesias would fix the grade."
+     },
      {
       "grade": "C-",
       "id": 657006,
@@ -474,7 +478,7 @@
      {
       "grade": "C+",
       "name": "This offseason so far",
-      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. Only the Mets and Padres spent more in November. But they froze with no third starter, no catcher and no closer, lost Boyd at one year and Soroka with $15M of room left, and Hoyer's Steele update reads like the No. 4 plan. CBS says C, The Athletic says A-. It moves when the lockout ends, not before."
+      "note": "Rogers, Sato and cheap Itoh are real adds, and letting Suzuki and Holmes walk was right. But they froze one starter, one catcher and one closer short, and Monday's report says the bullpen work is already over. The grade needs the post-lockout starter."
      },
      {
       "grade": "C",
@@ -513,7 +517,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 7 (morning): Day 6 of the lockout; the Winter Meetings are canceled. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 8 (morning): Day 7 of the lockout; bullpen shopping reportedly done. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -535,6 +539,18 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "North Side Baseball: The Cubs' bullpen shopping might be finished already (Dec. 7)",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/"
+  },
+  {
+   "title": "Cubbies Crib: Cubs may come to regret the one move they didn't make (Dec. 6)",
+   "url": "https://cubbiescrib.com/cubs-may-come-to-regret-the-one-move-they-didnt-make-before-mlb-lockout"
+  },
+  {
+   "title": "ChiCitySports: Cubs had shown interest in these free agent relievers (Dec. 7)",
+   "url": "https://www.chicitysports.com/chicago-cubs-free-agent-relievers-bullpen-interest-2027/"
+  },
   {
    "title": "Bleed Cubbie Blue via Yahoo (Dec. 7)",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-free-agents-150000587.html"
@@ -644,5 +660,5 @@
    "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28"
   }
  ],
- "updatedAt": "2026-12-07T22:55-05:00"
+ "updatedAt": "2026-12-08T10:25-05:00"
 }
