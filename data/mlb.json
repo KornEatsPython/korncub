@@ -1,1 +1,82 @@
-{"updatedAt": "2026-12-08T22:39-05:00", "date": "2026-12-08", "games": [], "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.", "next": {"date": "2027-02-19", "count": 17, "first": "Toronto Blue Jays at Pittsburgh Pirates"}, "headline": "Day 7 of the lockout ends with a calendar: owners and players meet Thursday and again Dec. 17, still split on the cap that started it all.", "news": [{"title": "Mets passed on Morejon because of the qualifying offer", "source": "MLB Trade Rumors", "date": "2026-12-08", "url": "https://www.mlbtraderumors.com/2026/12/mets-didnt-pursue-adrian-morejon-because-of-qualifying-offer.html", "note": "SNY's Chelsea Janes says the Mets never chased Adrian Morejon because of the draft-pick cost, then landed Alex Vesia on three years. Morejon got five years and $115M from Toronto."}, {"title": "MLB and the union will resume talks Thursday", "source": "MLB Trade Rumors", "date": "2026-12-08", "url": "https://www.mlbtraderumors.com/2026/12/mlb-mlbpa-will-reportedly-resume-negotiations-thursday.html", "note": "Bob Nightengale and Alden González report the sides meet again Thursday, with another session Dec. 17. Every league proposal has a cap; no union proposal does."}, {"date": "2026-12-07", "note": "The joint drug agreement expired with the CBA on Dec. 1, so testing and discipline are on hold, the second pause in five years. MLB ran a record 2,331 offseason tests last winter.", "source": "World Baseball News (AP)", "title": "MLB drug testing suspended as the joint agreement lapses", "url": "https://worldbaseballnews.org/news/mlb/mlb-drug-testing-suspended-joint-agreement-lockout/"}, {"date": "2026-12-07", "note": "Prosecutors said Clase rigged 18 pitches over three seasons and bettors won about $450,000. MLB can still suspend or ban both pitchers, but CBS notes it's unclear whether the lockout lets it act.", "source": "CBS Sports", "title": "Clase guilty on all four counts; Ortiz convicted only of money laundering", "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/"}, {"date": "2026-12-07", "note": "No session on the calendar. Jim Bowden says neither side caves quickly and that the players, with short careers, have more at risk.", "source": "South Side Sox (via Yahoo)", "title": "No CBA progress one week into the lockout", "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"}, {"date": "2026-12-07", "note": "The meetings were supposed to open in San Diego today. ESPN's writers look back at the megadeals and chaos the week usually brings.", "source": "ESPN", "title": "What baseball loses without the Winter Meetings", "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout"}], "sources": [{"title": "Mets passed on Morejon because of the qualifying offer", "url": "https://www.mlbtraderumors.com/2026/12/mets-didnt-pursue-adrian-morejon-because-of-qualifying-offer.html"}, {"title": "MLB and the union will resume talks Thursday", "url": "https://www.mlbtraderumors.com/2026/12/mlb-mlbpa-will-reportedly-resume-negotiations-thursday.html"}, {"title": "MLB drug testing suspended as the joint agreement lapses", "url": "https://worldbaseballnews.org/news/mlb/mlb-drug-testing-suspended-joint-agreement-lockout/"}, {"title": "Clase guilty on all four counts; Ortiz convicted only of money laundering", "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/"}, {"title": "No CBA progress one week into the lockout", "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"}, {"title": "What baseball loses without the Winter Meetings", "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout"}]}
+{
+ "updatedAt": "2026-12-09T09:39-05:00",
+ "date": "2026-12-09",
+ "games": [],
+ "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Day 8 of the lockout: the minor-league Rule 5 draft is the last transaction standing today, and the bargaining table reopens Thursday in Manhattan.",
+ "news": [
+  {
+   "title": "MLB and the union meet Thursday at MLB's offices",
+   "source": "MLB.com",
+   "date": "2026-12-09",
+   "url": "https://www.mlb.com/yankees/news/mlb-mlbpa-meeting",
+   "note": "Mark Feinsand reports the first post-lockout session is set for MLB's midtown Manhattan offices, with another Dec. 17. Five years ago the sides didn't meet until Jan. 13."
+  },
+  {
+   "title": "The minor-league Rule 5 draft goes ahead today",
+   "source": "CBS Sports",
+   "date": "2026-12-09",
+   "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/",
+   "note": "The big-league phase is shelved by the lockout, but the minor-league phase runs at 2 p.m. ET, $24,500 a pick. CBS calls it the last set of transactions until the lockout ends."
+  },
+  {
+   "title": "Boras: the other sports weren't thriving when they took a cap",
+   "source": "CBS Sports",
+   "date": "2026-12-08",
+   "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/",
+   "note": "Scott Boras points to record revenue, attendance and sponsorship and says the players are 'emboldened by the success of the game.' 2026 attendance was 71.75 million, up for a fourth straight year."
+  },
+  {
+   "title": "Why early bargaining is good news",
+   "source": "CBS Sports",
+   "date": "2026-12-08",
+   "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-lockout-negotiations-good-news/",
+   "note": "Dayn Perry notes it took 42 days to meet after the 2021-22 lockout began; this time it's about a week. He still says no deal comes until one side drops or accepts the cap."
+  },
+  {
+   "title": "106 free agents are still unsigned",
+   "source": "AP (via WTOP)",
+   "date": "2026-12-08",
+   "url": "https://wtop.com/sports/2026/12/mlb-remaining-free-agents-list",
+   "note": "The AP's list includes Raisel Iglesias, Zac Gallen, Brandon Lowe, Chris Bassitt, Walker Buehler and Casey Mize. Six are ex-Cubs, led by Ian Happ and Carson Kelly."
+  },
+  {
+   "title": "Yankees' Japanese college signee tours the Bronx",
+   "source": "MLB.com",
+   "date": "2026-12-08",
+   "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
+   "note": "Kosei Hiroike, a 22-year-old Keio University righty who has touched 97, is the first Japanese player the Yankees signed straight out of school there. He signed a minor-league deal and reports to Tampa this spring."
+  }
+ ],
+ "sources": [
+  {
+   "title": "MLB and the union meet Thursday at MLB's offices",
+   "url": "https://www.mlb.com/yankees/news/mlb-mlbpa-meeting"
+  },
+  {
+   "title": "The minor-league Rule 5 draft goes ahead today",
+   "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/"
+  },
+  {
+   "title": "Boras: the other sports weren't thriving when they took a cap",
+   "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/"
+  },
+  {
+   "title": "Why early bargaining is good news",
+   "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-lockout-negotiations-good-news/"
+  },
+  {
+   "title": "106 free agents are still unsigned",
+   "url": "https://wtop.com/sports/2026/12/mlb-remaining-free-agents-list"
+  },
+  {
+   "title": "Yankees' Japanese college signee tours the Bronx",
+   "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium"
+  }
+ ]
+}
