@@ -24,7 +24,7 @@
     ],
     "id": 665804,
     "name": "Miguel Amaya",
-    "note": "Starter by default. Joey Bart is the likely partner, and Owen Ayers could take over by midseason: FanGraphs now has him at 50 FV, No. 2 in the system and in its Top 100 after .289/.403/.526 with 25 HR across three levels (Laurila, Dec. 4). Kelly didn't sign before the lockout even though league sources, one with the Cubs, expected him to (Trueblood, Dec. 2). He's still the best answer when it thaws; the Cubs won't give a catcher three years.",
+    "note": "Starter by default. Joey Bart is the likely partner, and Owen Ayers could take over by midseason: FanGraphs now has him at 50 FV, No. 2 in the system and in its Top 100 after .289/.403/.526 with 25 HR across three levels (Laurila, Dec. 4). Kelly didn't sign before the lockout even though league sources, one with the Cubs, expected him to (Trueblood, Dec. 2). He's still the best answer when it thaws; the Cubs won't give a catcher three years. Rule 5 pick Connor Charping (.390 OBP at Double-A for Seattle) adds depth at Iowa, not a big-league answer.",
     "open": true,
     "slot": "C"
    },
@@ -105,7 +105,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Dec. 9 (morning): Day 8 of the lockout, nothing has moved; talks resume Thursday in New York. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Dec. 9 (evening): Day 8 of the lockout, nothing has moved at the big-league level; talks resume Thursday in New York. The Rule 5 draft added catcher Connor Charping as upper-minors depth. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 8 of the lockout, and the only transaction window left opens at 2 p.m.: the minor-league Rule 5 draft. Owners and players sit down Thursday at MLB's Manhattan offices. The Cubs' to-do list still hasn't moved.",
+ "headline": "Day 8 of the lockout ended with the Cubs losing five minor leaguers in the Rule 5 draft and taking two back. Talks restart Thursday in Manhattan; the Cubs' to-do list still hasn't moved.",
  "injuries": [
   {
    "id": 690990,
@@ -207,8 +207,8 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Today, 2 p.m. ET: the minor-league phase of the Rule 5 draft, run online (MLB.com; Baseball America; CBS). The Cubs pick 24th with 36 of 38 Triple-A reserve spots filled. Baseball America lists Cubs righty Kenyi Perez among the players most likely to be taken.",
   "Thursday, Dec. 10: MLB and the union bargain at MLB's midtown Manhattan offices, the first session since the lockout began (Feinsand, MLB.com). Another is set for Dec. 17. In 2021-22 the sides didn't meet until Jan. 13.",
+  "Rule 5 is done: the Cubs took catcher Connor Charping (Mariners) and righty Naoel Mejia (Phillies), and lost Ben Cowles, David Bracho, Yenrri Rojas, Christian Olivo and Andy Garriola. Kenyi Perez, Baseball America's 'most likely' Cub, went unpicked (MLB.com; MLBTR).",
   "ESPN's David Schoenfield names the Cubs the best fit for Raisel Iglesias (Dec. 8). He's one of 106 free agents still unsigned, along with Kelly, Happ, Conforto, Rea, Harvey and Thornton from the 2026 Cubs (AP list, Dec. 8).",
   "Still open when it thaws: a third starter, catcher, left field, DH and a closer. Dates: Hall of Fame results Jan. 19, pitchers and catchers Feb. 9, spring games Feb. 19, Opening Day March 25 vs. Cleveland."
  ],
@@ -694,20 +694,40 @@
  ],
  "sources": [
   {
+   "title": "MLB.com (Weinrib): Results from the minor-league phase of the Rule 5 draft (Dec. 9)",
+   "url": "https://www.mlb.com/cubs/news/2026-rule-5-draft-minor-league-phase?t=mlb-pipeline-coverage"
+  },
+  {
+   "title": "MLBTR: Minor League Rule 5 Draft results (Dec. 9)",
+   "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html"
+  },
+  {
+   "title": "Cubbies Crib: Cubs' Rule 5 haul brings catching help (Dec. 9)",
+   "url": "https://cubbiescrib.com/cubs-rule-5-draft-haul-brings-catching-help-and-the-loss-of-former-yankees-prospect"
+  },
+  {
+   "title": "MLB.com (Stebbins): Guardians select Yenrri Rojas, trade for Knorr (Dec. 9)",
+   "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
+  },
+  {
+   "title": "Baseball Hall of Fame: Jack Quinlan named 2027 Frick Award winner (Dec. 9)",
+   "url": "https://baseballhall.org/news/2027-Ford-C-Frick-Award"
+  },
+  {
+   "title": "Sun-Times (Agrest): Late Cubs radio voice Jack Quinlan voted into the Hall (Dec. 9)",
+   "url": "https://chicago.suntimes.com/sports-media/2026/12/09/late-cubs-radio-voice-jack-quinlan-voted-into-baseball-hall-of-fame-ford-frick-award-wgn"
+  },
+  {
+   "title": "Cubs Insider: Quinlan belongs in the Cubs Hall of Fame (Dec. 9)",
+   "url": "https://cubsinsider.com/2026/12/09/revered-broadcaster-jack-quinlan-belongs-in-cubs-hall-of-fame/"
+  },
+  {
    "title": "MLB.com (Feinsand): MLB, MLBPA scheduled to meet on Thursday (Dec. 9)",
    "url": "https://www.mlb.com/yankees/news/mlb-mlbpa-meeting"
   },
   {
-   "title": "CBS Sports: Everything to know about the 2026 minor-league Rule 5 Draft (Dec. 9)",
-   "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/"
-  },
-  {
    "title": "Baseball America: 2026 MiLB Rule 5 Draft preview (Dec. 7)",
    "url": "https://www.baseballamerica.com/stories/2026-milb-rule-5-draft-preview/"
-  },
-  {
-   "title": "MLB.com (Mayo): Previewing the minor-league phase of the Rule 5 Draft (Dec. 8)",
-   "url": "https://www.mlb.com/guardians/news/rule-5-draft-2026-minor-league-phase-preview?t=mlb-pipeline-coverage"
   },
   {
    "title": "Chicago Cubs on SI via Yahoo: Trade inevitable after lockout? (Dec. 8)",
@@ -811,6 +831,22 @@
  "stove": {
   "items": [
    {
+    "kind": "Minor moves",
+    "name": "Rule 5 (minor-league phase): Cubs take Charping and Mejia, lose five",
+    "date": "2026-12-09",
+    "heat": "Cold",
+    "detail": "61 players went in Wednesday's minor-league phase (MLB.com). The Cubs took C Connor Charping from Seattle's Double-A club at No. 21 (.259/.390/.444, 132 wRC+ in 214 PA in 2026; turns 28 in April; some outfield work) and 24-year-old RHP Naoel Mejia from the Phillies, who hasn't reached Double-A (Cubbies Crib). They lost RHP David Bracho (Nationals), IF Ben Cowles (Cardinals), RHP Yenrri Rojas (Guardians; 7.07 ERA in 71 1/3 innings at Knoxville), SS Christian Olivo (Rockies) and OF Andy Garriola (Mariners). Kenyi Perez, the Cub Baseball America flagged as most likely to go, wasn't taken. Neither pick goes on the 40-man, so the club can work with them during the lockout.",
+    "call": "Net fine. Perez staying is the win; none of the five losses was a 2027 piece, and Cowles getting taken by St. Louis is the last chapter of the Leiter trade. Charping is the useful add: an upper-minors catcher with an OBP, which is exactly the depth you need if the plan really is Amaya, Bart and waiting on Ayers. It doesn't replace Kelly."
+   },
+   {
+    "kind": "Awards",
+    "name": "Jack Quinlan wins the Frick Award",
+    "date": "2026-12-09",
+    "heat": "Warm",
+    "detail": "The Hall of Fame named Quinlan, the Cubs' radio voice from 1955-64 (WIND, then WGN alongside Lou Boudreau), the 2027 Ford C. Frick Award winner, the 51st. He called Don Cardwell's 1960 no-hitter and the 1960 World Series for NBC, and died in a car crash in Mesa during spring training in 1965, at 38. Honored at Hall of Fame Weekend, July 23-26 (Baseball Hall of Fame; Sun-Times). He joins Brickhouse, Elson and Pat Hughes among Cubs voices so honored.",
+    "call": "Overdue and right. Now the Cubs should stop saying no to a plaque in their own Hall of Fame; Cubs Insider reports they've declined so far on longevity grounds. Cooperstown just settled that argument."
+   },
+   {
     "call": "Sign him. One year at $16M is the exact closer deal the Cubs say they want, and it eats the ~$15M room in one move. If that means the starter money is gone, trade Shaw for the starter.",
     "date": "2026-12-08",
     "detail": "ESPN's David Schoenfield names the Cubs the best fit for Iglesias, noting Jacob Webb led the 2026 Cubs with nine saves and that Iglesias 'would offer a little more certainty' (via Heavy, Dec. 8). Iglesias had a 2.55 ERA, 1.08 WHIP and 34 saves for Atlanta in 2026 on a one-year, $16M deal. The Athletic's Tim Britton projects one year, $16M again, with the Braves, Marlins and Nationals as other fits.",
@@ -841,14 +877,6 @@
     "heat": "Warm",
     "kind": "Front office",
     "name": "Bullpen shopping may already be over (Trueblood)"
-   },
-   {
-    "call": "Ignore it for 2027. Losing Perez would sting more than anything they take; a spin-rate arm is the exact profile they should have protected on the Triple-A list.",
-    "date": "2026-12-09",
-    "detail": "It's Wednesday, not Thursday: MLB.com (Mayo), Baseball America and CBS all have the minor-league phase at 2 p.m. ET today, online, $24,500 a pick. The Cubs pick 24th with 36 players on their 38-man Triple-A reserve list, so they can take up to two. Exposed Cubs Baseball America flags: RHP Kenyi Perez (3,000-plus rpm slider, mid-90s fastball; on its 'most likely to be picked' list), RHP Zac Leigh, utility man Christian Olivo, 3B Ben Cowles (.241/.313/.376 at Iowa) and OF Andy Garriola (22 HR at Knoxville). The Cubs' last three picks went nowhere: Adam Stone was released after 2026, Zane Mills made one appearance, Devin Ortiz was let go.",
-    "heat": "Cold",
-    "kind": "Minor moves",
-    "name": "Minor-league Rule 5 draft today (2 p.m. ET)"
    },
    {
     "call": "Right on Bochy and Baker. Piniella going from 11 votes to 7 is the surprise and the miss: two-time Cubs division winner, 1990 champion, 116 wins in Seattle. Maddon under five votes says the committee still sees 2016 as one great October, not a Hall of Fame career.",
@@ -1239,7 +1267,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Wednesday, Day 8 of the lockout. The sides meet Thursday at MLB's offices (Feinsand) and again Dec. 17. Today's only action is the minor-league Rule 5 draft at 2 p.m. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals as the winter's adds; Kelly, Happ, Suzuki and all five 2026 starters are gone. The call hasn't changed: when it thaws, trade Shaw for a controllable arm and spend the ~$15M on Kelly and a one-year closer, Iglesias first. Steele is a bonus, not a plan."
+  "summary": "Wednesday night, Day 8 of the lockout. The sides meet Thursday at MLB's offices (Feinsand) and again Dec. 17. The minor-league Rule 5 draft came and went: Charping and Mejia in, five depth pieces out, Kenyi Perez kept. The Cubs are frozen with Rogers, Sato, Itoh, Yarbrough and depth deals as the winter's adds; Kelly, Happ, Suzuki and all five 2026 starters are gone. The call hasn't changed: when it thaws, trade Shaw for a controllable arm and spend the ~$15M on Kelly and a one-year closer, Iglesias first. Steele is a bonus, not a plan."
  },
- "updatedAt": "2026-12-09T09:41-05:00"
+ "updatedAt": "2026-12-09T22:55-05:00"
 }

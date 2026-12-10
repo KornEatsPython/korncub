@@ -1,12 +1,21 @@
 {
  "articles": [
   {
-   "source": "Chicago Cubs on SI (via Yahoo)",
+   "source": "Cubbies Crib",
+   "author": "",
+   "date": "2026-12-09",
+   "title": "Cubs' Rule 5 draft haul brings catching help and the loss of former Yankees prospect",
+   "url": "https://cubbiescrib.com/cubs-rule-5-draft-haul-brings-catching-help-and-the-loss-of-former-yankees-prospect",
+   "take": "Frames Charping as real catching depth with Kelly gone and Ayers coming, and the Cowles loss as the coda to the Leiter trade. The Charping read is right: a 132 wRC+ at Double-A is a usable Iowa bat. It oversells him as a near-term bench option at 28 with no Triple-A time, and skips the better news, that Perez went untouched.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Elias Schuster",
    "date": "2026-12-08",
+   "source": "Chicago Cubs on SI (via Yahoo)",
+   "take": "Reads Owen Miller, Buddy Kennedy and Yoán Moncada on minor-league deals as cover for moving Shaw or Ramírez, and calls a pitching trade 'somewhat inevitable.' The tea-leaf reading is fair: you don't stockpile three veteran infielders on a set infield for fun. The Sam Moll pick as best minor-league signing is thin, though: a 4.79 ERA sold on a 53.7% grounder rate.",
    "title": "Cubs Notes: Trade Inevitable After Lockout? Best Minor League Signing? More",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-notes-trade-inevitable-lockout-222951636.html",
-   "take": "Reads Owen Miller, Buddy Kennedy and Yoán Moncada on minor-league deals as cover for moving Shaw or Ramírez, and calls a pitching trade 'somewhat inevitable.' The tea-leaf reading is fair: you don't stockpile three veteran infielders on a set infield for fun. The Sam Moll pick as best minor-league signing is thin, though: a 4.79 ERA sold on a 53.7% grounder rate.",
    "verdict": "Half right"
   },
   {
@@ -26,15 +35,6 @@
    "title": "The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/",
    "verdict": "Must read"
-  },
-  {
-   "author": "Al Yellon",
-   "date": "2026-12-07",
-   "source": "Bleed Cubbie Blue",
-   "take": "Ten of MLBTR's top 50 free agents are still unsigned, and three matter to the Cubs: Happ, Casey Mize and Carson Kelly. Yellon pitches Happ back as a left-field platoon bat, which is the right shape for a reunion but ignores that Shaw is the in-house plan. Mize gets a mention and no real case. Useful inventory, thin argument.",
-   "title": "Cubs BCB This Morning: What about the free agents who didn't sign before the lockout?",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-free-agents-150000587.html",
-   "verdict": "Half right"
   },
   {
    "author": "Jake Misener",
@@ -267,6 +267,11 @@
    },
    {
     "items": [
+     {
+      "grade": "B",
+      "name": "Minor-league Rule 5 (Charping, Mejia in; five out)",
+      "note": "Kept Kenyi Perez, lost nobody who matters for 2027, and grabbed an upper-minors catcher with a .390 OBP when the depth chart behind Amaya is thin. Small stakes, played well."
+     },
      {
       "grade": "D+",
       "name": "Calling the bullpen finished (Trueblood, Dec. 7)",
@@ -612,5 +617,5 @@
    "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/"
   }
  ],
- "updatedAt": "2026-12-09T09:41-05:00"
+ "updatedAt": "2026-12-09T22:55-05:00"
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:39-05:00",
+ "updatedAt": "2026-12-09T22:39-05:00",
  "date": "2026-12-09",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,8 +8,36 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 8 of the lockout: the minor-league Rule 5 draft is the last transaction standing today, and the bargaining table reopens Thursday in Manhattan.",
+ "headline": "Day 8 of the lockout: 61 minor leaguers changed teams in the Rule 5 draft, and the real bargaining table reopens Thursday in Manhattan.",
  "news": [
+  {
+   "title": "61 players taken in the minor-league Rule 5 draft",
+   "source": "MLB.com",
+   "date": "2026-12-09",
+   "url": "https://www.mlb.com/cubs/news/2026-rule-5-draft-minor-league-phase?t=mlb-pipeline-coverage",
+   "note": "The Rockies opened with Yankees righty Zach Messinger; the Brewers, Mets and Twins took five each. The Marlins and Tigers lost seven apiece, and 41 of the 61 picks were pitchers."
+  },
+  {
+   "title": "Guardians land Michael Knorr from Houston in a lockout-legal trade",
+   "source": "MLB.com",
+   "date": "2026-12-09",
+   "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
+   "note": "Minor leaguers can still be dealt, so Cleveland sent international pool money for the 26-year-old Triple-A reliever. They also took three pitchers in the Rule 5, including Cubs righty Yenrri Rojas."
+  },
+  {
+   "title": "Joe Espada returns to the Yankees in a front-office role",
+   "source": "MLB.com",
+   "date": "2026-12-09",
+   "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development",
+   "note": "The former Astros manager is the Yankees' new senior director of baseball development, working on day-to-day player development. Brad Ausmus replaced him in Houston."
+  },
+  {
+   "title": "Jack Quinlan wins the Frick Award",
+   "source": "Baseball Hall of Fame",
+   "date": "2026-12-09",
+   "url": "https://baseballhall.org/news/2027-Ford-C-Frick-Award",
+   "note": "The Cubs' radio voice from 1955-64, who called the 1960 World Series for NBC, is the 51st winner. He'll be honored at Hall of Fame Weekend, July 23-26."
+  },
   {
    "title": "MLB and the union meet Thursday at MLB's offices",
    "source": "MLB.com",
@@ -18,65 +46,37 @@
    "note": "Mark Feinsand reports the first post-lockout session is set for MLB's midtown Manhattan offices, with another Dec. 17. Five years ago the sides didn't meet until Jan. 13."
   },
   {
-   "title": "The minor-league Rule 5 draft goes ahead today",
-   "source": "CBS Sports",
-   "date": "2026-12-09",
-   "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/",
-   "note": "The big-league phase is shelved by the lockout, but the minor-league phase runs at 2 p.m. ET, $24,500 a pick. CBS calls it the last set of transactions until the lockout ends."
-  },
-  {
    "title": "Boras: the other sports weren't thriving when they took a cap",
    "source": "CBS Sports",
    "date": "2026-12-08",
    "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/",
    "note": "Scott Boras points to record revenue, attendance and sponsorship and says the players are 'emboldened by the success of the game.' 2026 attendance was 71.75 million, up for a fourth straight year."
-  },
-  {
-   "title": "Why early bargaining is good news",
-   "source": "CBS Sports",
-   "date": "2026-12-08",
-   "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-lockout-negotiations-good-news/",
-   "note": "Dayn Perry notes it took 42 days to meet after the 2021-22 lockout began; this time it's about a week. He still says no deal comes until one side drops or accepts the cap."
-  },
-  {
-   "title": "106 free agents are still unsigned",
-   "source": "AP (via WTOP)",
-   "date": "2026-12-08",
-   "url": "https://wtop.com/sports/2026/12/mlb-remaining-free-agents-list",
-   "note": "The AP's list includes Raisel Iglesias, Zac Gallen, Brandon Lowe, Chris Bassitt, Walker Buehler and Casey Mize. Six are ex-Cubs, led by Ian Happ and Carson Kelly."
-  },
-  {
-   "title": "Yankees' Japanese college signee tours the Bronx",
-   "source": "MLB.com",
-   "date": "2026-12-08",
-   "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium",
-   "note": "Kosei Hiroike, a 22-year-old Keio University righty who has touched 97, is the first Japanese player the Yankees signed straight out of school there. He signed a minor-league deal and reports to Tampa this spring."
   }
  ],
  "sources": [
+  {
+   "title": "61 players taken in the minor-league Rule 5 draft",
+   "url": "https://www.mlb.com/cubs/news/2026-rule-5-draft-minor-league-phase?t=mlb-pipeline-coverage"
+  },
+  {
+   "title": "Guardians land Michael Knorr from Houston in a lockout-legal trade",
+   "url": "https://www.mlb.com/guardians/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft"
+  },
+  {
+   "title": "Joe Espada returns to the Yankees in a front-office role",
+   "url": "https://www.mlb.com/news/joe-espada-joins-yankees-senior-director-of-baseball-development"
+  },
+  {
+   "title": "Jack Quinlan wins the Frick Award",
+   "url": "https://baseballhall.org/news/2027-Ford-C-Frick-Award"
+  },
   {
    "title": "MLB and the union meet Thursday at MLB's offices",
    "url": "https://www.mlb.com/yankees/news/mlb-mlbpa-meeting"
   },
   {
-   "title": "The minor-league Rule 5 draft goes ahead today",
-   "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/"
-  },
-  {
    "title": "Boras: the other sports weren't thriving when they took a cap",
    "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/"
-  },
-  {
-   "title": "Why early bargaining is good news",
-   "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-lockout-negotiations-good-news/"
-  },
-  {
-   "title": "106 free agents are still unsigned",
-   "url": "https://wtop.com/sports/2026/12/mlb-remaining-free-agents-list"
-  },
-  {
-   "title": "Yankees' Japanese college signee tours the Bronx",
-   "url": "https://www.mlb.com/yankees/news/kosei-hiroike-tours-yankee-stadium"
   }
  ]
 }
