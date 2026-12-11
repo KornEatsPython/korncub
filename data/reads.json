@@ -1,39 +1,48 @@
 {
  "articles": [
   {
-   "source": "Sporting News (via Yahoo)",
-   "author": "Conor Liguori",
+   "source": "Cubbies Crib",
+   "author": "Jordan Campbell",
    "date": "2026-12-10",
-   "title": "Cubs-Angels trade idea strengthens Chicago's rotation behind Trevor Rogers",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-angels-trade-idea-strengthens-152727387.html",
-   "take": "A recycled Bleacher Report idea: Reid Detmers for a package built around Ramírez or Shaw. The target is right, a cost-controlled lefty with 211 strikeouts who'd slot in as the real No. 2. But there's no reporting that the Angels will sell, and 'more than enough prospect talent' skips over what a sixth-place Cy Young finisher actually costs.",
+   "title": "Cubs should have this Reid Detmers trade package ready once the MLB lockout ends",
+   "url": "https://cubbiescrib.com/cubs-should-have-this-reid-detmers-trade-package-ready-once-the-mlb-lockout-ends",
+   "take": "Argues Detmers beats Logan Webb as the target (younger, two arbitration years, 28% strikeout rate) and builds the price: Shaw, Owen Ayers, Wiggins and Kipp. The target is right and the honesty about cost is welcome. But putting Ayers in a deal one week after Kelly walked ignores that he's now the catching plan, and Kipp as a 'sweetener' is filler.",
    "verdict": "Half right"
   },
   {
-   "author": "Brett Taylor",
-   "date": "2026-12-09",
-   "source": "Bleacher Nation",
-   "take": "Points out that Bregman's Club Nemesis gives locked-out Cubs a place to train together, Horton's rehab included, and calls it a slight advantage if the freeze runs long. That's right, and it's the only Cubs-specific angle on the lockout worth having. It's a short item, not an argument: no word on who else is there or whether the staff can see any of it.",
-   "title": "Cade Horton and Other Cubs Are Getting to Work in Arizona",
-   "url": "https://www.bleachernation.com/cubs/2026/12/09/cade-horton-and-other-cubs-are-getting-to-work-in-arizona/",
+   "source": "Cubs Insider",
+   "author": "Evan Altman",
+   "date": "2026-12-10",
+   "title": "Cubs Sign 5-8 RHP Kasen McCawley, Former Two-Way D2 Player",
+   "url": "https://cubsinsider.com/2026/12/10/cubs-sign-5-8-rhp-kasen-mccawley-former-two-way-d2-player/",
+   "take": "A fun, specific look at an undrafted Division II arm whose fastball jumped from about 90 to 94-95 with nearly 23 inches of ride. The numbers explain the signing well. The 'short kings' trend line linking him to Itoh and Taira is a stretch: those were $8M-$80M rotation decisions, this is a free look.",
    "verdict": "Strong"
   },
   {
-   "author": "",
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-10",
+   "title": "MLB Lockout Negotiations: They Came, They Talked, They Left",
+   "url": "https://www.bleachernation.com/cubs/2026/12/10/mlb-lockout-negotiations-they-came-they-talked-they-left/",
+   "take": "The cleanest read on Thursday's session: everything the owners offer is built on a cap, the players won't take a cap, so even the 154-game carrot got rejected. Taylor predicts next week looks the same. He's right, and it's the frame every Cubs fan should use for the winter.",
+   "verdict": "Nails it"
+  },
+  {
+   "source": "North Side Baseball",
+   "author": "Cory Sparks",
    "date": "2026-12-09",
-   "source": "Cubbies Crib",
-   "take": "Frames Charping as real catching depth with Kelly gone and Ayers coming, and the Cowles loss as the coda to the Leiter trade. The Charping read is right: a 132 wRC+ at Double-A is a usable Iowa bat. It oversells him as a near-term bench option at 28 with no Triple-A time, and skips the better news, that Perez went untouched.",
-   "title": "Cubs' Rule 5 draft haul brings catching help and the loss of former Yankees prospect",
-   "url": "https://cubbiescrib.com/cubs-rule-5-draft-haul-brings-catching-help-and-the-loss-of-former-yankees-prospect",
+   "title": "Why Jaxon Wiggins Is Still Cubs' Most Important Prospect",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/minor-leagues/why-jaxon-wiggins-is-still-cubs-most-important-prospect-r3618/",
+   "take": "Makes the case on the 60-grade fastball and the 2025 breakout (2.19 ERA in 78 innings), while admitting he's thrown 180 1/3 innings in three years and finished 2026 in the bullpen. Those facts cut against the headline: a reliever with an elbow history isn't the most important prospect. He's the most important trade chip, and the Detmers talk proves it.",
    "verdict": "Half right"
   },
   {
-   "author": "Elias Schuster",
-   "date": "2026-12-08",
-   "source": "Chicago Cubs on SI (via Yahoo)",
-   "take": "Reads Owen Miller, Buddy Kennedy and Yoán Moncada on minor-league deals as cover for moving Shaw or Ramírez, and calls a pitching trade 'somewhat inevitable.' The tea-leaf reading is fair: you don't stockpile three veteran infielders on a set infield for fun. The Sam Moll pick as best minor-league signing is thin, though: a 4.79 ERA sold on a 53.7% grounder rate.",
-   "title": "Cubs Notes: Trade Inevitable After Lockout? Best Minor League Signing? More",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-notes-trade-inevitable-lockout-222951636.html",
+   "author": "Conor Liguori",
+   "date": "2026-12-10",
+   "source": "Sporting News (via Yahoo)",
+   "take": "A recycled Bleacher Report idea: Reid Detmers for a package built around Ramírez or Shaw. The target is right, a cost-controlled lefty with 211 strikeouts who'd slot in as the real No. 2. But there's no reporting that the Angels will sell, and 'more than enough prospect talent' skips over what a sixth-place Cy Young finisher actually costs.",
+   "title": "Cubs-Angels trade idea strengthens Chicago's rotation behind Trevor Rogers",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-angels-trade-idea-strengthens-152727387.html",
    "verdict": "Half right"
   },
   {
@@ -44,15 +53,6 @@
    "title": "Chicago Cubs: Is Trevor Rogers a $120 million reclamation project for Jed Hoyer?",
    "url": "https://www.chicitysports.com/chicago-cubs-trevor-rogers-reclamation-project-jed-hoyefree-agent/",
    "verdict": "Half right"
-  },
-  {
-   "author": "Matthew Trueblood",
-   "date": "2026-12-07",
-   "source": "North Side Baseball",
-   "take": "The best-sourced Cubs piece of the week: they checked on Vesia, Phillips and Abreu, never considered Bednar or Morejón, and Lawrence is likely the last real add. The reporting is solid. The conclusion that the pen has 'good depth' leans hard on Shelby Miller's rehab stuff and Palencia staying healthy. Read it for the facts, argue with the verdict.",
-   "title": "The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/",
-   "verdict": "Must read"
   }
  ],
  "column": {
@@ -267,6 +267,11 @@
    },
    {
     "items": [
+     {
+      "grade": "B",
+      "name": "McCawley minor-league signing",
+      "note": "An undrafted D-II arm whose fastball went from 90 to 95 with big ride, signed off a bullpen video. Free, and exactly what a pitching lab is for."
+     },
      {
       "grade": "B",
       "name": "Minor-league Rule 5 (Charping, Mejia in; five out)",
@@ -522,7 +527,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 10 (evening): Day 9 of the lockout; the first session moved nothing on the cap, next one Dec. 17. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 11 (morning): Day 10 of the lockout; one more session Dec. 17, then a holiday break. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -545,16 +550,36 @@
  },
  "sources": [
   {
+   "title": "Cubbies Crib: Cubs should have this Reid Detmers trade package ready once the MLB lockout ends",
+   "url": "https://cubbiescrib.com/cubs-should-have-this-reid-detmers-trade-package-ready-once-the-mlb-lockout-ends"
+  },
+  {
+   "title": "Cubs Insider: Cubs Sign 5-8 RHP Kasen McCawley, Former Two-Way D2 Player",
+   "url": "https://cubsinsider.com/2026/12/10/cubs-sign-5-8-rhp-kasen-mccawley-former-two-way-d2-player/"
+  },
+  {
+   "title": "Bleacher Nation: MLB Lockout Negotiations: They Came, They Talked, They Left",
+   "url": "https://www.bleachernation.com/cubs/2026/12/10/mlb-lockout-negotiations-they-came-they-talked-they-left/"
+  },
+  {
+   "title": "North Side Baseball: Why Jaxon Wiggins Is Still Cubs' Most Important Prospect",
+   "url": "https://northsidebaseball.com/chicago-cubs-news/minor-leagues/why-jaxon-wiggins-is-still-cubs-most-important-prospect-r3618/"
+  },
+  {
+   "title": "Sporting News (via Yahoo): Cubs-Angels trade idea strengthens Chicago's rotation behind Trevor Rogers",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-angels-trade-idea-strengthens-152727387.html"
+  },
+  {
+   "title": "ChiCitySports: Chicago Cubs: Is Trevor Rogers a $120 million reclamation project for Jed Hoyer?",
+   "url": "https://www.chicitysports.com/chicago-cubs-trevor-rogers-reclamation-project-jed-hoyefree-agent/"
+  },
+  {
    "title": "Bleacher Nation (Taylor): Cade Horton and other Cubs are getting to work in Arizona (Dec. 9)",
    "url": "https://www.bleachernation.com/cubs/2026/12/09/cade-horton-and-other-cubs-are-getting-to-work-in-arizona/"
   },
   {
    "title": "Chicago Cubs on SI (via Yahoo): Cubs Notes: Trade Inevitable After Lockout? Best Minor League Signing? More",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-notes-trade-inevitable-lockout-222951636.html"
-  },
-  {
-   "title": "ChiCitySports: Chicago Cubs: Is Trevor Rogers a $120 million reclamation project for Jed Hoyer?",
-   "url": "https://www.chicitysports.com/chicago-cubs-trevor-rogers-reclamation-project-jed-hoyefree-agent/"
   },
   {
    "title": "North Side Baseball: The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
@@ -603,23 +628,7 @@
   {
    "title": "Tribune via Daily Herald: Day 1 of the MLB owners lockout (Sullivan, Dec. 2)",
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
-  },
-  {
-   "title": "MLB.com: Without agreement on new CBA, MLB commences lockout (Feinsand, Dec. 2)",
-   "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
-  },
-  {
-   "title": "SI: World Series odds following lockout (Dec. 2)",
-   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"
-  },
-  {
-   "title": "Chicago Sun-Times: Cubs strike before lockout puts Hoyer's offseason on pause (Duber, Dec. 1)",
-   "url": "https://chicago.suntimes.com/cubs/2026/12/01/cubs-mlb-lockout-offseason-free-agency-trade-rumors-jed-hoyer-trevor-rogers-teruaki-sato-hiromi-itoh-contract"
-  },
-  {
-   "title": "Cubs Insider: Cubs could trade young utility player for pitching (Altman, Dec. 1)",
-   "url": "https://cubsinsider.com/2026/12/01/cubs-could-look-to-trade-young-utility-player-for-pitching/"
   }
  ],
- "updatedAt": "2026-12-10T22:55-05:00"
+ "updatedAt": "2026-12-11T09:55-05:00"
 }

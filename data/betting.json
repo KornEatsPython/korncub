@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings +2200 (CBS, Dec. 8), unchanged; Betfirm's five-book board has +2000 to +2200, Kalshi about 5 cents all-in. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and the pen is basically set too.",
+    "note": "DraftKings +2200 (CBS, Dec. 10), unchanged for a week; Betfirm's five-book board has +2000 to +2200, Kalshi about 5 cents all-in. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and it can't change until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -27,7 +27,7 @@
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "Unchanged after the lockout (Dec. 2). They added Soroka; still priced like a juggernaut. No value.",
+    "note": "DraftKings +500 (CBS, Dec. 10), unchanged since the lockout. They added Soroka; still priced like a juggernaut. No value.",
     "odds": "+500"
    },
    {
@@ -45,7 +45,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Day 9 of the lockout and the board still hasn't moved: DraftKings has the Cubs +2200 to win it all (CBS, Dec. 8), +1100 for the pennant and +270 for the division. Thursday's session didn't touch the cap, so the rotation is still frozen and nothing here is a bet.",
+  "note": "Day 10 of the lockout and the board hasn't moved: DraftKings still has the Cubs +2200 to win it all (CBS, Dec. 10), +1100 for the pennant and +270 for the division. With a holiday break after Dec. 17 and Olney expecting a freeze into late February, nothing here will move for weeks, so there's no rush and no bet.",
   "status": "Posted"
  },
  "market": null,
@@ -54,12 +54,12 @@
  "props": [],
  "sources": [
   {
-   "title": "MLB.com (Feinsand): First post-lockout bargaining session (Dec. 10)",
-   "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 10)",
+   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
   },
   {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 8)",
-   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+   "title": "MLB.com (Feinsand): First post-lockout bargaining session (Dec. 10)",
+   "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
   },
   {
    "title": "TheSpread: MLB futures board (NL pennant, NL Central; Dec. 9)",
@@ -130,5 +130,5 @@
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592"
   }
  ],
- "updatedAt": "2026-12-10T22:55-05:00"
+ "updatedAt": "2026-12-11T09:55-05:00"
 }

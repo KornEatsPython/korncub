@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T22:39-05:00",
- "date": "2026-12-10",
+ "updatedAt": "2026-12-11T09:39-05:00",
+ "date": "2026-12-11",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,28 +8,28 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "The first lockout session is in the books: the union buried the 154-game season and a best-of-seven Division Series, and the cap fight waits until Dec. 17.",
+ "headline": "Day 10 of the lockout: one more bargaining session Dec. 17, then a holiday break, and ESPN's Buster Olney says the sport stays frozen until late February or early March.",
  "news": [
   {
-   "title": "First lockout session: union rejects 154 games and a best-of-seven DS",
-   "source": "MLB.com",
+   "title": "Union rejects 154 games; holiday break after Dec. 17",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-10",
-   "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
-   "note": "MLB and the players met in Manhattan for the first time since the Dec. 2 lockout and handled non-economic items. The union formally said no to cutting the season to 154 games and to longer Division Series; the cap and floor didn't move, and they meet again Dec. 17."
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-mlb-proposal-for-shorter-season-expanded-playoffs.html",
+   "note": "The first post-lockout session made minor progress on discipline and investigations, but the union turned down a 154-game season and best-of-seven Division Series. One more session Dec. 17, then a holiday break; House members asked Manfred to answer questions on league finances by Dec. 23."
   },
   {
+   "title": "Olney: sport frozen until late February or early March",
+   "source": "ClutchPoints",
    "date": "2026-12-10",
-   "note": "If 60 or more regular-season games are missed, the national TV contracts run through 2029. Manfred reportedly says that deadline won't move the owners off the cap.",
-   "source": "HITC (Yahoo)",
-   "title": "Lost games would extend the national TV deals",
-   "url": "https://sports.yahoo.com/sports-business/articles/mlb-tv-rights-situation-could-122000198.html"
+   "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-rumors-insider-provides-update-on-potential-lockout-timeline",
+   "note": "ESPN's Buster Olney says neither side is under pressure to move. He expects no real progress until late February or early March, which would put spring training at risk."
   },
   {
-   "date": "2026-12-09",
-   "note": "The dispute over the Las Vegas ballpark's financing is now a lawsuit. The A's are due to open the park for 2028.",
-   "source": "Bleacher Nation",
-   "title": "A's Las Vegas stadium financing fight reaches court",
-   "url": "https://www.bleachernation.com/cubs/2026/12/09/poaching-players-hated-rivals-pca-vegas-troubles-and-other-cubs-bullets/"
+   "title": "Hanshin signs Bradley Blalock",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-10",
+   "url": "https://www.mlbtraderumors.com/2026/12/hanshin-tigers-sign-bradley-blalock.html",
+   "note": "The 25-year-old righty, released by Miami in November, heads to the Central League champs. He had a 7.87 ERA and 2.24 HR/9 in 100 2/3 MLB innings."
   },
   {
    "date": "2026-12-09",
@@ -55,16 +55,16 @@
  ],
  "sources": [
   {
-   "title": "First lockout session: union rejects 154 games and a best-of-seven DS",
-   "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
+   "title": "Union rejects 154 games; holiday break after Dec. 17",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-mlb-proposal-for-shorter-season-expanded-playoffs.html"
   },
   {
-   "title": "Lost games would extend the national TV deals",
-   "url": "https://sports.yahoo.com/sports-business/articles/mlb-tv-rights-situation-could-122000198.html"
+   "title": "Olney: sport frozen until late February or early March",
+   "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-rumors-insider-provides-update-on-potential-lockout-timeline"
   },
   {
-   "title": "A's Las Vegas stadium financing fight reaches court",
-   "url": "https://www.bleachernation.com/cubs/2026/12/09/poaching-players-hated-rivals-pca-vegas-troubles-and-other-cubs-bullets/"
+   "title": "Hanshin signs Bradley Blalock",
+   "url": "https://www.mlbtraderumors.com/2026/12/hanshin-tigers-sign-bradley-blalock.html"
   },
   {
    "title": "61 players taken in the minor-league Rule 5 draft",
