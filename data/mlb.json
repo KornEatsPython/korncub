@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T22:39-05:00",
- "date": "2026-12-12",
+ "updatedAt": "2026-12-13T09:39-05:00",
+ "date": "2026-12-13",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,52 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Nine teams owe a record $502.9M in 2026 luxury tax while the lockout keeps every big-league deal frozen; the A's raided the Cubs' staff for a VP.",
+ "headline": "Day 12 of the lockout and the only market is the minor-league one: the Mets, Tigers, Rays and Angels all added depth while the Angels narrowed their GM search.",
  "news": [
   {
+   "title": "Angels down to Josh Barfield and Matt Forman in front-office search",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-12",
+   "url": "https://www.mlbtraderumors.com/2026/12/angels-considering-josh-barfield-matt-forman-in-front-office-search.html",
+   "note": "Ken Rosenthal (The Athletic) names the two as remaining candidates after Jon Daniels withdrew and interim GM John Mozeliak left. Stan Kroenke's purchase of the club is expected to be approved in January."
+  },
+  {
+   "title": "Mets sign Rafael Montero to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-12",
+   "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html",
+   "note": "The veteran righty gets an invite to big-league spring training, per Will Sammon (The Athletic). Minor-league deals are the only signings allowed during the lockout."
+  },
+  {
+   "title": "Tigers add Dylan Moore and Joey Estes on minor-league deals",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-12",
+   "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+   "note": "Moore was reported by Will Sammon and Estes by Robert Murray. Estes gets $1.2M if he makes the active roster, per Evan Petzold."
+  },
+  {
+   "date": "2026-12-12",
+   "note": "Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox, Cubs and Braves owe a record total, up from about $402.6M in 2025 (Tim Dierkes). The Cubs are first-time payors; the 2027 draft lottery is on hold during the lockout.",
+   "source": "MLB Trade Rumors",
    "title": "Record $502.9M luxury tax bill across nine teams",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-12",
-   "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
-   "note": "Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox, Cubs and Braves owe a record total, up from about $402.6M in 2025 (Tim Dierkes). The Cubs are first-time payors; the 2027 draft lottery is on hold during the lockout."
+   "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html"
   },
   {
+   "date": "2026-12-12",
+   "note": "The former Cubs offensive coordinator will oversee player programs, instruction and training for the Athletics, who named Taylor Smith head of baseball operations in October.",
+   "source": "MLB Trade Rumors",
    "title": "A's hire Matt Talarico as VP of player development",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-12",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-hire-matt-talarico-for-front-office-role.html",
-   "note": "The former Cubs offensive coordinator will oversee player programs, instruction and training for the Athletics, who named Taylor Smith head of baseball operations in October."
+   "url": "https://www.mlbtraderumors.com/2026/12/athletics-hire-matt-talarico-for-front-office-role.html"
   },
   {
+   "date": "2026-12-12",
+   "note": "TwinsFest, the Twins' caravan and St. Louis' Winter Warm-Up and caravan (planned Jan. 15-17) are off, with the lockout expected to run into mid-January.",
+   "source": "MLB Trade Rumors",
    "title": "Twins and Cardinals cancel January fan events",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-12",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html",
-   "note": "TwinsFest, the Twins' caravan and St. Louis' Winter Warm-Up and caravan (planned Jan. 15-17) are off, with the lockout expected to run into mid-January."
-  },
-  {
-   "title": "Twins plan to stay 'aggressive' after the lockout",
-   "source": "CBS Sports",
-   "date": "2026-12-12",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates/",
-   "note": "Owner Tom Pohlad says Minnesota will keep adding, with a first- or second-base bat the target (Star Tribune, via Mike Axisa). Miami is expected to talk extension with Sandy Alcantara once the freeze lifts."
-  },
-  {
-   "title": "Jon Daniels withdraws from the Angels' GM search",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-11",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html",
-   "note": "Daniels interviewed, then pulled out for personal reasons and stays with the Rays, per Ken Rosenthal; interim GM John Mozeliak's stint also ended. Anaheim's first post-lockout job is hiring an executive."
-  },
-  {
-   "title": "Rob Refsnyder retires, joins the Cardinals' front office",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-11",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html",
-   "note": "After parts of 11 seasons, Refsnyder becomes a baseball-ops hitting analyst in St. Louis."
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html"
   }
  ],
  "sources": [
+  {
+   "title": "MLB Trade Rumors: Angels down to Josh Barfield and Matt Forman in front-office search",
+   "url": "https://www.mlbtraderumors.com/2026/12/angels-considering-josh-barfield-matt-forman-in-front-office-search.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Mets sign Rafael Montero to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Tigers add Dylan Moore and Joey Estes on minor-league deals",
+   "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+  },
   {
    "title": "MLB Trade Rumors: Record $502.9M luxury tax bill across nine teams",
    "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html"
@@ -64,18 +76,6 @@
   },
   {
    "title": "MLB Trade Rumors: Twins and Cardinals cancel January fan events",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html"
-  },
-  {
-   "title": "CBS Sports: Twins plan to stay 'aggressive' after the lockout",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates/"
-  },
-  {
-   "title": "MLB Trade Rumors: Jon Daniels withdraws from the Angels' GM search",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Rob Refsnyder retires, joins the Cardinals' front office",
    "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html"
   }
  ]
