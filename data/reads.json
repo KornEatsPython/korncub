@@ -1,21 +1,30 @@
 {
  "articles": [
   {
-   "source": "ChiCitySports",
-   "author": "Paul Magno",
+   "source": "CubsHQ",
+   "author": "Dustin Riese",
    "date": "2026-12-13",
-   "title": "Chicago Cubs' latest minor league moves may reveal catching plans",
-   "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/",
-   "take": "Reads Charping and O'Neill as Iowa cover that clears a faster path for Owen Ayers, with Amaya starting and Bart backing up. The logic holds: you don't stack two upper-minors catchers unless you're planning around the kid. What it doesn't do is ask whether Amaya-Bart is good enough to bridge to him. It isn't.",
+   "title": "Why the Cubs should revisit a trade for Josh Hader",
+   "url": "https://cubshq.com/cubs-baseball/story/why-the-cubs-should-revisit-a-trade-for-josh-hader-25674",
+   "take": "Argues an 81-81 Houston could sell Hader's last two years and that Kevin Alcántara should get it done, with Counsell's Milwaukee history as the hook. The 1.01 ERA is real, but the piece waves off a strikeout rate down nearly three per nine and never reckons with a $19M AAV against a team trying to stay under $244M. Closer need: right. Target and price: wishful.",
    "verdict": "Half right"
   },
   {
-   "source": "Last Word on Sports",
+   "author": "Paul Magno",
+   "date": "2026-12-13",
+   "source": "ChiCitySports",
+   "take": "Reads Charping and O'Neill as Iowa cover that clears a faster path for Owen Ayers, with Amaya starting and Bart backing up. The logic holds: you don't stack two upper-minors catchers unless you're planning around the kid. What it doesn't do is ask whether Amaya-Bart is good enough to bridge to him. It isn't.",
+   "title": "Chicago Cubs' latest minor league moves may reveal catching plans",
+   "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/",
+   "verdict": "Half right"
+  },
+  {
    "author": "Alexander Rosquez",
    "date": "2026-12-13",
+   "source": "Last Word on Sports",
+   "take": "Makes the Detmers case (3.36 ERA, 211 K, two years of control) on Reuter's Ramírez-or-Shaw framework and admits there are no active talks. The fit is right. The price is light: an Angels front office still being hired won't move a sixth-place Cy Young finisher for one infielder.",
    "title": "Cubs' Reid Detmers Pursuit Could Test Chicago's New Rotation Strategy",
    "url": "https://lastwordonsports.com/baseball/2026/12/13/reid-detmers/",
-   "take": "Makes the Detmers case (3.36 ERA, 211 K, two years of control) on Reuter's Ramírez-or-Shaw framework and admits there are no active talks. The fit is right. The price is light: an Angels front office still being hired won't move a sixth-place Cy Young finisher for one infielder.",
    "verdict": "Half right"
   },
   {
@@ -44,15 +53,6 @@
    "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
    "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
    "verdict": "Must read"
-  },
-  {
-   "author": "Paul Magno",
-   "date": "2026-12-12",
-   "source": "ChiCitySports",
-   "take": "Argues that out-of-options Braxton Garrett and Kevin Alcántara, plus a left field with only converted infielders behind them, box the Cubs in. The options point is real and worth knowing. The conclusion that help 'HAS to come from within' ignores the $15M of room and the Shaw trade chip, which is exactly the outside route.",
-   "title": "Chicago Cubs roster realities already handcuffing 2027 options",
-   "url": "https://www.chicitysports.com/chicago-cubs-roster-realities-braxton-garrett-kevin-alcantara-2027/",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -542,7 +542,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 12 (evening): Day 11 of the lockout; one more session Dec. 17, then a holiday break. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 14 (morning): Day 13 of the lockout; one more session Dec. 17, then a holiday break. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -665,5 +665,5 @@
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
   }
  ],
- "updatedAt": "2026-12-13T22:50-05:00"
+ "updatedAt": "2026-12-14T09:55-05:00"
 }

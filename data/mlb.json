@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13T22:40-05:00",
- "date": "2026-12-13",
+ "updatedAt": "2026-12-14T09:39-05:00",
+ "date": "2026-12-14",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,75 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 12 of the lockout: no games, no big-league signings, and Mookie Betts is down to 'I hope, I pray' there's a 2027 season.",
+ "headline": "Day 13 of the lockout: no games, no big-league deals, and the union's Bruce Meyer says owners can be fined just for talking to him.",
  "news": [
   {
-   "title": "Mookie Betts: 'I hope, I pray' there's a 2027 season",
-   "source": "Dodgers Nation (via Yahoo)",
+   "title": "Braves hire Ramón Vázquez as a minor-league coach",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-14",
+   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html",
+   "note": "Alex Cora's former bench coach, fired with Cora by Boston in April, joins Atlanta's minor-league staff (Cotillo, MassLive; Cano, The Athletic). He was a Twins managerial candidate last winter."
+  },
+  {
+   "title": "Red Sox sign Alexis Diaz to a minor-league deal",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-13",
-   "url": "https://sports.yahoo.com/mlb/articles/mookie-betts-praying-2027-season-184954289.html",
-   "note": "Betts told Front Office Sports he's hoping for a season as the cap fight drags on. The sides meet again Thursday, Dec. 17, after a first session that lasted under an hour."
+   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
+   "note": "The former Reds All-Star closer gets a camp invite (Feinsand). He spent 2026 in Triple-A with Texas: 2.58 ERA, 28.6% strikeouts, but a 17.6% walk rate."
   },
   {
-   "title": "Angels move to a second round of GM interviews",
-   "source": "Guardians Nation",
+   "title": "Bruce Meyer: owners can be fined for talking to him",
+   "source": "Dose.ca",
    "date": "2026-12-13",
-   "url": "https://www.guardiansnation.com/guardians-executive-emerging-as-top-candidate-for-angels-top-job/",
-   "note": "Citing Rosenthal, Cleveland's Matt Forman and the White Sox' Josh Barfield remain in the mix. A decision could come before spring training."
+   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/",
+   "note": "The players' lead negotiator says he's been told owners can 'literally be fined' if they speak out or talk to him. Next bargaining session is Thursday, Dec. 17."
   },
   {
-   "date": "2026-12-12",
-   "note": "The veteran righty gets an invite to big-league spring training, per Will Sammon (The Athletic). Minor-league deals are the only signings allowed during the lockout.",
+   "title": "Rockies sign Adam Kloffenstein to a minor-league deal",
    "source": "MLB Trade Rumors",
-   "title": "Mets sign Rafael Montero to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
+   "date": "2026-12-13",
+   "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html",
+   "note": "The 26-year-old righty gets a camp invite (Nightengale). One career MLB inning; 4.89 ERA in 24 Triple-A starts for the Yankees in 2026."
   },
   {
-   "date": "2026-12-12",
-   "note": "Moore was reported by Will Sammon and Estes by Robert Murray. Estes gets $1.2M if he makes the active roster, per Evan Petzold.",
+   "title": "Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
    "source": "MLB Trade Rumors",
-   "title": "Tigers add Dylan Moore and Joey Estes on minor-league deals",
-   "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox, Cubs and Braves owe a record total, up from about $402.6M in 2025 (Tim Dierkes). The Cubs are first-time payors; the 2027 draft lottery is on hold during the lockout.",
-   "source": "MLB Trade Rumors",
-   "title": "Record $502.9M luxury tax bill across nine teams",
-   "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html"
-  },
-  {
-   "date": "2026-12-12",
-   "note": "The former Cubs offensive coordinator will oversee player programs, instruction and training for the Athletics, who named Taylor Smith head of baseball operations in October.",
-   "source": "MLB Trade Rumors",
-   "title": "A's hire Matt Talarico as VP of player development",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-hire-matt-talarico-for-front-office-role.html"
+   "date": "2026-12-13",
+   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html",
+   "note": "The White Sox's Josh Barfield and Guardians' Matt Forman are in the second round; a hire waits on Kroenke's purchase being approved in early January. Nine teams, Cubs included, owe a record $502.9M in luxury tax."
   }
  ],
  "sources": [
   {
-   "title": "Dodgers Nation (via Yahoo): Mookie Betts: 'I hope, I pray' there's a 2027 season",
-   "url": "https://sports.yahoo.com/mlb/articles/mookie-betts-praying-2027-season-184954289.html"
+   "title": "MLB Trade Rumors: Braves hire Ramón Vázquez as a minor-league coach",
+   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
   },
   {
-   "title": "Guardians Nation: Angels move to a second round of GM interviews",
-   "url": "https://www.guardiansnation.com/guardians-executive-emerging-as-top-candidate-for-angels-top-job/"
+   "title": "MLB Trade Rumors: Red Sox sign Alexis Diaz to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
   },
   {
-   "title": "MLB Trade Rumors: Mets sign Rafael Montero to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
+   "title": "Dose.ca: Bruce Meyer: owners can be fined for talking to him",
+   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/"
   },
   {
-   "title": "MLB Trade Rumors: Tigers add Dylan Moore and Joey Estes on minor-league deals",
-   "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+   "title": "MLB Trade Rumors: Rockies sign Adam Kloffenstein to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html"
   },
   {
-   "title": "MLB Trade Rumors: Record $502.9M luxury tax bill across nine teams",
-   "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html"
-  },
-  {
-   "title": "MLB Trade Rumors: A's hire Matt Talarico as VP of player development",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-hire-matt-talarico-for-front-office-role.html"
+   "title": "MLB Trade Rumors: Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
+   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html"
   }
  ]
 }
