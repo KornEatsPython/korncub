@@ -1,21 +1,39 @@
 {
  "articles": [
   {
-   "source": "Bleacher Nation",
+   "source": "ChiCitySports",
+   "author": "Paul Magno",
+   "date": "2026-12-13",
+   "title": "Chicago Cubs' latest minor league moves may reveal catching plans",
+   "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/",
+   "take": "Reads Charping and O'Neill as Iowa cover that clears a faster path for Owen Ayers, with Amaya starting and Bart backing up. The logic holds: you don't stack two upper-minors catchers unless you're planning around the kid. What it doesn't do is ask whether Amaya-Bart is good enough to bridge to him. It isn't.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Last Word on Sports",
+   "author": "Alexander Rosquez",
+   "date": "2026-12-13",
+   "title": "Cubs' Reid Detmers Pursuit Could Test Chicago's New Rotation Strategy",
+   "url": "https://lastwordonsports.com/baseball/2026/12/13/reid-detmers/",
+   "take": "Makes the Detmers case (3.36 ERA, 211 K, two years of control) on Reuter's Ramírez-or-Shaw framework and admits there are no active talks. The fit is right. The price is light: an Angels front office still being hired won't move a sixth-place Cy Young finisher for one infielder.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Jacob Zanolla",
    "date": "2026-12-13",
+   "source": "Bleacher Nation",
+   "take": "A Sunday roundup: Mooney won't rule out Happ coming back, the O'Neill minor-league deal, Mozeliak's exit in Anaheim and Hodge working out in Arizona. Useful aggregation, no argument. The Happ angle is framed as news when it's really an insider declining to close a door.",
    "title": "Odds of a Happ Reunion? Cubs Add Catching Depth, Sports Cards, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/",
-   "take": "A Sunday roundup: Mooney won't rule out Happ coming back, the O'Neill minor-league deal, Mozeliak's exit in Anaheim and Hodge working out in Arizona. Useful aggregation, no argument. The Happ angle is framed as news when it's really an insider declining to close a door.",
    "verdict": "Soft"
   },
   {
-   "source": "SB Nation (Pinstripe Alley, via Yahoo)",
    "author": "Jeremy Nielsen",
    "date": "2026-12-12",
+   "source": "SB Nation (Pinstripe Alley, via Yahoo)",
+   "take": "Argues Manfred's open letter is PR aimed at the wrong audience: the union, not fans, has to agree to a cap, and it has said it won't. Leans on The Athletic's anonymous owner and lawyer quotes that it's about money, not competitive balance. Holds up. For Cubs fans the practical point is that a cap fight this public doesn't end by Christmas.",
    "title": "MLB's misguided lockout strategy is not 'for the fans'",
    "url": "https://sports.yahoo.com/mlb/articles/mlb-misguided-lockout-strategy-not-180000322.html",
-   "take": "Argues Manfred's open letter is PR aimed at the wrong audience: the union, not fans, has to agree to a cap, and it has said it won't. Leans on The Athletic's anonymous owner and lawyer quotes that it's about money, not competitive balance. Holds up. For Cubs fans the practical point is that a cap fight this public doesn't end by Christmas.",
    "verdict": "Strong"
   },
   {
@@ -35,24 +53,6 @@
    "title": "Chicago Cubs roster realities already handcuffing 2027 options",
    "url": "https://www.chicitysports.com/chicago-cubs-roster-realities-braxton-garrett-kevin-alcantara-2027/",
    "verdict": "Half right"
-  },
-  {
-   "author": "Nick San Miguel",
-   "date": "2026-12-12",
-   "source": "Heavy (via Yahoo)",
-   "take": "Repackages Jim Bowden's list of Happ's best fits (Cubs, Blue Jays, Reds, Mariners) and notes the open corner next to Sato. There's no reporting here, just a fit list and a reminder that Happ hit .218. It holds up only as a statement of the obvious: left field is open, and Happ is the familiar answer.",
-   "title": "MLB Insider Does Not Rule Out Cubs Reunion With Ian Happ Despite Teruaki Sato Signing",
-   "url": "https://sports.yahoo.com/mlb/articles/mlb-insider-does-not-rule-042455856.html",
-   "verdict": "Soft"
-  },
-  {
-   "author": "Jake Misener",
-   "date": "2026-12-11",
-   "source": "Cubbies Crib",
-   "take": "Names Matt Shaw, Kevin Alcántara and Brooks Caple as the trade pieces the lockout kept in place. Right on Shaw (the redundancy with Ramírez is real) and right that Alcántara's swing-and-miss doesn't pair with Sato's. Caple (3.09 ERA between High-A and Double-A) as the arm a seller would ask for is a sharp, specific call.",
-   "title": "These Cubs players were spared by the canceled Winter Meetings",
-   "url": "https://cubbiescrib.com/these-cubs-players-were-spared-by-the-canceled-winter-meetings",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -565,6 +565,14 @@
  },
  "sources": [
   {
+   "title": "ChiCitySports: Chicago Cubs' latest minor league moves may reveal catching plans",
+   "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/"
+  },
+  {
+   "title": "Last Word on Sports: Cubs' Reid Detmers Pursuit Could Test Chicago's New Rotation Strategy",
+   "url": "https://lastwordonsports.com/baseball/2026/12/13/reid-detmers/"
+  },
+  {
    "title": "Bleacher Nation: Cubs Bullets (Dec. 13)",
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   },
@@ -657,5 +665,5 @@
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
   }
  ],
- "updatedAt": "2026-12-13T09:58-05:00"
+ "updatedAt": "2026-12-13T22:50-05:00"
 }

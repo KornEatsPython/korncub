@@ -105,7 +105,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Dec. 13 (morning): Day 12 of the lockout. The only moves since it began: a minor-league swap (infielder Javier Rivas in for reliever Zac Leigh) and a minor-league deal for catcher Matt O'Neill. Thursday's first session moved nothing on the cap; one more Dec. 17, then a holiday break. Olney (ESPN) expects no real movement until late February or early March. Nothing has moved at the big-league level. The Rule 5 draft added catcher Connor Charping as upper-minors depth. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Dec. 13 (evening): Day 12 of the lockout. The only moves since it began: a minor-league swap (infielder Javier Rivas in for reliever Zac Leigh) and a minor-league deal for catcher Matt O'Neill. Thursday's first session moved nothing on the cap; one more Dec. 17, then a holiday break. Olney (ESPN) expects no real movement until late February or early March. Nothing has moved at the big-league level. The Rule 5 draft added catcher Connor Charping as upper-minors depth. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Day 12 of the lockout: the Cubs' only addition is another minor-league catcher, and the biggest holes on the roster are the same ones they had on Dec. 1.",
+ "headline": "Sunday night, Day 12 of the lockout: no Cubs news beyond a minor-league catcher, and the same five holes are waiting for whenever it thaws.",
  "injuries": [
   {
    "id": 690990,
@@ -178,9 +178,9 @@
    "id": 687863,
    "injury": "UCL reconstruction with an internal brace (April 20, 2026)",
    "name": "Porter Hodge",
+   "note": "Working out with Bregman and other Cubs at Nemesis Baseball in Arizona (Bleacher Nation, Dec. 13).",
    "return": "Mid-2027 (12-14 month timeline)",
-   "status": "Out",
-   "note": "Working out with Bregman and other Cubs at Nemesis Baseball in Arizona (Bleacher Nation, Dec. 13)."
+   "status": "Out"
   },
   {
    "id": 571946,
@@ -693,6 +693,18 @@
  ],
  "sources": [
   {
+   "title": "ChiCitySports (Magno): Cubs' latest minor league moves may reveal catching plans (Dec. 13)",
+   "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/"
+  },
+  {
+   "title": "Last Word on Sports (Rosquez): Cubs' Reid Detmers pursuit (Dec. 13)",
+   "url": "https://lastwordonsports.com/baseball/2026/12/13/reid-detmers/"
+  },
+  {
+   "title": "Guardians Nation: Guardians executive emerging as top candidate for Angels' top job (Dec. 13)",
+   "url": "https://www.guardiansnation.com/guardians-executive-emerging-as-top-candidate-for-angels-top-job/"
+  },
+  {
    "title": "Bleacher Nation: Cubs Bullets (Dec. 13)",
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   },
@@ -843,12 +855,20 @@
     "name": "Horton and other Cubs work out at Bregman's Club Nemesis"
    },
    {
-    "kind": "Minor moves",
-    "name": "Matt O'Neill (minor-league signing, catcher)",
-    "detail": "The Cubs signed catcher Matt O'Neill, 29, to a minor-league deal with an invite to big-league camp, per Meghan Montemurro (Tribune), who called him known for his defense. A 2019 Mets 20th-rounder who has never played in the majors, he hit .235/.333/.403 with six homers in 61 games for Arizona's Double-A and Triple-A clubs in 2026; .204/.334/.323 across 375 minor-league games (Heavy, via Yahoo; Bleacher Nation). Not on the 40-man.",
     "call": "Fine as Iowa depth behind Charping. It's also a tell: the front office keeps stacking upper-minors catchers instead of paying Kelly. That's the wrong plan for a team trying to win in 2027.",
+    "date": "2026-12-13",
+    "detail": "The Cubs signed catcher Matt O'Neill, 29, to a minor-league deal with an invite to big-league camp, per Meghan Montemurro (Tribune), who called him known for his defense. A 2019 Mets 20th-rounder who has never played in the majors, he hit .235/.333/.403 with six homers in 61 games for Arizona's Double-A and Triple-A clubs in 2026; .204/.334/.323 across 375 minor-league games (Heavy, via Yahoo; Bleacher Nation). Not on the 40-man. ChiCitySports (Paul Magno, Dec. 13) reads O'Neill and Charping as Iowa depth behind Owen Ayers, which points to Ayers moving up sooner, with Amaya the starter and Bart the backup.",
     "heat": "Cold",
-    "date": "2026-12-12"
+    "kind": "Minor moves",
+    "name": "Matt O'Neill (minor-league signing, catcher)"
+   },
+   {
+    "call": "Still February, not January. Whoever wins the Angels job, Barfield or Forman, builds around prospects, so the ask is Shaw plus Wiggins and Kipp. Keep Ayers.",
+    "date": "2026-12-13",
+    "detail": "Conor Liguori (Sporting News, Dec. 10) runs Bleacher Report's Joel Reuter's idea: Detmers (3.36 ERA, 211 strikeouts in 32 starts in 2026; sixth in AL Cy Young voting) for a package built around Pedro Ramírez or Matt Shaw. Jordan Campbell (Cubbies Crib, Dec. 10) goes bigger: Shaw, Owen Ayers, Jaxon Wiggins and Grant Kipp, arguing there's 'likely no deal to be had' without Ayers or Josiah Hartshorn. He notes Stan Kroenke's purchase of the Angels is expected to be approved in January, with the new owner expected to focus on the farm. MLBTR (Dec. 7) calls Detmers the center of attention post-lockout; the Cubs, White Sox and Twins all chased him at the deadline. Update Dec. 11: interim GM John Mozeliak has left the Angels, a few days before his contract ran out Dec. 15; he said 'it didn't feel like they were going to be in position to do anything before the 15th' (Jeff Fletcher, OC Register, via MLBTR). Manfred expects Kroenke's purchase approved in early January, with a new front-office boss named soon after; the Angels have been interviewing quietly. Update Dec. 11: Jon Daniels interviewed for the Angels' top baseball job and then withdrew for personal reasons; he stays a Rays senior advisor. Rosenthal (The Athletic) says the Angels are in the second round of interviews (via MLBTR). Update Dec. 12: Rosenthal (The Athletic) names Josh Barfield and Matt Forman as two remaining candidates in the Angels' front-office search (via MLBTR). Update Dec. 13: Guardians Nation (Swartz) repeats Rosenthal's report that the Angels are in a second round of interviews with Forman and Barfield still in the mix, and says a decision could come before spring training. Last Word on Sports (Rosquez, Dec. 13) runs the Detmers case again, built on Reuter's Ramírez-or-Shaw framework; it's analysis, not a reported Cubs offer.",
+    "heat": "Warm",
+    "kind": "Ideas floated",
+    "name": "Reid Detmers (trade idea, Angels)"
    },
    {
     "call": "This is the real reason for the $244M line in 2027: a repeat payor pays higher rates, and the picks already went out the door for Rogers. Fine as a one-year reset. Not fine if 'stay under' becomes the excuse for skipping Kelly and a closer while $15M sits unused.",
@@ -865,14 +885,6 @@
     "heat": "Warm",
     "kind": "Front office",
     "name": "Matt Talarico leaves for the A's"
-   },
-   {
-    "call": "Still February, not January. Whoever wins the Angels job, Barfield or Forman, builds around prospects, so the ask is Shaw plus Wiggins and Kipp. Keep Ayers.",
-    "date": "2026-12-12",
-    "detail": "Conor Liguori (Sporting News, Dec. 10) runs Bleacher Report's Joel Reuter's idea: Detmers (3.36 ERA, 211 strikeouts in 32 starts in 2026; sixth in AL Cy Young voting) for a package built around Pedro Ramírez or Matt Shaw. Jordan Campbell (Cubbies Crib, Dec. 10) goes bigger: Shaw, Owen Ayers, Jaxon Wiggins and Grant Kipp, arguing there's 'likely no deal to be had' without Ayers or Josiah Hartshorn. He notes Stan Kroenke's purchase of the Angels is expected to be approved in January, with the new owner expected to focus on the farm. MLBTR (Dec. 7) calls Detmers the center of attention post-lockout; the Cubs, White Sox and Twins all chased him at the deadline. Update Dec. 11: interim GM John Mozeliak has left the Angels, a few days before his contract ran out Dec. 15; he said 'it didn't feel like they were going to be in position to do anything before the 15th' (Jeff Fletcher, OC Register, via MLBTR). Manfred expects Kroenke's purchase approved in early January, with a new front-office boss named soon after; the Angels have been interviewing quietly. Update Dec. 11: Jon Daniels interviewed for the Angels' top baseball job and then withdrew for personal reasons; he stays a Rays senior advisor. Rosenthal (The Athletic) says the Angels are in the second round of interviews (via MLBTR). Update Dec. 12: Rosenthal (The Athletic) names Josh Barfield and Matt Forman as two remaining candidates in the Angels' front-office search (via MLBTR).",
-    "heat": "Warm",
-    "kind": "Ideas floated",
-    "name": "Reid Detmers (trade idea, Angels)"
    },
    {
     "call": "Mooney leaving the door open changes nothing about the price. One year at a discount or walk; Conforto is the cheaper lefty bat and Shaw is the cheaper glove.",
@@ -1121,7 +1133,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Sunday morning, Day 12 of the lockout. The weekend brought one move: a minor-league deal for catcher Matt O'Neill, 29, a defense-first depth piece with a camp invite (Montemurro). Patrick Mooney won't rule out a Happ reunion, and Porter Hodge has joined Bregman's Arizona group. Saturday's news still frames the winter: the Cubs paid luxury tax for the first time, which is why they'll stay under $244M, and Matt Talarico left for the A's. One more bargaining session Dec. 17, then a holiday break. The call hasn't changed: when it thaws, trade Shaw for a controllable arm, spend the ~$15M on Kelly and a one-year closer, Iglesias first, and bring Conforto back cheap."
+  "summary": "Sunday night, Day 12 of the lockout. The weekend's only Cubs move was a minor-league deal for catcher Matt O'Neill, 29, a defense-first depth piece with a camp invite (Montemurro). ChiCitySports reads the O'Neill and Charping adds as a sign Owen Ayers gets the Iowa job and a faster path up. The Angels' front-office search is in its second round, with Matt Forman and Josh Barfield still in it (Rosenthal), which is the clock on any Detmers talk. Saturday's news still frames the winter: the Cubs paid luxury tax for the first time, which is why they'll stay under $244M, and Matt Talarico left for the A's. One more bargaining session Thursday, Dec. 17, then a holiday break. The call hasn't changed: when it thaws, trade Shaw for a controllable arm, spend the ~$15M on Kelly and a one-year closer, Iglesias first, and bring Conforto back cheap."
  },
- "updatedAt": "2026-12-13T09:58-05:00"
+ "updatedAt": "2026-12-13T22:50-05:00"
 }
