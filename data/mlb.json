@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-14T22:39-05:00",
- "date": "2026-12-14",
+ "updatedAt": "2026-12-15T09:40-05:00",
+ "date": "2026-12-15",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,75 +8,75 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 13 of the lockout: the Braves won't move Acuña, the Royals grab Austin Slater on a minor-league deal, and the international signing period closes Tuesday.",
+ "headline": "Day 14 of the lockout: the union pitches its own playoff reseeding, the Mets keep Iglesias in their back pocket, and the international signing period closes today.",
  "news": [
   {
-   "title": "Braves aren't trading Ronald Acuña Jr.",
-   "source": "FanSided",
+   "title": "Forrest Whitley signs with NPB's SoftBank Hawks",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-14",
-   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making",
-   "note": "Per Alex Anthopoulos's comments to The Athletic, Atlanta isn't open to moving its best player on one of the league's best contracts. The Braves may still re-sign Raisel Iglesias even after adding Evan Phillips (Bowden)."
+   "url": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html",
+   "note": "The former top Astros prospect is staying in Japan, moving to Fukuoka per Yahoo Japan. He made only 14 starts for the Yomiuri Giants in 2026 because of an injury."
   },
   {
-   "title": "Royals sign Austin Slater to a minor-league deal; international signing period ends Dec. 15",
+   "title": "Union proposes its own playoff reseeding",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-14",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-in-favor-of-playoff-reseeding.html",
+   "note": "Per The Athletic's Evan Drellich, the MLBPA wants the top Division Series seed to face the remaining team with the worst record, scrapping the fixed bracket. MLB's version lets top seeds pick their opponents; the cap fight is untouched."
+  },
+  {
+   "title": "Mets could circle back to Raisel Iglesias",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-14",
+   "url": "https://www.mlbtraderumors.com/2026/12/mets-notes-iglesias-vesia-phillips.html",
+   "note": "The Athletic reports New York would have chased Iglesias had it not signed Alex Vesia. Passan had Iglesias seeking $20M for 2027; he's 13 saves from 300."
+  },
+  {
+   "title": "Brewers sign Cody Laweryson to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-14",
+   "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-cody-laweryson.html",
+   "note": "The champs add a right-handed relief flier, per Curt Hogg of the Journal Sentinel. MLBTR adds Milwaukee may listen on Trevor Megill, a free agent after 2027."
+  },
+  {
+   "title": "Rockies sign Trei Cruz to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-14",
+   "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html",
+   "note": "Robert Murray (FanSided) reports the deal for the 28-year-old utility man, who debuted with Detroit in 2026. It includes a big-league camp invite, if camp opens on time."
+  },
+  {
+   "title": "International signing period closes Dec. 15",
    "source": "MLB Trade Rumors",
    "date": "2026-12-14",
    "url": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chat-slater-glasnow.html",
-   "note": "Kansas City adds a righty bat who has historically hit lefties hard, one fewer right-handed outfielder in a market several teams need. Teams have been trading minor leaguers for bonus pool money before the period closes Tuesday."
-  },
-  {
-   "date": "2026-12-14",
-   "note": "Alex Cora's former bench coach, fired with Cora by Boston in April, joins Atlanta's minor-league staff (Cotillo, MassLive; Cano, The Athletic). He was a Twins managerial candidate last winter.",
-   "source": "MLB Trade Rumors",
-   "title": "Braves hire Ramón Vázquez as a minor-league coach",
-   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
-  },
-  {
-   "date": "2026-12-13",
-   "note": "The former Reds All-Star closer gets a camp invite (Feinsand). He spent 2026 in Triple-A with Texas: 2.58 ERA, 28.6% strikeouts, but a 17.6% walk rate.",
-   "source": "MLB Trade Rumors",
-   "title": "Red Sox sign Alexis Diaz to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
-  },
-  {
-   "date": "2026-12-13",
-   "note": "The players' lead negotiator says he's been told owners can 'literally be fined' if they speak out or talk to him. Next bargaining session is Thursday, Dec. 17.",
-   "source": "Dose.ca",
-   "title": "Bruce Meyer: owners can be fined for talking to him",
-   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/"
-  },
-  {
-   "date": "2026-12-13",
-   "note": "The White Sox's Josh Barfield and Guardians' Matt Forman are in the second round; a hire waits on Kroenke's purchase being approved in early January. Nine teams, Cubs included, owe a record $502.9M in luxury tax.",
-   "source": "MLB Trade Rumors",
-   "title": "Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
-   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html"
+   "note": "Teams have been swapping minor leaguers for bonus-pool money ahead of the deadline, and more of those deals could land before it closes."
   }
  ],
  "sources": [
   {
-   "title": "FanSided (Rotman): Acuña isn't going anywhere; a Cubs-Happ reunion in the making (Dec. 14)",
-   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making"
+   "title": "Forrest Whitley signs with NPB's SoftBank Hawks",
+   "url": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html"
   },
   {
-   "title": "MLBTR: The Opener: Player Chat, Slater, Glasnow (Dec. 14)",
+   "title": "Union proposes its own playoff reseeding",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-in-favor-of-playoff-reseeding.html"
+  },
+  {
+   "title": "Mets could circle back to Raisel Iglesias",
+   "url": "https://www.mlbtraderumors.com/2026/12/mets-notes-iglesias-vesia-phillips.html"
+  },
+  {
+   "title": "Brewers sign Cody Laweryson to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-cody-laweryson.html"
+  },
+  {
+   "title": "Rockies sign Trei Cruz to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html"
+  },
+  {
+   "title": "International signing period closes Dec. 15",
    "url": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chat-slater-glasnow.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Braves hire Ramón Vázquez as a minor-league coach",
-   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Red Sox sign Alexis Diaz to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
-  },
-  {
-   "title": "Dose.ca: Bruce Meyer: owners can be fined for talking to him",
-   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/"
-  },
-  {
-   "title": "MLB Trade Rumors: Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
-   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html"
   }
  ]
 }
