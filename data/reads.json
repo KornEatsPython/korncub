@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "CubsHQ",
+   "source": "FanSided",
+   "author": "Zachary Rotman",
+   "date": "2026-12-14",
+   "title": "MLB Rumors: Ronald Acuña Jr. trade reality and a Cubs reunion in the making",
+   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making",
+   "take": "Recycles Bowden's best-fits list into a Happ reunion case: best left fielder left outside Arozarena, but 32, coming off one of his worst years, weak against lefties and empty in October. The conclusion, a short platoon deal or move on, is exactly right. There's no new reporting here, just a sound frame on old news.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-14",
+   "title": "Zeferjahn's Mechanics and Upside, Release Points, Tornados, Ichiro, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/",
+   "take": "The useful part is the Zeferjahn deep dive: elite results when he threw strikes, and an arm angle that wandered by nearly 17 degrees in one outing. Taylor admits he flips daily on whether the pen needs another late-inning arm. The data answers that for him: you don't build the ninth around a delivery that isn't fixed yet.",
+   "verdict": "Strong"
+  },
+  {
    "author": "Dustin Riese",
    "date": "2026-12-13",
+   "source": "CubsHQ",
+   "take": "Argues an 81-81 Houston could sell Hader's last two years and that Kevin Alcántara should get it done, with Counsell's Milwaukee history as the hook. The 1.01 ERA is real, but the piece waves off a strikeout rate down nearly three per nine and never reckons with a $19M AAV against a team trying to stay under $244M. Closer need: right. Target and price: wishful.",
    "title": "Why the Cubs should revisit a trade for Josh Hader",
    "url": "https://cubshq.com/cubs-baseball/story/why-the-cubs-should-revisit-a-trade-for-josh-hader-25674",
-   "take": "Argues an 81-81 Houston could sell Hader's last two years and that Kevin Alcántara should get it done, with Counsell's Milwaukee history as the hook. The 1.01 ERA is real, but the piece waves off a strikeout rate down nearly three per nine and never reckons with a $19M AAV against a team trying to stay under $244M. Closer need: right. Target and price: wishful.",
    "verdict": "Half right"
   },
   {
@@ -35,24 +53,6 @@
    "title": "Odds of a Happ Reunion? Cubs Add Catching Depth, Sports Cards, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/",
    "verdict": "Soft"
-  },
-  {
-   "author": "Jeremy Nielsen",
-   "date": "2026-12-12",
-   "source": "SB Nation (Pinstripe Alley, via Yahoo)",
-   "take": "Argues Manfred's open letter is PR aimed at the wrong audience: the union, not fans, has to agree to a cap, and it has said it won't. Leans on The Athletic's anonymous owner and lawyer quotes that it's about money, not competitive balance. Holds up. For Cubs fans the practical point is that a cap fight this public doesn't end by Christmas.",
-   "title": "MLB's misguided lockout strategy is not 'for the fans'",
-   "url": "https://sports.yahoo.com/mlb/articles/mlb-misguided-lockout-strategy-not-180000322.html",
-   "verdict": "Strong"
-  },
-  {
-   "author": "Mark Polishuk",
-   "date": "2026-12-12",
-   "source": "MLB Trade Rumors",
-   "take": "A clean accounting of the 2026 bill: nine payors, a record total, and the Cubs over the line for the first time and just past the $264M tier. The value is in the consequences it spells out: the Rogers QF penalty and the Suzuki comp pick sliding after the fourth round. It explains the 2027 budget better than anything the front office has said.",
-   "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
-   "url": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
-   "verdict": "Must read"
   }
  ],
  "column": {
@@ -267,6 +267,11 @@
    },
    {
     "items": [
+     {
+      "name": "O'Neill minor-league signing (catcher)",
+      "grade": "C",
+      "note": "Fine Iowa depth. Another upper-minors catcher instead of paying Kelly."
+     },
      {
       "grade": "C+",
       "name": "Crossing the tax in 2026 (first-time payor, past the $264M tier)",
@@ -542,7 +547,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 14 (morning): Day 13 of the lockout; one more session Dec. 17, then a holiday break. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 14 (evening): Day 13 of the lockout; one more session Dec. 17, then a holiday break. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -564,6 +569,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "FanSided (Rotman): Acuña isn't going anywhere; a Cubs-Happ reunion in the making (Dec. 14)",
+   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making"
+  },
+  {
+   "title": "Bleacher Nation (Taylor): Zeferjahn's mechanics and upside, and other Cubs Bullets (Dec. 14)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
+  },
   {
    "title": "ChiCitySports: Chicago Cubs' latest minor league moves may reveal catching plans",
    "url": "https://www.chicitysports.com/chicago-cubs-latest-minor-league-moves-catcher-owen-ayers-miguel-amaya-2027/"
@@ -665,5 +678,5 @@
    "url": "https://www.dailyherald.com/2026/12/02/mlb-owners-lockout-day-one/"
   }
  ],
- "updatedAt": "2026-12-14T09:55-05:00"
+ "updatedAt": "2026-12-14T22:55-05:00"
 }

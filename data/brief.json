@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Monday, Day 13 of the lockout: another quiet weekend, no Cubs move bigger than a minor-league catcher, and the same five holes waiting for the thaw.",
+ "headline": "Monday night, Day 13 of the lockout: no Cubs move today, just more Happ-reunion talk and the same five holes waiting for the thaw.",
  "injuries": [
   {
    "id": 690990,
@@ -208,7 +208,7 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "No change since Thursday's session moved nothing on the cap; the union rejected 154 games and a best-of-seven Division Series. Next session is Thursday, Dec. 17, then a holiday break (MLBTR, via ESPN's Jesse Rogers). Bruce Meyer, leading the players' side, says he's been told owners can be fined for talking to him (Dec. 13). House members want Manfred's answers on league finances by Dec. 23 (Drellich).",
+  "No change since Thursday's session moved nothing on the cap; the union rejected 154 games and a best-of-seven Division Series. Next session is Thursday, Dec. 17, then a holiday break (MLBTR, via ESPN's Jesse Rogers). Bruce Meyer, leading the players' side, says he's been told owners can be fined for talking to him (Dec. 13). House members want Manfred's answers on league finances by Dec. 23 (Drellich). The international signing period closes Tuesday, Dec. 15 (MLBTR).",
   "Rule 5 is done: the Cubs took catcher Connor Charping (Mariners) and righty Naoel Mejia (Phillies), and lost Ben Cowles, David Bracho, Yenrri Rojas, Christian Olivo and Andy Garriola. Kenyi Perez, Baseball America's 'most likely' Cub, went unpicked (MLB.com; MLBTR).",
   "CBS's Mike Axisa predicts a Conforto reunion as the lefty half of a corner-outfield platoon (Dec. 11). The Athletic's Jim Bowden puts the Cubs among Happ's four best fits, and Patrick Mooney won't rule out a reunion (Dec. 12). Iglesias (ESPN's best fit: Cubs), Kelly and Happ are all still unsigned.",
   "Still open when it thaws: a third starter, catcher, left field, DH and a closer. Dates: Hall of Fame results Jan. 19, pitchers and catchers Feb. 9, spring games Feb. 19, Opening Day March 25 vs. Cleveland."
@@ -597,7 +597,7 @@
    "num": "25",
    "bats": "R",
    "thr": "R",
-   "age": 29,
+   "age": 30,
    "status": "Active",
    "stats": {
     "avg": 0.0,
@@ -692,6 +692,18 @@
   }
  ],
  "sources": [
+  {
+   "title": "FanSided (Rotman): Acuña isn't going anywhere; a Cubs-Happ reunion in the making (Dec. 14)",
+   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making"
+  },
+  {
+   "title": "Bleacher Nation (Taylor): Zeferjahn's mechanics and upside, and other Cubs Bullets (Dec. 14)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
+  },
+  {
+   "title": "MLBTR: The Opener: Player Chat, Slater, Glasnow (Dec. 14)",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chat-slater-glasnow.html"
+  },
   {
    "title": "CubsHQ (Riese): Why the Cubs should revisit a trade for Josh Hader (Dec. 13)",
    "url": "https://cubshq.com/cubs-baseball/story/why-the-cubs-should-revisit-a-trade-for-josh-hader-25674"
@@ -862,6 +874,23 @@
  "stove": {
   "items": [
    {
+    "call": "Rotman gets the shape right: a short platoon deal or nothing. Mooney leaving the door open changes nothing about the price. One cheap year or walk; Conforto is the cheaper lefty bat and Shaw is the cheaper glove.",
+    "date": "2026-12-14",
+    "detail": "Unsigned at the lockout despite sources expecting a deal by Tuesday night (Trueblood, Dec. 2). Toronto, last in runs and homers in 2026, has interest (Bannon, The Athletic). Jesse Rogers (ESPN) said his next deal wouldn't be with Chicago. Update Dec. 12: Jim Bowden (The Athletic) lists the Cubs among the four best fits for Happ, with the Blue Jays, Reds and Mariners (via Heavy). Happ, 32, hit .218/.326/.412 with 24 homers in 156 games and owns four Gold Gloves. Update Dec. 12: Patrick Mooney (The Athletic) said he won't rule out a Happ reunion with the Cubs (via Bleacher Nation, Dec. 13). Update Dec. 14: FanSided's Zachary Rotman, building on Bowden's list, calls Happ the best left-field option available not named Randy Arozarena and says a short-term deal in a platoon role 'would be wise'; otherwise the Cubs should try someone else. He notes Happ struggled against lefties in 2026 and hasn't hit in the postseason.",
+    "heat": "Cold",
+    "id": 664023,
+    "kind": "Free agents",
+    "name": "Ian Happ (free agent)"
+   },
+   {
+    "call": "Right priority, wrong conclusion, and Taylor just showed why. Betting the late innings on Zeferjahn finding one arm slot over a lockout winter is hope, not a plan. One one-year closer, Iglesias if he's still there, costs no picks and no third year. Do both.",
+    "date": "2026-12-14",
+    "detail": "Matthew Trueblood (North Side Baseball, Dec. 7): Justin Lawrence, a minor-league signing with a 5.34 career ERA over 236 games, is probably the last semi-significant bullpen add before Opening Day. The Cubs never considered David Bednar or Adrián Morejón because of the draft picks and their reluctance to bid high dollars and multiple years on relievers. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal. They see Yarbrough as a left-handed Colin Rea. Projected pen: Palencia, Zeferjahn and Shelby Miller from the right, Yarbrough and Rolison from the left, then Webb, Maton and Martin; Hodge, Wiggins and maybe Brown later. Any money left goes to a starter. Update Dec. 14: Brett Taylor (Bleacher Nation) says he can't tell whether the Cubs will be aggressive in the bullpen after the lockout, and that they'll be rooting hard for internal options. He singles out Ryan Zeferjahn: when he was throwing strikes, mostly before the trade, only Misiorowski and Mason Miller matched his results, but a breakdown Taylor shares shows his arm angle ranged from 26.7 to 43.5 degrees across 15 four-seamers in his final Angels outing. Taylor's offseason to-do for him: a repeatable delivery and the right pitch mix.",
+    "heat": "Warm",
+    "kind": "Front office",
+    "name": "Bullpen shopping may already be over (Trueblood)"
+   },
+   {
     "call": "A real, small edge: the Padres and Brewers don't have a $175M third baseman running a training camp. It doesn't change Horton's timeline (second half at the earliest), but it keeps the rehab arms and the new guys around each other until the doors reopen.",
     "date": "2026-12-13",
     "detail": "With 40-man players barred from club facilities, Cubs players are training at Club Nemesis, Alex Bregman's Arizona facility, and Cade Horton has been seen there rehabbing from his UCL revision (Brett Taylor, Bleacher Nation, Dec. 9). Prospects outside the lockout are welcome too. Bleacher Nation also notes the Cubs are open to hitting-coach candidates. Update Dec. 13: Porter Hodge (UCL, mid-2027 timeline) is also working out with Bregman and other Cubs at Nemesis Baseball in Arizona (Bleacher Nation).",
@@ -887,12 +916,12 @@
     "name": "Reid Detmers (trade idea, Angels)"
    },
    {
-    "kind": "Ideas floated",
-    "name": "Josh Hader (trade idea, Astros)",
-    "heat": "Cold",
+    "call": "Wrong shape for this budget. Two years of a near-$19M AAV eats more than the whole ~$15M of room under $244M, and the strikeout rate dropped by almost three per nine. If Houston really dumps him for Alcántara, fine, but Iglesias on one year is the cleaner closer buy.",
     "date": "2026-12-13",
     "detail": "Dustin Riese (CubsHQ, Dec. 13) argues the Cubs should revisit a Hader trade once the lockout ends: Houston went 81-81, has lost Bryan Abreu and Steven Okert, and has two years left on his five-year, $95M deal. Hader, 32, posted a 1.01 ERA with 26 saves in 44 games in 2026 (55 strikeouts, 15 walks), with his fastball now around 95. Riese floats Kevin Alcántara as the price and leans on Counsell's history with Hader in Milwaukee. No reporter has tied the Cubs to Hader this winter.",
-    "call": "Wrong shape for this budget. Two years of a near-$19M AAV eats more than the whole ~$15M of room under $244M, and the strikeout rate dropped by almost three per nine. If Houston really dumps him for Alcántara, fine, but Iglesias on one year is the cleaner closer buy."
+    "heat": "Cold",
+    "kind": "Ideas floated",
+    "name": "Josh Hader (trade idea, Astros)"
    },
    {
     "call": "This is the real reason for the $244M line in 2027: a repeat payor pays higher rates, and the picks already went out the door for Rogers. Fine as a one-year reset. Not fine if 'stay under' becomes the excuse for skipping Kelly and a closer while $15M sits unused.",
@@ -909,15 +938,6 @@
     "heat": "Warm",
     "kind": "Front office",
     "name": "Matt Talarico leaves for the A's"
-   },
-   {
-    "call": "Mooney leaving the door open changes nothing about the price. One year at a discount or walk; Conforto is the cheaper lefty bat and Shaw is the cheaper glove.",
-    "date": "2026-12-12",
-    "detail": "Unsigned at the lockout despite sources expecting a deal by Tuesday night (Trueblood, Dec. 2). Toronto, last in runs and homers in 2026, has interest (Bannon, The Athletic). Jesse Rogers (ESPN) said his next deal wouldn't be with Chicago. Update Dec. 12: Jim Bowden (The Athletic) lists the Cubs among the four best fits for Happ, with the Blue Jays, Reds and Mariners (via Heavy). Happ, 32, hit .218/.326/.412 with 24 homers in 156 games and owns four Gold Gloves. Update Dec. 12: Patrick Mooney (The Athletic) said he won't rule out a Happ reunion with the Cubs (via Bleacher Nation, Dec. 13).",
-    "heat": "Cold",
-    "id": 664023,
-    "kind": "Free agents",
-    "name": "Ian Happ (free agent)"
    },
    {
     "call": "Fine. A reliever who couldn't throw strikes at Iowa for a big-framed Double-A infielder with power upside. Organizational filler, no 2027 impact.",
@@ -999,14 +1019,6 @@
     "id": 807713,
     "kind": "Ideas floated",
     "name": "Matt Shaw for Will Warren or Ryan Weathers (trade idea, Yankees)"
-   },
-   {
-    "call": "Right priority, wrong conclusion. A starter does come first. But this is the same pen that blew 28 saves, with a rehabbing Miller promoted to the late innings. One one-year closer, Iglesias if he's still there, costs no picks and no third year. Do both.",
-    "date": "2026-12-07",
-    "detail": "Matthew Trueblood (North Side Baseball, Dec. 7): Justin Lawrence, a minor-league signing with a 5.34 career ERA over 236 games, is probably the last semi-significant bullpen add before Opening Day. The Cubs never considered David Bednar or Adrián Morejón because of the draft picks and their reluctance to bid high dollars and multiple years on relievers. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal. They see Yarbrough as a left-handed Colin Rea. Projected pen: Palencia, Zeferjahn and Shelby Miller from the right, Yarbrough and Rolison from the left, then Webb, Maton and Martin; Hodge, Wiggins and maybe Brown later. Any money left goes to a starter.",
-    "heat": "Warm",
-    "kind": "Front office",
-    "name": "Bullpen shopping may already be over (Trueblood)"
    },
    {
     "call": "Right on Bochy and Baker. Piniella going from 11 votes to 7 is the surprise and the miss: two-time Cubs division winner, 1990 champion, 116 wins in Seattle. Maddon under five votes says the committee still sees 2016 as one great October, not a Hall of Fame career.",
@@ -1133,7 +1145,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Monday, Day 13 of the lockout. The weekend's only Cubs move was a minor-league deal for catcher Matt O'Neill (Montemurro), read as Iowa depth that clears a path for Owen Ayers. The rest is talk: CubsHQ wants a Josh Hader trade, Cubbies Crib and The Athletic keep a Happ reunion alive, and the Angels' GM search (Forman and Barfield in round two) is the clock on any Detmers deal. Around the league it's minor-league deals only: Alexis Diaz to Boston, Kloffenstein to Colorado. One more bargaining session Thursday, Dec. 17, then a holiday break. The call hasn't changed: when it thaws, trade Shaw for a controllable arm, spend the ~$15M on Kelly and a one-year closer, Iglesias first, and bring Conforto back cheap."
+  "summary": "Monday, Day 13 of the lockout, and nothing moved for the Cubs. The talk is all Ian Happ: FanSided's Zachary Rotman calls a short platoon deal 'wise' off Bowden's best-fits list, on top of Mooney not ruling it out. Bleacher Nation's Brett Taylor isn't sure the Cubs will be aggressive in the bullpen and points at Ryan Zeferjahn's wandering arm angle as the internal fix they're counting on. Around the league: Austin Slater to the Royals on a minor-league deal, and the international signing period closes Tuesday. One more bargaining session Thursday, Dec. 17, then a holiday break. The call hasn't changed: when it thaws, trade Shaw for a controllable arm, spend the ~$15M on Kelly and a one-year closer, Iglesias first, and bring Conforto back cheap. Happ only on one cheap year."
  },
- "updatedAt": "2026-12-14T09:55-05:00"
+ "updatedAt": "2026-12-14T22:55-05:00"
 }

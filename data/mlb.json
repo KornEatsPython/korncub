@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:39-05:00",
+ "updatedAt": "2026-12-14T22:39-05:00",
  "date": "2026-12-14",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,45 +8,60 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 13 of the lockout: no games, no big-league deals, and the union's Bruce Meyer says owners can be fined just for talking to him.",
+ "headline": "Day 13 of the lockout: the Braves won't move Acuña, the Royals grab Austin Slater on a minor-league deal, and the international signing period closes Tuesday.",
  "news": [
   {
-   "title": "Braves hire Ramón Vázquez as a minor-league coach",
+   "title": "Braves aren't trading Ronald Acuña Jr.",
+   "source": "FanSided",
+   "date": "2026-12-14",
+   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making",
+   "note": "Per Alex Anthopoulos's comments to The Athletic, Atlanta isn't open to moving its best player on one of the league's best contracts. The Braves may still re-sign Raisel Iglesias even after adding Evan Phillips (Bowden)."
+  },
+  {
+   "title": "Royals sign Austin Slater to a minor-league deal; international signing period ends Dec. 15",
    "source": "MLB Trade Rumors",
    "date": "2026-12-14",
-   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html",
-   "note": "Alex Cora's former bench coach, fired with Cora by Boston in April, joins Atlanta's minor-league staff (Cotillo, MassLive; Cano, The Athletic). He was a Twins managerial candidate last winter."
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chat-slater-glasnow.html",
+   "note": "Kansas City adds a righty bat who has historically hit lefties hard, one fewer right-handed outfielder in a market several teams need. Teams have been trading minor leaguers for bonus pool money before the period closes Tuesday."
   },
   {
+   "date": "2026-12-14",
+   "note": "Alex Cora's former bench coach, fired with Cora by Boston in April, joins Atlanta's minor-league staff (Cotillo, MassLive; Cano, The Athletic). He was a Twins managerial candidate last winter.",
+   "source": "MLB Trade Rumors",
+   "title": "Braves hire Ramón Vázquez as a minor-league coach",
+   "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "The former Reds All-Star closer gets a camp invite (Feinsand). He spent 2026 in Triple-A with Texas: 2.58 ERA, 28.6% strikeouts, but a 17.6% walk rate.",
+   "source": "MLB Trade Rumors",
    "title": "Red Sox sign Alexis Diaz to a minor-league deal",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-13",
-   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
-   "note": "The former Reds All-Star closer gets a camp invite (Feinsand). He spent 2026 in Triple-A with Texas: 2.58 ERA, 28.6% strikeouts, but a 17.6% walk rate."
+   "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
   },
   {
-   "title": "Bruce Meyer: owners can be fined for talking to him",
+   "date": "2026-12-13",
+   "note": "The players' lead negotiator says he's been told owners can 'literally be fined' if they speak out or talk to him. Next bargaining session is Thursday, Dec. 17.",
    "source": "Dose.ca",
-   "date": "2026-12-13",
-   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/",
-   "note": "The players' lead negotiator says he's been told owners can 'literally be fined' if they speak out or talk to him. Next bargaining session is Thursday, Dec. 17."
+   "title": "Bruce Meyer: owners can be fined for talking to him",
+   "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/"
   },
   {
-   "title": "Rockies sign Adam Kloffenstein to a minor-league deal",
+   "date": "2026-12-13",
+   "note": "The White Sox's Josh Barfield and Guardians' Matt Forman are in the second round; a hire waits on Kroenke's purchase being approved in early January. Nine teams, Cubs included, owe a record $502.9M in luxury tax.",
    "source": "MLB Trade Rumors",
-   "date": "2026-12-13",
-   "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html",
-   "note": "The 26-year-old righty gets a camp invite (Nightengale). One career MLB inning; 4.89 ERA in 24 Triple-A starts for the Yankees in 2026."
-  },
-  {
    "title": "Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-13",
-   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html",
-   "note": "The White Sox's Josh Barfield and Guardians' Matt Forman are in the second round; a hire waits on Kroenke's purchase being approved in early January. Nine teams, Cubs included, owe a record $502.9M in luxury tax."
+   "url": "https://mlbtraderumors.com/2026/12/the-opener-luxury-tax-athletics-angels.html"
   }
  ],
  "sources": [
+  {
+   "title": "FanSided (Rotman): Acuña isn't going anywhere; a Cubs-Happ reunion in the making (Dec. 14)",
+   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making"
+  },
+  {
+   "title": "MLBTR: The Opener: Player Chat, Slater, Glasnow (Dec. 14)",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-player-chat-slater-glasnow.html"
+  },
   {
    "title": "MLB Trade Rumors: Braves hire Ramón Vázquez as a minor-league coach",
    "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
@@ -58,10 +73,6 @@
   {
    "title": "Dose.ca: Bruce Meyer: owners can be fined for talking to him",
    "url": "https://dose.ca/2026/12/13/mlb-in-brief-owners-face-fines-alexis-diaz-in-boston/"
-  },
-  {
-   "title": "MLB Trade Rumors: Rockies sign Adam Kloffenstein to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html"
   },
   {
    "title": "MLB Trade Rumors: Angels' GM search down to Barfield and Forman; record $502.9M tax bill",
