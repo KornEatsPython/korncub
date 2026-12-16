@@ -1,21 +1,21 @@
 {
  "articles": [
   {
-   "source": "MLB Trade Rumors",
    "author": "Darragh McDonald",
    "date": "2026-12-15",
+   "source": "MLB Trade Rumors",
+   "take": "Relays Mooney and Sharma's Athletic roster projection: starter trade talks resume after the lockout, Shaw and Ramírez both came up, a stronger bench and a veteran late-inning reliever are on the list. The useful part is MLBTR's own math: only Mize and Ray are left among free-agent starters, so it's a trade or nothing. Holds up; it's reporting, not opinion, and it confirms the plan.",
    "title": "Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
    "url": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html",
-   "take": "Relays Mooney and Sharma's Athletic roster projection: starter trade talks resume after the lockout, Shaw and Ramírez both came up, a stronger bench and a veteran late-inning reliever are on the list. The useful part is MLBTR's own math: only Mize and Ray are left among free-agent starters, so it's a trade or nothing. Holds up; it's reporting, not opinion, and it confirms the plan.",
    "verdict": "Must read"
   },
   {
-   "source": "Bleacher Nation",
    "author": "Brett Taylor",
    "date": "2026-12-15",
+   "source": "Bleacher Nation",
+   "take": "Boyd says the Cubs were still in his market; Taylor guesses they wanted him cheaper or later and concludes a third starter is now a certainty. The conclusion is right. The charitable read of why they lost him is too charitable: a $13M one-year deal for a lefty they knew was exactly the kind of buy their budget allows.",
    "title": "The Cubs Were Still Involved on Matthew Boyd Before He Signed with the Rays",
    "url": "https://www.bleachernation.com/cubs/2026/12/15/the-cubs-were-still-involved-on-matthew-boyd-before-he-signed-with-the-rays",
-   "take": "Boyd says the Cubs were still in his market; Taylor guesses they wanted him cheaper or later and concludes a third starter is now a certainty. The conclusion is right. The charitable read of why they lost him is too charitable: a $13M one-year deal for a lefty they knew was exactly the kind of buy their budget allows.",
    "verdict": "Half right"
   },
   {
@@ -658,5 +658,5 @@
    "url": "https://cubbiescrib.com/cubs-may-come-to-regret-the-one-move-they-didnt-make-before-mlb-lockout"
   }
  ],
- "updatedAt": "2026-12-15T22:46-05:00"
+ "updatedAt": "2026-12-16T09:55-05:00"
 }

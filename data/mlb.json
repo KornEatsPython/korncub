@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T22:39-05:00",
- "date": "2026-12-15",
+ "updatedAt": "2026-12-16T09:39-05:00",
+ "date": "2026-12-16",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,42 +8,42 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 14 of the lockout: no bargaining until Thursday, so the action is fringe players fleeing to Japan and the A's getting sued in Las Vegas.",
+ "headline": "Day 15 of the lockout: no games until Feb. 19 at the earliest, one bargaining session left before the holidays, and Olney says the owners will lose games for a cap.",
  "news": [
   {
-   "title": "Nelson Velázquez and Yanquiel Fernández sign in Japan",
+   "date": "2026-12-15",
+   "note": "Velázquez signed a one-year deal with Yokohama DeNA; Fernández went to Hiroshima on one year with a 2028 club option (Francys Romero). With 40-man deals frozen, fringe big leaguers are taking guaranteed NPB money.",
    "source": "RotoWire",
-   "date": "2026-12-15",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents",
-   "note": "Velázquez signed a one-year deal with Yokohama DeNA; Fernández went to Hiroshima on one year with a 2028 club option (Francys Romero). With 40-man deals frozen, fringe big leaguers are taking guaranteed NPB money."
+   "title": "Nelson Velázquez and Yanquiel Fernández sign in Japan",
+   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
   },
   {
-   "title": "Chris Bassitt plans to pitch in 2027",
+   "date": "2026-12-15",
+   "note": "Bassitt, unsigned entering the lockout, plans to keep pitching, per Josh Tolentino of the Baltimore Sun. He's one of the few veteran starters left once the freeze ends.",
    "source": "RotoWire / Baltimore Sun",
-   "date": "2026-12-15",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents",
-   "note": "Bassitt, unsigned entering the lockout, plans to keep pitching, per Josh Tolentino of the Baltimore Sun. He's one of the few veteran starters left once the freeze ends."
+   "title": "Chris Bassitt plans to pitch in 2027",
+   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
   },
   {
-   "title": "Bally's sues the Athletics over the Las Vegas stadium",
+   "date": "2026-12-15",
+   "note": "Bally's filed suit claiming the A's are unfairly blaming it for interfering with stadium construction; much of the filing is redacted. Reds Hall of Famer Leo Cárdenas died at 87.",
    "source": "NSE Sport",
-   "date": "2026-12-15",
-   "url": "https://nsesport.com/article/mlb-faces-uncertainty-as-lockout-drags-on-and-union-rejects-shorter-season-proposal",
-   "note": "Bally's filed suit claiming the A's are unfairly blaming it for interfering with stadium construction; much of the filing is redacted. Reds Hall of Famer Leo Cárdenas died at 87."
+   "title": "Bally's sues the Athletics over the Las Vegas stadium",
+   "url": "https://nsesport.com/article/mlb-faces-uncertainty-as-lockout-drags-on-and-union-rejects-shorter-season-proposal"
   },
   {
-   "title": "Lockout talks: one more session Thursday, then a holiday break",
+   "date": "2026-12-15",
+   "note": "The sides have met once since Dec. 2; progress is limited to discipline and PED investigations. The cap remains the wall, and the union now favors reseeding after the first round.",
    "source": "Athletics Nation",
-   "date": "2026-12-15",
-   "url": "https://www.athleticsnation.com/athletics-news/111857/elephant-rumblings-day-14-of-the-lockout",
-   "note": "The sides have met once since Dec. 2; progress is limited to discipline and PED investigations. The cap remains the wall, and the union now favors reseeding after the first round."
+   "title": "Lockout talks: one more session Thursday, then a holiday break",
+   "url": "https://www.athleticsnation.com/athletics-news/111857/elephant-rumblings-day-14-of-the-lockout"
   },
   {
-   "title": "Forrest Whitley signs with SoftBank",
-   "source": "MLB Trade Rumors",
    "date": "2026-12-14",
-   "url": "https://www.mlbtraderumors.com/transactions",
-   "note": "Whitley leaves Yomiuri for the Fukuoka SoftBank Hawks after a 14-start, injury-shortened 2026. Same day, the Brewers signed reliever Cody Laweryson to a minor-league deal with a camp invite."
+   "note": "Whitley leaves Yomiuri for the Fukuoka SoftBank Hawks after a 14-start, injury-shortened 2026. Same day, the Brewers signed reliever Cody Laweryson to a minor-league deal with a camp invite.",
+   "source": "MLB Trade Rumors",
+   "title": "Forrest Whitley signs with SoftBank",
+   "url": "https://www.mlbtraderumors.com/transactions"
   }
  ],
  "sources": [
