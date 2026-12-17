@@ -6,14 +6,14 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings +2200 (CBS, Dec. 10), unchanged for a week; Betfirm's five-book board has +2000 to +2200, Kalshi about 5 cents all-in. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and it can't change until the lockout ends.",
+    "note": "DraftKings +2200 (CBS, Dec. 14), unchanged for two weeks; the five-book middle is +2000 (Boyd's Bets, Dec. 15) and Kalshi asks 5.2 cents. Still no: the rotation behind Rogers and Itoh is Cabrera, Steele and Assad, and it can't change until the lockout ends.",
     "odds": "+2200"
    },
    {
     "call": "Pass",
     "implied": "8.3%",
     "market": "Cubs to win 2027 NL pennant",
-    "note": "TheSpread's live board (Dec. 9): Dodgers +205, Brewers +350, Mets +650, Padres and Phillies +1000, Cubs and Braves +1100. Roughly double their title price, which is the right ratio. No edge until the third starter is real.",
+    "note": "Bovada via LVSB (updated Dec. 16): Dodgers +205, Brewers +350, Mets +650, Phillies and Padres +1000, Cubs and Braves +1100. Roughly double their title price, which is the right ratio. No edge until the third starter is real.",
     "odds": "+1100"
    },
    {
@@ -27,7 +27,7 @@
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "DraftKings +500 (CBS, Dec. 10), unchanged since the lockout. They added Soroka; still priced like a juggernaut. No value.",
+    "note": "DraftKings +500 (CBS, Dec. 14); the five-book middle is +550 (Boyd's Bets, Dec. 15). Still priced like a juggernaut. No value.",
     "odds": "+500"
    },
    {
@@ -45,7 +45,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Day 15 of the lockout and the board hasn't moved: DraftKings has the Cubs +2200 to win it all (CBS, Dec. 10), +1100 for the pennant and +270 for the division (Bovada via LVSB, updated Dec. 11). Olney's read that owners will lose games for a cap pushes the trade window to February; nothing to bet until the arm is real.",
+  "note": "Day 16 of the lockout and the board still hasn't moved: DraftKings has the Cubs +2200 to win it all (CBS, Dec. 14), the five-book middle is +2000 (Boyd's Bets, Dec. 15), Bovada +1100 for the pennant (LVSB, Dec. 16) and +270 for the division. Kalshi is about 5 cents. Nothing to bet until the arm is real.",
   "status": "Posted"
  },
  "market": null,
@@ -54,12 +54,24 @@
  "props": [],
  "sources": [
   {
-   "title": "LVSB: 2027 MLB divisions odds (Bovada; updated Dec. 11)",
-   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-divisions-odds"
+   "title": "Boyd's Bets: 2027 World Series odds, five-book middle (Dec. 15)",
+   "url": "https://www.boydsbets.com/odds-to-win-the-world-series/"
   },
   {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 10)",
+   "title": "LVSB: 2027 National League odds (Bovada; updated Dec. 16)",
+   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-national-league-odds"
+  },
+  {
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 14)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+  },
+  {
+   "title": "PredictionBetting: Kalshi and Polymarket World Series board (Dec. 17)",
+   "url": "https://predictionbetting.com/mlb/world-series/"
+  },
+  {
+   "title": "LVSB: 2027 MLB divisions odds (Bovada; updated Dec. 11)",
+   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-divisions-odds"
   },
   {
    "title": "MLB.com (Feinsand): First post-lockout bargaining session (Dec. 10)",
@@ -112,19 +124,7 @@
   {
    "title": "FOX Sports: Chicago Cubs odds (Nov. 29)",
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
-  },
-  {
-   "title": "FOX Sports: 2027 World Series odds (DraftKings, Nov. 22)",
-   "url": "https://www.foxsports.com/stories/mlb/2027-world-series-odds"
-  },
-  {
-   "title": "MLB.com: Itoh reaches deal with Cubs",
-   "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
-  },
-  {
-   "title": "North Side Baseball (Trueblood, Nov. 27): who's left for the Cubs",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/whos-left-for-cubs-to-pursue-after-latest-flurry-of-starters-go-elsewhere-r3592"
   }
  ],
- "updatedAt": "2026-12-16T22:47-05:00"
+ "updatedAt": "2026-12-17T09:58-05:00"
 }

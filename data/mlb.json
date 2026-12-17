@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T22:40-05:00",
- "date": "2026-12-16",
+ "updatedAt": "2026-12-17T09:40-05:00",
+ "date": "2026-12-17",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,75 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 15 of the lockout: no games until Feb. 19 at the earliest, Thursday's bargaining session is the last before the holidays, and Japan keeps winning the free-agent market by default.",
+ "headline": "Day 16 of the lockout: the last bargaining session of the year is today, a player rep calls the first one 'a 15-minute Zoom,' and Paul Skenes says he wants free agency.",
  "news": [
   {
+   "title": "MLB and the union meet today for the last time before the holidays",
+   "source": "SportsToday",
+   "date": "2026-12-17",
+   "url": "https://sportstoday.fyi/news/mlb-and-players-meet-again-thursday-with-salary-cap-still-dividing-lockout-talks",
+   "note": "Thursday's session in New York is the second since the lockout began and the last of the year, per MLB.com's Mark Feinsand. The union still won't discuss the cap, and Manfred keeps citing a $451 million payroll gap."
+  },
+  {
+   "title": "Whitlock: last week's talks were 'a 15-minute Zoom'",
+   "source": "RotoBaller / MassLive",
    "date": "2026-12-16",
-   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post, via RotoWire).",
-   "source": "RotoWire / New York Post",
-   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
-   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
+   "url": "https://www.rawchili.com/mlb/876303/",
+   "note": "Red Sox reliever Garrett Whitlock told MassLive's Chris Cotillo that basically zero progress has been made toward ending the lockout."
   },
   {
-   "date": "2026-12-15",
-   "note": "Velázquez signed a one-year deal with Yokohama DeNA; Fernández went to Hiroshima on one year with a 2028 club option (Francys Romero). With 40-man deals frozen, fringe big leaguers are taking guaranteed NPB money.",
-   "source": "RotoWire",
-   "title": "Nelson Velázquez and Yanquiel Fernández sign in Japan",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
+   "title": "Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
+   "source": "Bleacher Nation",
+   "date": "2026-12-16",
+   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/",
+   "note": "Skenes said he probably wouldn't have taken a Mason Miller-style extension from Pittsburgh. He has three years of arbitration left and posted a 3.82 ERA and 4.2 WAR in 2026."
   },
   {
-   "date": "2026-12-15",
-   "note": "Bassitt, unsigned entering the lockout, plans to keep pitching, per Josh Tolentino of the Baltimore Sun. He's one of the few veteran starters left once the freeze ends.",
-   "source": "RotoWire / Baltimore Sun",
-   "title": "Chris Bassitt plans to pitch in 2027",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "Bally's filed suit claiming the A's are unfairly blaming it for interfering with stadium construction; much of the filing is redacted. Reds Hall of Famer Leo Cárdenas died at 87.",
-   "source": "NSE Sport",
-   "title": "Bally's sues the Athletics over the Las Vegas stadium",
-   "url": "https://nsesport.com/article/mlb-faces-uncertainty-as-lockout-drags-on-and-union-rejects-shorter-season-proposal"
-  },
-  {
-   "date": "2026-12-15",
-   "note": "The sides have met once since Dec. 2; progress is limited to discipline and PED investigations. The cap remains the wall, and the union now favors reseeding after the first round.",
-   "source": "Athletics Nation",
-   "title": "Lockout talks: one more session Thursday, then a holiday break",
-   "url": "https://www.athleticsnation.com/athletics-news/111857/elephant-rumblings-day-14-of-the-lockout"
-  },
-  {
-   "date": "2026-12-14",
-   "note": "Whitley leaves Yomiuri for the Fukuoka SoftBank Hawks after a 14-start, injury-shortened 2026. Same day, the Brewers signed reliever Cody Laweryson to a minor-league deal with a camp invite.",
+   "title": "Yankees re-sign Eli Morgan to a minor-league deal",
    "source": "MLB Trade Rumors",
-   "title": "Forrest Whitley signs with SoftBank",
-   "url": "https://www.mlbtraderumors.com/transactions"
+   "date": "2026-12-16",
+   "url": "https://www.mlbtraderumors.com/new-york-yankees",
+   "note": "The former Cubs and Guardians reliever returns on a minor-league pact (Jon Heyman). He had a 2.21 ERA in 36 2/3 Triple-A innings in 2026 but a 13.8% walk rate."
+  },
+  {
+   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
+   "source": "RotoWire / New York Post",
+   "date": "2026-12-16",
+   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918",
+   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post)."
   }
  ],
  "sources": [
   {
-   "title": "RotoWire: Shoki Oda remaining in Japan",
+   "title": "SportsToday: MLB and the union meet today for the last time before the holidays",
+   "url": "https://sportstoday.fyi/news/mlb-and-players-meet-again-thursday-with-salary-cap-still-dividing-lockout-talks"
+  },
+  {
+   "title": "RotoBaller / MassLive: Whitlock: last week's talks were 'a 15-minute Zoom'",
+   "url": "https://www.rawchili.com/mlb/876303/"
+  },
+  {
+   "title": "Bleacher Nation: Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
+   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/"
+  },
+  {
+   "title": "MLB Trade Rumors: Yankees re-sign Eli Morgan to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/new-york-yankees"
+  },
+  {
+   "title": "RotoWire / New York Post: Shoki Oda stays in Japan, signs with Yomiuri",
    "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
-  },
-  {
-   "title": "RotoWire: Nelson Velázquez and Yanquiel Fernández sign in Japan",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
-  },
-  {
-   "title": "RotoWire / Baltimore Sun: Chris Bassitt plans to pitch in 2027",
-   "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"
-  },
-  {
-   "title": "NSE Sport: Bally's sues the Athletics over the Las Vegas stadium",
-   "url": "https://nsesport.com/article/mlb-faces-uncertainty-as-lockout-drags-on-and-union-rejects-shorter-season-proposal"
-  },
-  {
-   "title": "Athletics Nation: Lockout talks: one more session Thursday, then a holiday break",
-   "url": "https://www.athleticsnation.com/athletics-news/111857/elephant-rumblings-day-14-of-the-lockout"
-  },
-  {
-   "title": "MLB Trade Rumors: Forrest Whitley signs with SoftBank",
-   "url": "https://www.mlbtraderumors.com/transactions"
   }
  ]
 }

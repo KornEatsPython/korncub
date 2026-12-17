@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "Last Word On Sports",
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-16",
+   "title": "Cabrera's Totally Different Curveball, PCA's Safety Value, Velazquez, Ortega, and Other Cubs Bullets",
+   "url": "https://bleachernation.com/cubs/2026/12/16/cabreras-totally-different-curveball-pcas-safety-value-velazquez-ortega-and-other-cubs-bullets/",
+   "take": "The useful part is the Statcast work on Cabrera: his curveball went from his best pitch to a negative-value one because its shape changed, and Taylor ties it to the blisters rather than a deliberate redesign. That's the right read and the most important Cubs pitching question nobody's asking out loud. The rest is filler, but the Cabrera bit is worth the click.",
+   "verdict": "Strong"
+  },
+  {
+   "source": "Cubs Insider",
+   "author": "Evan Altman",
+   "date": "2026-12-16",
+   "title": "Cubs Probably Looking to Trade Market for Next Pitching Acquisition",
+   "url": "https://cubsinsider.com/2026/12/16/cubs-probably-looking-to-trade-market-for-next-pitching-acquisition/",
+   "take": "Restates The Athletic's reporting and adds a clean ranking of the trade chips: Ramírez or Shaw goes, Alcántara as a sweetener, Hartshorn off limits, Conrad and Kepley the ask. It's right that Mize's injury history makes him a bad fit for a rotation already built on question marks. Nothing new reported, but the framing holds.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Alexander Rosquez",
    "date": "2026-12-16",
+   "source": "Last Word On Sports",
+   "take": "Argues Rogers and Itoh aren't enough because everything behind them is a question: Steele hasn't pitched in the majors since April 2025, Cabrera ran a 5.96 ERA, Brown and Horton are midseason at best. The diagnosis is right and matches what the front office is telling The Athletic. But it names no target and no price, and it can't keep straight whether Hoyer or Hawkins said the Cabrera line. A recap, not an argument.",
    "title": "Cubs' 2027 Rotation Needs More Than Two New Arms",
    "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/",
-   "take": "Argues Rogers and Itoh aren't enough because everything behind them is a question: Steele hasn't pitched in the majors since April 2025, Cabrera ran a 5.96 ERA, Brown and Horton are midseason at best. The diagnosis is right and matches what the front office is telling The Athletic. But it names no target and no price, and it can't keep straight whether Hoyer or Hawkins said the Cabrera line. A recap, not an argument.",
    "verdict": "Half right"
   },
   {
@@ -35,24 +53,6 @@
    "title": "3 panic moves the Cubs might make when the MLB lockout lifts",
    "url": "https://cubbiescrib.com/3-panic-moves-the-cubs-might-make-when-the-mlb-lockout-lifts",
    "verdict": "Half right"
-  },
-  {
-   "author": "Zachary Rotman",
-   "date": "2026-12-14",
-   "source": "FanSided",
-   "take": "Recycles Bowden's best-fits list into a Happ reunion case: best left fielder left outside Arozarena, but 32, coming off one of his worst years, weak against lefties and empty in October. The conclusion, a short platoon deal or move on, is exactly right. There's no new reporting here, just a sound frame on old news.",
-   "title": "MLB Rumors: Ronald Acuña Jr. trade reality and a Cubs reunion in the making",
-   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Brett Taylor",
-   "date": "2026-12-14",
-   "source": "Bleacher Nation",
-   "take": "The useful part is the Zeferjahn deep dive: elite results when he threw strikes, and an arm angle that wandered by nearly 17 degrees in one outing. Taylor admits he flips daily on whether the pen needs another late-inning arm. The data answers that for him: you don't build the ninth around a delivery that isn't fixed yet.",
-   "title": "Zeferjahn's Mechanics and Upside, Release Points, Tornados, Ichiro, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -570,7 +570,15 @@
  },
  "sources": [
   {
-   "title": "Last Word On Sports: Cubs' 2027 rotation needs more than two new arms",
+   "title": "Bleacher Nation: Cabrera's Totally Different Curveball, PCA's Safety Value, Velazquez, Ortega, and Other Cubs Bullets",
+   "url": "https://bleachernation.com/cubs/2026/12/16/cabreras-totally-different-curveball-pcas-safety-value-velazquez-ortega-and-other-cubs-bullets/"
+  },
+  {
+   "title": "Cubs Insider: Cubs Probably Looking to Trade Market for Next Pitching Acquisition",
+   "url": "https://cubsinsider.com/2026/12/16/cubs-probably-looking-to-trade-market-for-next-pitching-acquisition/"
+  },
+  {
+   "title": "Last Word On Sports: Cubs' 2027 Rotation Needs More Than Two New Arms",
    "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/"
   },
   {
@@ -616,43 +624,7 @@
   {
    "title": "Heavy via Yahoo: Bowden on a Happ reunion (Dec. 12)",
    "url": "https://sports.yahoo.com/mlb/articles/mlb-insider-does-not-rule-042455856.html"
-  },
-  {
-   "title": "Cubbies Crib (Misener): Players spared by the canceled Winter Meetings (Dec. 11)",
-   "url": "https://cubbiescrib.com/these-cubs-players-were-spared-by-the-canceled-winter-meetings"
-  },
-  {
-   "title": "Cubbies Crib: Cubs should have this Reid Detmers trade package ready once the MLB lockout ends",
-   "url": "https://cubbiescrib.com/cubs-should-have-this-reid-detmers-trade-package-ready-once-the-mlb-lockout-ends"
-  },
-  {
-   "title": "Bleacher Nation: MLB Lockout Negotiations: They Came, They Talked, They Left",
-   "url": "https://www.bleachernation.com/cubs/2026/12/10/mlb-lockout-negotiations-they-came-they-talked-they-left/"
-  },
-  {
-   "title": "North Side Baseball: Why Jaxon Wiggins Is Still Cubs' Most Important Prospect",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/minor-leagues/why-jaxon-wiggins-is-still-cubs-most-important-prospect-r3618/"
-  },
-  {
-   "title": "Sporting News (via Yahoo): Cubs-Angels trade idea strengthens Chicago's rotation behind Trevor Rogers",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-angels-trade-idea-strengthens-152727387.html"
-  },
-  {
-   "title": "ChiCitySports: Chicago Cubs: Is Trevor Rogers a $120 million reclamation project for Jed Hoyer?",
-   "url": "https://www.chicitysports.com/chicago-cubs-trevor-rogers-reclamation-project-jed-hoyefree-agent/"
-  },
-  {
-   "title": "Bleacher Nation (Taylor): Cade Horton and other Cubs are getting to work in Arizona (Dec. 9)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/09/cade-horton-and-other-cubs-are-getting-to-work-in-arizona/"
-  },
-  {
-   "title": "Chicago Cubs on SI (via Yahoo): Cubs Notes: Trade Inevitable After Lockout? Best Minor League Signing? More",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-notes-trade-inevitable-lockout-222951636.html"
-  },
-  {
-   "title": "North Side Baseball: The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
-   "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/"
   }
  ],
- "updatedAt": "2026-12-16T22:47-05:00"
+ "updatedAt": "2026-12-17T09:58-05:00"
 }

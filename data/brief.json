@@ -105,7 +105,7 @@
     "slot": "DH"
    }
   ],
-  "note": "As of Dec. 16 (morning): Day 15 of the lockout. The only moves since it began: a minor-league swap (infielder Javier Rivas in for reliever Zac Leigh) and a minor-league deal for catcher Matt O'Neill. Thursday's first session moved nothing on the cap; one more Thursday, Dec. 17, then a holiday break; Olney (Dec. 15) says owners will miss games to get a cap. Olney (ESPN) expects no real movement until late February or early March. Nothing has moved at the big-league level. The Rule 5 draft added catcher Connor Charping as upper-minors depth. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
+  "note": "As of Dec. 17 (morning): Day 16 of the lockout. The only moves since it began: a minor-league swap (infielder Javier Rivas in for reliever Zac Leigh) and a minor-league deal for catcher Matt O'Neill. Thursday's first session moved nothing on the cap; the second is today, Dec. 17, then a holiday break; Olney (Dec. 15) says owners will miss games to get a cap. Olney (ESPN) expects no real movement until late February or early March. Nothing has moved at the big-league level. The Rule 5 draft added catcher Connor Charping as upper-minors depth. North Side Baseball (Dec. 7) reports the bullpen shopping is likely done: the Cubs never considered Bednar or Morejón, checked in on Vesia, Phillips and Abreu before each took three years elsewhere, and will spend what's left on a starter. No third starter, no catcher: the Tribune says the Cubs appear comfortable riding Amaya and Bart until Ayers is ready. Rogers (5 yr, $120M) and Sato (6 yr, $120M) are signed; Itoh 1 yr, $8M ($11M 2028 club option); Yarbrough 1 yr, $2.5M plus a 2028 option. Brown (neck) out until about midseason; Horton out until the second half at the earliest.",
   "rotation": [
    {
     "id": 669432,
@@ -122,7 +122,7 @@
    {
     "id": 665795,
     "name": "Edward Cabrera",
-    "note": "Under control. 5.96 ERA in 2026. Hawkins wouldn't promise him a spot: 'Got to get some outs out of him.'",
+    "note": "Under control. 5.96 ERA in 2026. Hawkins wouldn't promise him a spot: 'Got to get some outs out of him.' His curveball lost its shape and went from his best pitch to a negative-value one, likely blister-related (Bleacher Nation, Dec. 16).",
     "slot": "SP3"
    },
    {
@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Wednesday night, Day 15 of the lockout: the only Cubs transaction is a minor-league catcher, and Thursday's bargaining session is the last before the holidays.",
+ "headline": "Thursday, Day 16 of the lockout: the last bargaining session before the holidays is today, and a Red Sox player rep calls the first one 'a 15-minute Zoom.'",
  "injuries": [
   {
    "id": 690990,
@@ -208,7 +208,7 @@
  "lastSummary": "The Padres finished a two-game sweep with a 4-1 win at Petco. Kevin Gausman lasted 3 1/3 innings and took the loss, and Daniel Palencia gave up the back-breaking hit to Gavin Sheets. Bregman and Crow-Armstrong went a combined 0-for-15 with eight strikeouts in the series, and the highest-scoring offense in baseball managed one run in 18 innings.",
  "parkNote": "Wrigley has played slightly pitcher-friendly overall (96 run factor, 2024-26) while boosting homers (106). The Cubs posted an .789 OPS at home and .747 on the road.",
  "preview": [
-  "Last bargaining session before the holidays is Thursday, Dec. 17 (MLBTR, via ESPN's Jesse Rogers). Nothing has moved on the cap, and Olney says the owners are willing to miss games to get one (Dec. 15). The union has pitched its own playoff reseeding (Drellich, The Athletic). House members want Manfred's answers on league finances by Dec. 23.",
+  "Today (Dec. 17) is the last bargaining session before the holiday break (Feinsand, MLB.com, via Bleacher Report). Red Sox reliever Garrett Whitlock described last week's as 'a 15-minute Zoom that wasn't really much of anything' (MassLive's Chris Cotillo, Dec. 16). The cap is still the wall; Olney says the owners will miss games to get one. House members want Manfred's answers on league finances by Dec. 23.",
   "Rule 5 is done: the Cubs took catcher Connor Charping (Mariners) and righty Naoel Mejia (Phillies), and lost Ben Cowles, David Bracho, Yenrri Rojas, Christian Olivo and Andy Garriola. Kenyi Perez, Baseball America's 'most likely' Cub, went unpicked (MLB.com; MLBTR).",
   "The trade market is the plan: Mooney and Sharma (The Athletic, Dec. 15, via MLBTR) report the Cubs were active in starting-pitcher trade talks before the freeze and are expected to pick them back up, that Shaw and Ramírez both came up, and that the club wants a stronger bench and isn't opposed to a veteran late-inning reliever. Boyd says the Cubs were still involved before he took Tampa's one year, $13M (Bleacher Nation, Dec. 15). Passan had Iglesias asking $20M for 2027, and the Mets could circle back (MLBTR, Dec. 14). Kelly and Happ are still unsigned.",
   "Still open when it thaws: a third starter, catcher, left field, DH and a closer. Dates: Hall of Fame results Jan. 19, pitchers and catchers Feb. 9, spring games Feb. 19, Opening Day March 25 vs. Cleveland."
@@ -693,6 +693,22 @@
  ],
  "sources": [
   {
+   "title": "Cubs Insider (Altman): Cubs probably looking to trade market for next pitching acquisition (Dec. 16)",
+   "url": "https://cubsinsider.com/2026/12/16/cubs-probably-looking-to-trade-market-for-next-pitching-acquisition/"
+  },
+  {
+   "title": "Bleacher Nation: Cabrera's totally different curveball and other Cubs bullets (Dec. 16)",
+   "url": "https://bleachernation.com/cubs/2026/12/16/cabreras-totally-different-curveball-pcas-safety-value-velazquez-ortega-and-other-cubs-bullets/"
+  },
+  {
+   "title": "RotoBaller via RawChili: Whitlock on lockout talks (Dec. 16)",
+   "url": "https://www.rawchili.com/mlb/876303/"
+  },
+  {
+   "title": "SportsToday: MLB and players meet again Thursday (Dec. 17)",
+   "url": "https://sportstoday.fyi/news/mlb-and-players-meet-again-thursday-with-salary-cap-still-dividing-lockout-talks"
+  },
+  {
    "title": "Yahoo / ClutchPoints: Cubs boost catching depth with latest move during MLB lockout (Dec. 16)",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-boost-catching-depth-latest-214408171.html"
   },
@@ -806,6 +822,15 @@
  "stove": {
   "items": [
    {
+    "kind": "Front office",
+    "name": "Cabrera's curveball became a different pitch",
+    "id": 665795,
+    "detail": "Brett Taylor (Bleacher Nation, Dec. 16): Cabrera's curveball went from his best pitch, about twice as valuable per 100 pitches as his changeup, to a negative-value pitch in 2026 because its movement changed shape. Taylor ties it to the recurring blister problem and notes the shape degraded further after May 20, when a blister first forced him out of a start.",
+    "call": "This is the whole Cabrera case. A healthy finger and his old curveball make him a real No. 3; without it he's the 5.96 ERA again. Don't count on him for a rotation spot until camp shows the old shape.",
+    "heat": "Warm",
+    "date": "2026-12-16"
+   },
+   {
     "call": "Fine as Iowa depth behind Charping. It's also a tell: the front office keeps stacking upper-minors catchers instead of paying Kelly. That's the wrong plan for a team trying to win in 2027.",
     "date": "2026-12-16",
     "detail": "The Cubs signed catcher Matt O'Neill, 29, to a minor-league deal with an invite to big-league camp, per Meghan Montemurro (Tribune), who called him known for his defense. A 2019 Mets 20th-rounder who has never played in the majors, he hit .235/.333/.403 with six homers in 61 games for Arizona's Double-A and Triple-A clubs in 2026; .204/.334/.323 across 375 minor-league games (Heavy, via Yahoo; Bleacher Nation). Not on the 40-man. ChiCitySports (Paul Magno, Dec. 13) reads O'Neill and Charping as Iowa depth behind Owen Ayers, which points to Ayers moving up sooner, with Amaya the starter and Bart the backup. Update Dec. 16: ClutchPoints (Josh Davis, via Yahoo) confirms the deal from MiLB.com's Dec. 15 log; O'Neill is assigned to Triple-A Iowa. He hit .235/.333 with 6 HR in 61 games between Double-A Amarillo and Triple-A Reno in 2026 and has not debuted.",
@@ -815,11 +840,19 @@
    },
    {
     "call": "Right read of the market: there's nobody left to sign, so it's a trade or nothing. The cost is Shaw or Ramírez plus a prospect, and the Cubs should pay it for a mid-rotation arm with control (Warren, Weathers, Schmidt), not chase Webb or Detmers with Hartshorn.",
-    "date": "2026-12-15",
-    "detail": "The Athletic's Patrick Mooney and Sahadev Sharma (Dec. 15, via MLBTR's Darragh McDonald) report the front office was active in trade talks for starting pitchers before the freeze and is expected to return to them. MLBTR: 40 of its Top 50 free agents are gone, and the only starters left are Casey Mize (7.46 ERA after his deadline trade to San Diego) and Robbie Ray (5.02). Rotation as it stands: Rogers, Itoh, Steele (no MLB pitch since April 2025), Cabrera, Assad. Bench: Bart and Alcántara (out of options), with Triantos or B.J. Murray for the last spots; the Cubs want a stronger bench.",
+    "date": "2026-12-16",
+    "detail": "The Athletic's Patrick Mooney and Sahadev Sharma (Dec. 15, via MLBTR's Darragh McDonald) report the front office was active in trade talks for starting pitchers before the freeze and is expected to return to them. MLBTR: 40 of its Top 50 free agents are gone, and the only starters left are Casey Mize (7.46 ERA after his deadline trade to San Diego) and Robbie Ray (5.02). Rotation as it stands: Rogers, Itoh, Steele (no MLB pitch since April 2025), Cabrera, Assad. Bench: Bart and Alcántara (out of options), with Triantos or B.J. Murray for the last spots; the Cubs want a stronger bench. Cubs Insider (Evan Altman, Dec. 16) reads it the same way: only Mize and Ray are left among MLBTR's top 50 free-agent pitchers, so one of Ramírez or Shaw is likely to be moved for pitching, Alcántara could be a sweetener, Hartshorn is 'almost certainly off limits,' and Conrad and Kepley are the prospects other teams will ask for. Targets named: Webb, Gore, Detmers.",
     "heat": "Hot",
     "kind": "Front office",
     "name": "Starter trade talks to resume after the lockout (Mooney, Sharma)"
+   },
+   {
+    "call": "A 15-minute Zoom is not bargaining. Today is a formality; plan on February for the trade window.",
+    "date": "2026-12-16",
+    "detail": "MLB and the union met Thursday, Dec. 10, at the commissioner's office in Manhattan, the first session since the Dec. 2 lockout. Per Mark Feinsand (MLB.com), they covered a handful of non-economic issues (grievances, discipline and investigations). The union formally rejected MLB's October proposals to cut the regular season from 162 to 154 games and to expand the Division Series to best-of-seven. Nothing moved on the economics: MLB still wants a $258.2M cap and $180.2M floor tied to a 50/50 revenue split; the union calls it a non-starter. Next session Thursday, Dec. 17. After Dec. 17 the sides break for the holidays (MLBTR, via ESPN's Jesse Rogers). Several House members wrote Manfred urging good-faith bargaining and asked for answers on the league's finances by Dec. 23 (Evan Drellich, via MLBTR). ESPN's Buster Olney: 'we are going to have this sport frozen until late February, early March.' Dec. 11: Arizona Gov. Katie Hobbs and other officials also wrote Manfred about what a lockout would do to spring-training economies (Evan Drellich, via MLBTR). Dec. 14: the union has proposed its own playoff reseeding: the top Division Series seed would face the remaining team with the worst regular-season record, ending the fixed bracket. MLB's version lets top seeds pick their opponents in the first two rounds (Evan Drellich, The Athletic, via MLBTR). Dec. 15: ESPN's Buster Olney says the owners are willing to miss a certain number of games to get a salary cap (via Just Baseball and The Big Lead). Whitlock (Red Sox) to MassLive's Chris Cotillo (Dec. 16): 'We had negotiations last week — it was a 15-minute Zoom that wasn't really much of anything.' The second session is today, Dec. 17, then a holiday break.",
+    "heat": "Warm",
+    "kind": "Front office",
+    "name": "Lockout talks: cap untouched, Olney says owners will lose games for it"
    },
    {
     "call": "Worse than not wanting him. They wanted a 36-year-old lefty who finished touching 95 on one year and got outbid or out-waited by Tampa on a $13M deal they could have afforded under the line. Process loss, not a talent loss.",
@@ -854,14 +887,6 @@
     "id": 807713,
     "kind": "Ideas floated",
     "name": "Matt Shaw for Will Warren or Ryan Weathers (trade idea, Yankees)"
-   },
-   {
-    "call": "Olney's latest is the tell: if the owners will eat games for a cap, Thursday's session is a formality and the real calendar is February. Plan for a compressed spring and a February trade window. The 2021-22 lockout ran to March 10.",
-    "date": "2026-12-15",
-    "detail": "MLB and the union met Thursday, Dec. 10, at the commissioner's office in Manhattan, the first session since the Dec. 2 lockout. Per Mark Feinsand (MLB.com), they covered a handful of non-economic issues (grievances, discipline and investigations). The union formally rejected MLB's October proposals to cut the regular season from 162 to 154 games and to expand the Division Series to best-of-seven. Nothing moved on the economics: MLB still wants a $258.2M cap and $180.2M floor tied to a 50/50 revenue split; the union calls it a non-starter. Next session Thursday, Dec. 17. After Dec. 17 the sides break for the holidays (MLBTR, via ESPN's Jesse Rogers). Several House members wrote Manfred urging good-faith bargaining and asked for answers on the league's finances by Dec. 23 (Evan Drellich, via MLBTR). ESPN's Buster Olney: 'we are going to have this sport frozen until late February, early March.' Dec. 11: Arizona Gov. Katie Hobbs and other officials also wrote Manfred about what a lockout would do to spring-training economies (Evan Drellich, via MLBTR). Dec. 14: the union has proposed its own playoff reseeding: the top Division Series seed would face the remaining team with the worst regular-season record, ending the fixed bracket. MLB's version lets top seeds pick their opponents in the first two rounds (Evan Drellich, The Athletic, via MLBTR). Dec. 15: ESPN's Buster Olney says the owners are willing to miss a certain number of games to get a salary cap (via Just Baseball and The Big Lead).",
-    "heat": "Warm",
-    "kind": "Front office",
-    "name": "Lockout talks: cap untouched, Olney says owners will lose games for it"
    },
    {
     "call": "Neither. Ray is a fly-ball lefty with a fading fastball, and Flaherty's walks make him a No. 5 with a flexor history. If the money is going to a starter, trade for Warren and spend the cash on the ninth inning.",
@@ -992,32 +1017,6 @@
     "heat": "Cold",
     "kind": "Minor moves",
     "name": "Josual Nunez (international signing)"
-   },
-   {
-    "call": "Right on Bochy and Baker. Piniella going from 11 votes to 7 is the surprise and the miss: two-time Cubs division winner, 1990 champion, 116 wins in Seattle. Maddon under five votes says the committee still sees 2016 as one great October, not a Hall of Fame career.",
-    "date": "2026-12-06",
-    "detail": "Sunday night in San Diego the Contemporary Baseball Era committee elected Baker and Bruce Bochy, both named on all 16 ballots (12 needed). Piniella got seven votes and Bill White five; Maddon, Alderson, Sabean and Turner got fewer than five (CBS; Sun-Times). Baker managed the Cubs from 2003-06 and took them to the 2003 NLCS. Piniella won NL Central titles with the Cubs in 2007 and 2008. Induction is July 25 in Cooperstown; the BBWAA results come Jan. 19.",
-    "heat": "Warm",
-    "kind": "Awards",
-    "name": "Dusty Baker elected to the Hall of Fame; Piniella and Maddon miss"
-   },
-   {
-    "call": "Hoyer's comp is the right one: PCA cut his chase and became an MVP. Sato doesn't need to walk like Busch; he needs to keep the K rate under 30% and not lose games in the Wrigley sun. The bat plays. The glove in right is the real question.",
-    "date": "2026-12-06",
-    "detail": "Vinnie Duber (Sun-Times, Dec. 6): Sato posted a .383 OBP and an 11.1% walk rate in 2026, but his 26.7% strikeout rate would have trailed only Ian Happ among Cubs regulars on a team that led MLB with 674 walks. Hoyer: 'I think he'll make adjustments... Our guy in back was pretty aggressive, as well,' pointing to Crow-Armstrong. On right field: 'He played right field in '21 and '22, full time... The defensive numbers that he put up in right field last year were really positive.' Hoyer also called the left-handed bat 'really beneficial' after the Cubs were 'a little bit susceptible to right-handed pitching.'",
-    "heat": "Warm",
-    "id": 831664,
-    "kind": "Front office",
-    "name": "Sato: the strikeouts and the move to right field"
-   },
-   {
-    "call": "Overstated, and the Orioles note cuts both ways. The price is a No. 2's price and the last 20 starts (2.90 ERA, 2.89 FIP) were a No. 2's work. But the team that watched him every day didn't bid at all, which says the Cubs set this market. Fine. The real worry is he's the No. 1 by default.",
-    "date": "2026-12-06",
-    "detail": "Eno Sarris (The Athletic, Dec. 3) listed Rogers' five-year, $120M deal among the worst contracts of the pre-lockout winter. His best comp is Ranger Suárez, but Suárez threw 30 more innings in his run-up, struck out more, walked fewer and had better Stuff+ and locations: 'Rogers' ranking among his peers in terms of contracts is at least a little worrisome' (via Sporting News, Dec. 4). Sunday, Roch Kubatko (MASN mailbag, via RotoWire, Dec. 6): the Orioles never made Rogers a formal offer before he signed with the Cubs.",
-    "heat": "Warm",
-    "id": 669432,
-    "kind": "Front office",
-    "name": "Rogers: The Athletic calls it a bad deal; Baltimore never bid"
    }
   ],
   "payroll": [
@@ -1066,7 +1065,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Wednesday night, Day 15 of the lockout, and the day's only Cubs move was a minor-league deal: catcher Matt O'Neill, 29, assigned to Triple-A Iowa (MiLB.com log, Dec. 15). The plan is still the one The Athletic laid out Tuesday: trade for a starter the minute it thaws, with Shaw and Ramírez on the table, a stronger bench, and a veteran late-inning reliever not ruled out. Thursday's session is the last before a holiday break, and Olney says the owners will lose games for a cap, so nobody should expect a thaw before February. The call: trade Shaw for Warren, give Iglesias two years at a lower AAV if that beats the Mets, bring Conforto back cheap. Happ only on one cheap year."
+  "summary": "Thursday morning, Day 16 of the lockout, and today's session is the last before the holidays. Nothing new from the Cubs overnight: Cubs Insider (Dec. 16) lands where The Athletic did, that the next arm comes by trade, with Shaw or Ramírez the price and Hartshorn off limits. Bleacher Nation (Dec. 16) shows Cabrera's curveball turned into a different, worse pitch in 2026, likely tied to his blisters, which makes him the rotation's biggest swing. Whitlock calls last week's session a 15-minute Zoom, so expect nothing until February. The call: trade Shaw for Warren, give Iglesias two years at a lower AAV if that beats the Mets, bring Conforto back cheap. Happ only on one cheap year."
  },
- "updatedAt": "2026-12-16T22:47-05:00"
+ "updatedAt": "2026-12-17T09:58-05:00"
 }
