@@ -149,7 +149,7 @@
    }
   ]
  },
- "headline": "Wednesday, Day 15 of the lockout: nothing moved overnight, one bargaining session left before the holidays, and Olney says the owners will lose games to get their cap.",
+ "headline": "Wednesday night, Day 15 of the lockout: the only Cubs transaction is a minor-league catcher, and Thursday's bargaining session is the last before the holidays.",
  "injuries": [
   {
    "id": 690990,
@@ -693,6 +693,18 @@
  ],
  "sources": [
   {
+   "title": "Yahoo / ClutchPoints: Cubs boost catching depth with latest move during MLB lockout (Dec. 16)",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-boost-catching-depth-latest-214408171.html"
+  },
+  {
+   "title": "ChiCitySports: The Chicago Cubs have two solidified closer candidates (Dec. 15)",
+   "url": "https://www.chicitysports.com/chicago-cubs-closer-candidates/"
+  },
+  {
+   "title": "Last Word On Sports: Cubs' 2027 rotation needs more than two new arms (Dec. 16)",
+   "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/"
+  },
+  {
    "title": "KhanList / MLBTR: Cubs Notes: Rotation, Ramírez, Shaw, Bullpen (Dec. 15)",
    "url": "https://khanlist.com/story/cubs-notes-rotation-ramirez-shaw-bullpen-655aad7f"
   },
@@ -779,18 +791,6 @@
   {
    "title": "Guardians Nation: Guardians executive emerging as top candidate for Angels' top job (Dec. 13)",
    "url": "https://www.guardiansnation.com/guardians-executive-emerging-as-top-candidate-for-angels-top-job/"
-  },
-  {
-   "title": "Bleacher Nation: Cubs Bullets (Dec. 13)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
-  },
-  {
-   "title": "Heavy via Yahoo: Cubs sign catcher Matt O'Neill (Dec. 13)",
-   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-suddenly-sign-29-003943946.html"
-  },
-  {
-   "title": "MLBTR: Angels considering Barfield, Forman (Dec. 12)",
-   "url": "https://www.mlbtraderumors.com/2026/12/angels-considering-josh-barfield-matt-forman-in-front-office-search.html"
   }
  ],
  "stats": [
@@ -805,6 +805,14 @@
  ],
  "stove": {
   "items": [
+   {
+    "call": "Fine as Iowa depth behind Charping. It's also a tell: the front office keeps stacking upper-minors catchers instead of paying Kelly. That's the wrong plan for a team trying to win in 2027.",
+    "date": "2026-12-16",
+    "detail": "The Cubs signed catcher Matt O'Neill, 29, to a minor-league deal with an invite to big-league camp, per Meghan Montemurro (Tribune), who called him known for his defense. A 2019 Mets 20th-rounder who has never played in the majors, he hit .235/.333/.403 with six homers in 61 games for Arizona's Double-A and Triple-A clubs in 2026; .204/.334/.323 across 375 minor-league games (Heavy, via Yahoo; Bleacher Nation). Not on the 40-man. ChiCitySports (Paul Magno, Dec. 13) reads O'Neill and Charping as Iowa depth behind Owen Ayers, which points to Ayers moving up sooner, with Amaya the starter and Bart the backup. Update Dec. 16: ClutchPoints (Josh Davis, via Yahoo) confirms the deal from MiLB.com's Dec. 15 log; O'Neill is assigned to Triple-A Iowa. He hit .235/.333 with 6 HR in 61 games between Double-A Amarillo and Triple-A Reno in 2026 and has not debuted.",
+    "heat": "Cold",
+    "kind": "Minor moves",
+    "name": "Matt O'Neill (minor-league signing, catcher)"
+   },
    {
     "call": "Right read of the market: there's nobody left to sign, so it's a trade or nothing. The cost is Shaw or Ramírez plus a prospect, and the Cubs should pay it for a mid-rotation arm with control (Warren, Weathers, Schmidt), not chase Webb or Detmers with Hartshorn.",
     "date": "2026-12-15",
@@ -833,7 +841,7 @@
    {
     "call": "'Not opposed' is the most a front office says before it does the cheap version. Good: one proven ninth-inning arm on one year is exactly right. Make it Iglesias if two years at a lower AAV gets it done; Soto is the fallback, not Junis.",
     "date": "2026-12-15",
-    "detail": "Matthew Trueblood (North Side Baseball, Dec. 7): Justin Lawrence, a minor-league signing with a 5.34 career ERA over 236 games, is probably the last semi-significant bullpen add before Opening Day. The Cubs never considered David Bednar or Adrián Morejón because of the draft picks and their reluctance to bid high dollars and multiple years on relievers. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal. They see Yarbrough as a left-handed Colin Rea. Projected pen: Palencia, Zeferjahn and Shelby Miller from the right, Yarbrough and Rolison from the left, then Webb, Maton and Martin; Hodge, Wiggins and maybe Brown later. Any money left goes to a starter. Update Dec. 14: Brett Taylor (Bleacher Nation) says he can't tell whether the Cubs will be aggressive in the bullpen after the lockout, and that they'll be rooting hard for internal options. He singles out Ryan Zeferjahn: when he was throwing strikes, mostly before the trade, only Misiorowski and Mason Miller matched his results, but a breakdown Taylor shares shows his arm angle ranged from 26.7 to 43.5 degrees across 15 four-seamers in his final Angels outing. Taylor's offseason to-do for him: a repeatable delivery and the right pitch mix. Update Dec. 15: Mooney and Sharma (The Athletic, via MLBTR) report the Cubs aren't opposed to adding a veteran reliever with late-game experience. MLBTR's remaining relief names: Sean Newcomb, Gregory Soto, Brock Burke and Jakob Junis, likely at one year.",
+    "detail": "Matthew Trueblood (North Side Baseball, Dec. 7): Justin Lawrence, a minor-league signing with a 5.34 career ERA over 236 games, is probably the last semi-significant bullpen add before Opening Day. The Cubs never considered David Bednar or Adrián Morejón because of the draft picks and their reluctance to bid high dollars and multiple years on relievers. They checked in on Alex Vesia, Evan Phillips and Bryan Abreu before each signed a three-year deal. They see Yarbrough as a left-handed Colin Rea. Projected pen: Palencia, Zeferjahn and Shelby Miller from the right, Yarbrough and Rolison from the left, then Webb, Maton and Martin; Hodge, Wiggins and maybe Brown later. Any money left goes to a starter. Update Dec. 14: Brett Taylor (Bleacher Nation) says he can't tell whether the Cubs will be aggressive in the bullpen after the lockout, and that they'll be rooting hard for internal options. He singles out Ryan Zeferjahn: when he was throwing strikes, mostly before the trade, only Misiorowski and Mason Miller matched his results, but a breakdown Taylor shares shows his arm angle ranged from 26.7 to 43.5 degrees across 15 four-seamers in his final Angels outing. Taylor's offseason to-do for him: a repeatable delivery and the right pitch mix. Update Dec. 15: Mooney and Sharma (The Athletic, via MLBTR) report the Cubs aren't opposed to adding a veteran reliever with late-game experience. MLBTR's remaining relief names: Sean Newcomb, Gregory Soto, Brock Burke and Jakob Junis, likely at one year. Dec. 15: ChiCitySports (Alex Patt) names Palencia and Zeferjahn as the two real closer candidates and expects the job to go in-house barring a surprise; Palencia lost much of 2026 to an oblique strain and then an elbow flexor strain.",
     "heat": "Warm",
     "kind": "Front office",
     "name": "Bullpen: Trueblood says done; The Athletic says maybe not"
@@ -864,12 +872,12 @@
     "name": "Robbie Ray or Jack Flaherty (free-agent starters)"
    },
    {
-    "kind": "Ideas floated",
-    "name": "Walker Buehler (free-agent starter)",
-    "detail": "Bleacher Report's Zachary D. Rymer names the Cubs the 'best fit' for Buehler among the most intriguing free agents still available (via Heavy, Matthew Singer, Dec. 15). No reporter has tied the Cubs to him.",
     "call": "Only as a cheap one-year flyer with incentives, and only after the trade for a real No. 3. He's a name, not a plan; the Cubs can't afford to spend the last ~$15M of room on a bounce-back bet.",
+    "date": "2026-12-15",
+    "detail": "Bleacher Report's Zachary D. Rymer names the Cubs the 'best fit' for Buehler among the most intriguing free agents still available (via Heavy, Matthew Singer, Dec. 15). No reporter has tied the Cubs to him.",
     "heat": "Cold",
-    "date": "2026-12-15"
+    "kind": "Ideas floated",
+    "name": "Walker Buehler (free-agent starter)"
    },
    {
     "call": "Rotman gets the shape right: a short platoon deal or nothing. Mooney leaving the door open changes nothing about the price. One cheap year or walk; Conforto is the cheaper lefty bat and Shaw is the cheaper glove.",
@@ -896,14 +904,6 @@
     "id": 621020,
     "kind": "Ideas floated",
     "name": "A Swanson amnesty if the new CBA has one"
-   },
-   {
-    "call": "Fine as Iowa depth behind Charping. It's also a tell: the front office keeps stacking upper-minors catchers instead of paying Kelly. That's the wrong plan for a team trying to win in 2027.",
-    "date": "2026-12-13",
-    "detail": "The Cubs signed catcher Matt O'Neill, 29, to a minor-league deal with an invite to big-league camp, per Meghan Montemurro (Tribune), who called him known for his defense. A 2019 Mets 20th-rounder who has never played in the majors, he hit .235/.333/.403 with six homers in 61 games for Arizona's Double-A and Triple-A clubs in 2026; .204/.334/.323 across 375 minor-league games (Heavy, via Yahoo; Bleacher Nation). Not on the 40-man. ChiCitySports (Paul Magno, Dec. 13) reads O'Neill and Charping as Iowa depth behind Owen Ayers, which points to Ayers moving up sooner, with Amaya the starter and Bart the backup.",
-    "heat": "Cold",
-    "kind": "Minor moves",
-    "name": "Matt O'Neill (minor-league signing, catcher)"
    },
    {
     "call": "Still February, not January. Whoever wins the Angels job, Barfield or Forman, builds around prospects, so the ask is Shaw plus Wiggins and Kipp. Keep Ayers.",
@@ -1066,7 +1066,7 @@
     "value": "Since Dec. 2, 12:01 a.m. ET"
    }
   ],
-  "summary": "Wednesday morning, Day 15 of the lockout, and nothing moved for the Cubs overnight. The plan is still the one The Athletic laid out Tuesday: trade for a starter the minute it thaws, with Shaw and Ramírez on the table, a stronger bench, and a veteran late-inning reliever not ruled out. Buster Olney now says the owners are willing to miss games to get a cap, so Thursday's session is the last before a holiday break and nobody should expect a thaw before February. Bleacher Report calls the Cubs the best fit for Walker Buehler; Cubbies Crib makes the case against Robbie Ray. The call: trade Shaw for Warren, give Iglesias two years at a lower AAV if that beats the Mets, bring Conforto back cheap. Happ only on one cheap year."
+  "summary": "Wednesday night, Day 15 of the lockout, and the day's only Cubs move was a minor-league deal: catcher Matt O'Neill, 29, assigned to Triple-A Iowa (MiLB.com log, Dec. 15). The plan is still the one The Athletic laid out Tuesday: trade for a starter the minute it thaws, with Shaw and Ramírez on the table, a stronger bench, and a veteran late-inning reliever not ruled out. Thursday's session is the last before a holiday break, and Olney says the owners will lose games for a cap, so nobody should expect a thaw before February. The call: trade Shaw for Warren, give Iglesias two years at a lower AAV if that beats the Mets, bring Conforto back cheap. Happ only on one cheap year."
  },
- "updatedAt": "2026-12-16T09:55-05:00"
+ "updatedAt": "2026-12-16T22:47-05:00"
 }

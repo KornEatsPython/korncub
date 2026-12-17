@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:39-05:00",
+ "updatedAt": "2026-12-16T22:40-05:00",
  "date": "2026-12-16",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,8 +8,15 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 15 of the lockout: no games until Feb. 19 at the earliest, one bargaining session left before the holidays, and Olney says the owners will lose games for a cap.",
+ "headline": "Day 15 of the lockout: no games until Feb. 19 at the earliest, Thursday's bargaining session is the last before the holidays, and Japan keeps winning the free-agent market by default.",
  "news": [
+  {
+   "date": "2026-12-16",
+   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post, via RotoWire).",
+   "source": "RotoWire / New York Post",
+   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
+   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
+  },
   {
    "date": "2026-12-15",
    "note": "Velázquez signed a one-year deal with Yokohama DeNA; Fernández went to Hiroshima on one year with a 2028 club option (Francys Romero). With 40-man deals frozen, fringe big leaguers are taking guaranteed NPB money.",
@@ -47,6 +54,10 @@
   }
  ],
  "sources": [
+  {
+   "title": "RotoWire: Shoki Oda remaining in Japan",
+   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
+  },
   {
    "title": "RotoWire: Nelson Velázquez and Yanquiel Fernández sign in Japan",
    "url": "https://www.rotowire.com/baseball/news.php?view=free-agents"

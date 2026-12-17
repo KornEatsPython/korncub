@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "source": "Last Word On Sports",
+   "author": "Alexander Rosquez",
+   "date": "2026-12-16",
+   "title": "Cubs' 2027 Rotation Needs More Than Two New Arms",
+   "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/",
+   "take": "Argues Rogers and Itoh aren't enough because everything behind them is a question: Steele hasn't pitched in the majors since April 2025, Cabrera ran a 5.96 ERA, Brown and Horton are midseason at best. The diagnosis is right and matches what the front office is telling The Athletic. But it names no target and no price, and it can't keep straight whether Hoyer or Hawkins said the Cabrera line. A recap, not an argument.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Darragh McDonald",
    "date": "2026-12-15",
    "source": "MLB Trade Rumors",
@@ -44,15 +53,6 @@
    "title": "Zeferjahn's Mechanics and Upside, Release Points, Tornados, Ichiro, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/",
    "verdict": "Strong"
-  },
-  {
-   "author": "Dustin Riese",
-   "date": "2026-12-13",
-   "source": "CubsHQ",
-   "take": "Argues an 81-81 Houston could sell Hader's last two years and that Kevin Alcántara should get it done, with Counsell's Milwaukee history as the hook. The 1.01 ERA is real, but the piece waves off a strikeout rate down nearly three per nine and never reckons with a $19M AAV against a team trying to stay under $244M. Closer need: right. Target and price: wishful.",
-   "title": "Why the Cubs should revisit a trade for Josh Hader",
-   "url": "https://cubshq.com/cubs-baseball/story/why-the-cubs-should-revisit-a-trade-for-josh-hader-25674",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -570,6 +570,10 @@
  },
  "sources": [
   {
+   "title": "Last Word On Sports: Cubs' 2027 rotation needs more than two new arms",
+   "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/"
+  },
+  {
    "title": "MLB Trade Rumors: Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
    "url": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html"
   },
@@ -648,15 +652,7 @@
   {
    "title": "North Side Baseball: The Cubs' Bullpen Shopping for 2027 Might Be Finished Already",
    "url": "https://northsidebaseball.com/chicago-cubs-news/cubs/the-cubs-bullpen-shopping-for-2027-might-be-finished-already-r3614/"
-  },
-  {
-   "title": "Bleed Cubbie Blue: Cubs BCB This Morning: What about the free agents who didn't sign before the lockout?",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-free-agents-150000587.html"
-  },
-  {
-   "title": "Cubbies Crib: Cubs may come to regret the one move they didn't make before MLB lockout",
-   "url": "https://cubbiescrib.com/cubs-may-come-to-regret-the-one-move-they-didnt-make-before-mlb-lockout"
   }
  ],
- "updatedAt": "2026-12-16T09:55-05:00"
+ "updatedAt": "2026-12-16T22:47-05:00"
 }
