@@ -27,14 +27,14 @@
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 16). Kalshi asks 12 cents, about +733, so a sportsbook ticket is the worst way to buy them. No value.",
+    "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 16). Kalshi asks 11.9 cents, about +740, so a sportsbook ticket is the worst way to buy them. No value.",
     "odds": "+500"
    },
    {
     "call": "Pass",
     "implied": "4.8%",
     "market": "Padres to win 2027 World Series",
-    "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 16). If you want this tier it's still San Diego, and only at the +2500.",
+    "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 16). If you want this tier it's still San Diego, and only at the +2500. Kalshi asks 7.8 cents, worse than any book.",
     "odds": "+2000"
    },
    {
@@ -45,7 +45,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Day 16 of the lockout and the board is frozen too: the Cubs are +2000 to +2200 at five books (VegasInsider, Dec. 16) and 5.2 cents to buy on Kalshi Thursday night. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11). Nothing to bet until the arm is real.",
+  "note": "Day 17 of the lockout and nothing has moved: +2000 to +2200 at five books (VegasInsider, Dec. 16) and 5.2 cents to buy on Kalshi Friday morning. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11). Nothing to bet until the arm is real.",
   "status": "Posted"
  },
  "market": null,
@@ -53,6 +53,10 @@
  "pass": "No Cubs game until the spring opener on Feb. 19, and the lockout puts even that in doubt. No daily pick in the offseason.",
  "props": [],
  "sources": [
+  {
+   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 18)",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"
+  },
   {
    "title": "VegasInsider: 2027 World Series odds, five books (Dec. 16)",
    "url": "https://www.vegasinsider.com/mlb/odds/futures/"
@@ -130,5 +134,5 @@
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   }
  ],
- "updatedAt": "2026-12-17T22:48-05:00"
+ "updatedAt": "2026-12-18T09:50-05:00"
 }

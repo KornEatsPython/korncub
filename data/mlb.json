@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T22:39-05:00",
- "date": "2026-12-17",
+ "updatedAt": "2026-12-18T09:40-05:00",
+ "date": "2026-12-18",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,75 +8,75 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 16 of the lockout: MLB and the union quit for the year without touching the cap, and the players turned down a two-week free-agent signing window.",
+ "headline": "Day 17 of the lockout: no talks until January, no date on the calendar, and the cap still hasn't come up.",
  "news": [
   {
-   "title": "Union rejects MLB's free-agent signing window",
+   "title": "No lockout deal expected before 2027",
+   "source": "Dodgers Nation / Yahoo Sports",
+   "date": "2026-12-18",
+   "url": "https://sports.yahoo.com/mlb/articles/no-mlb-lockout-agreement-expected-033506169.html",
+   "note": "The year's last session moved small issues only, including limits on roster moves and an MLB counter on sports betting that would ban individual prop bets. Union rep Drew Rasmussen of the Rays says the sides are close on 'a lot of things around the periphery.'"
+  },
+  {
+   "title": "Skenes: 'nothing's off the table' on a Pirates extension",
    "source": "MLB Trade Rumors",
    "date": "2026-12-17",
-   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html",
-   "note": "MLB wanted two weeks of open free agency from the Winter Meetings, then a freeze on major-league moves until February. The union said no, and talks resume in January with no date set (Alden González, ESPN)."
+   "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html",
+   "note": "After telling Forbes he wants to reach free agency, Skenes told Pat McAfee he was speaking partly as a union rep. He says Pittsburgh has approached him about an extension only once."
   },
   {
-   "title": "Final bargaining session of 2026 ends with no movement",
-   "source": "Bleacher Report",
+   "title": "Fans and spring-training towns brace for a long freeze",
+   "source": "AP / Yahoo Sports",
    "date": "2026-12-17",
-   "url": "https://bleacherreport.com/articles/25546454-mlb-mlbpas-final-cba-bargaining-session-2026-detailed-new-report-amid-lockout",
-   "note": "Thursday's meeting covered sports betting and transactions, not core economics. MLB's offer still has a $258.2 million cap and a $180.2 million floor."
+   "url": "https://sports.yahoo.com/mlb/articles/major-league-baseball-fans-cold-212733634.html",
+   "note": "An Arizona State study put the Cactus League's 2026 economic output at $806.9 million. That's what Arizona stands to lose if camps don't open on time."
   },
   {
-   "title": "Dodgers owner Mark Walter reportedly in talks to resolve federal fraud probe",
+   "date": "2026-12-17",
+   "note": "MLB wanted two weeks of open free agency from the Winter Meetings, then a freeze on major-league moves until February. The union said no, and talks resume in January with no date set (Alden González, ESPN).",
+   "source": "MLB Trade Rumors",
+   "title": "Union rejects MLB's free-agent signing window",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html"
+  },
+  {
+   "title": "Miles Mikolas weighs retirement, tinkers with a knuckleball",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-17",
+   "url": "https://www.mlbtraderumors.com/2026/12/miles-mikolas-considering-retirement-experimenting-with-knuckleball.html",
+   "note": "Washington released him in August after a 5.82 ERA in 116 innings. He'd consider a minor-league deal with a club that trains in Florida."
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Walter and his holding company, TWG Global, are reportedly talking with federal authorities to avoid indictments. Some of his businesses, including Guggenheim, were told they are no longer targets. TWG says it continues to cooperate.",
    "source": "MyNewsLA",
-   "date": "2026-12-16",
-   "url": "https://mynewsla.com/crime/2026/12/16/mark-walter-reportedly-in-talks-to-resolve-criminal-probe/",
-   "note": "Walter and his holding company, TWG Global, are reportedly talking with federal authorities to avoid indictments. Some of his businesses, including Guggenheim, were told they are no longer targets. TWG says it continues to cooperate."
-  },
-  {
-   "date": "2026-12-16",
-   "note": "Red Sox reliever Garrett Whitlock told MassLive's Chris Cotillo that basically zero progress has been made toward ending the lockout.",
-   "source": "RotoBaller / MassLive",
-   "title": "Whitlock: last week's talks were 'a 15-minute Zoom'",
-   "url": "https://www.rawchili.com/mlb/876303/"
-  },
-  {
-   "date": "2026-12-16",
-   "note": "Skenes said he probably wouldn't have taken a Mason Miller-style extension from Pittsburgh. He has three years of arbitration left and posted a 3.82 ERA and 4.2 WAR in 2026.",
-   "source": "Bleacher Nation",
-   "title": "Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
-   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/"
-  },
-  {
-   "date": "2026-12-16",
-   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post).",
-   "source": "RotoWire / New York Post",
-   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
-   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
+   "title": "Dodgers owner Mark Walter reportedly in talks to resolve federal fraud probe",
+   "url": "https://mynewsla.com/crime/2026/12/16/mark-walter-reportedly-in-talks-to-resolve-criminal-probe/"
   }
  ],
  "sources": [
+  {
+   "title": "Dodgers Nation / Yahoo Sports: No lockout deal expected before 2027",
+   "url": "https://sports.yahoo.com/mlb/articles/no-mlb-lockout-agreement-expected-033506169.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Skenes: 'nothing's off the table' on a Pirates extension",
+   "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html"
+  },
+  {
+   "title": "AP / Yahoo Sports: Fans and spring-training towns brace for a long freeze",
+   "url": "https://sports.yahoo.com/mlb/articles/major-league-baseball-fans-cold-212733634.html"
+  },
   {
    "title": "MLB Trade Rumors: Union rejects MLB's free-agent signing window",
    "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html"
   },
   {
-   "title": "Bleacher Report: Final bargaining session of 2026 ends with no movement",
-   "url": "https://bleacherreport.com/articles/25546454-mlb-mlbpas-final-cba-bargaining-session-2026-detailed-new-report-amid-lockout"
+   "title": "MLB Trade Rumors: Miles Mikolas weighs retirement, tinkers with a knuckleball",
+   "url": "https://www.mlbtraderumors.com/2026/12/miles-mikolas-considering-retirement-experimenting-with-knuckleball.html"
   },
   {
    "title": "MyNewsLA: Dodgers owner Mark Walter reportedly in talks to resolve federal fraud probe",
    "url": "https://mynewsla.com/crime/2026/12/16/mark-walter-reportedly-in-talks-to-resolve-criminal-probe/"
-  },
-  {
-   "title": "RotoBaller / MassLive: Whitlock: last week's talks were 'a 15-minute Zoom'",
-   "url": "https://www.rawchili.com/mlb/876303/"
-  },
-  {
-   "title": "Bleacher Nation: Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
-   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/"
-  },
-  {
-   "title": "RotoWire / New York Post: Shoki Oda stays in Japan, signs with Yomiuri",
-   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
   }
  ]
 }
