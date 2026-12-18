@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:40-05:00",
+ "updatedAt": "2026-12-17T22:39-05:00",
  "date": "2026-12-17",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,48 +8,63 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 16 of the lockout: the last bargaining session of the year is today, a player rep calls the first one 'a 15-minute Zoom,' and Paul Skenes says he wants free agency.",
+ "headline": "Day 16 of the lockout: MLB and the union quit for the year without touching the cap, and the players turned down a two-week free-agent signing window.",
  "news": [
   {
-   "title": "MLB and the union meet today for the last time before the holidays",
-   "source": "SportsToday",
-   "date": "2026-12-17",
-   "url": "https://sportstoday.fyi/news/mlb-and-players-meet-again-thursday-with-salary-cap-still-dividing-lockout-talks",
-   "note": "Thursday's session in New York is the second since the lockout began and the last of the year, per MLB.com's Mark Feinsand. The union still won't discuss the cap, and Manfred keeps citing a $451 million payroll gap."
-  },
-  {
-   "title": "Whitlock: last week's talks were 'a 15-minute Zoom'",
-   "source": "RotoBaller / MassLive",
-   "date": "2026-12-16",
-   "url": "https://www.rawchili.com/mlb/876303/",
-   "note": "Red Sox reliever Garrett Whitlock told MassLive's Chris Cotillo that basically zero progress has been made toward ending the lockout."
-  },
-  {
-   "title": "Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
-   "source": "Bleacher Nation",
-   "date": "2026-12-16",
-   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/",
-   "note": "Skenes said he probably wouldn't have taken a Mason Miller-style extension from Pittsburgh. He has three years of arbitration left and posted a 3.82 ERA and 4.2 WAR in 2026."
-  },
-  {
-   "title": "Yankees re-sign Eli Morgan to a minor-league deal",
+   "title": "Union rejects MLB's free-agent signing window",
    "source": "MLB Trade Rumors",
-   "date": "2026-12-16",
-   "url": "https://www.mlbtraderumors.com/new-york-yankees",
-   "note": "The former Cubs and Guardians reliever returns on a minor-league pact (Jon Heyman). He had a 2.21 ERA in 36 2/3 Triple-A innings in 2026 but a 13.8% walk rate."
+   "date": "2026-12-17",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html",
+   "note": "MLB wanted two weeks of open free agency from the Winter Meetings, then a freeze on major-league moves until February. The union said no, and talks resume in January with no date set (Alden González, ESPN)."
   },
   {
-   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
-   "source": "RotoWire / New York Post",
+   "title": "Final bargaining session of 2026 ends with no movement",
+   "source": "Bleacher Report",
+   "date": "2026-12-17",
+   "url": "https://bleacherreport.com/articles/25546454-mlb-mlbpas-final-cba-bargaining-session-2026-detailed-new-report-amid-lockout",
+   "note": "Thursday's meeting covered sports betting and transactions, not core economics. MLB's offer still has a $258.2 million cap and a $180.2 million floor."
+  },
+  {
+   "title": "Dodgers owner Mark Walter reportedly in talks to resolve federal fraud probe",
+   "source": "MyNewsLA",
    "date": "2026-12-16",
-   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918",
-   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post)."
+   "url": "https://mynewsla.com/crime/2026/12/16/mark-walter-reportedly-in-talks-to-resolve-criminal-probe/",
+   "note": "Walter and his holding company, TWG Global, are reportedly talking with federal authorities to avoid indictments. Some of his businesses, including Guggenheim, were told they are no longer targets. TWG says it continues to cooperate."
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Red Sox reliever Garrett Whitlock told MassLive's Chris Cotillo that basically zero progress has been made toward ending the lockout.",
+   "source": "RotoBaller / MassLive",
+   "title": "Whitlock: last week's talks were 'a 15-minute Zoom'",
+   "url": "https://www.rawchili.com/mlb/876303/"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "Skenes said he probably wouldn't have taken a Mason Miller-style extension from Pittsburgh. He has three years of arbitration left and posted a 3.82 ERA and 4.2 WAR in 2026.",
+   "source": "Bleacher Nation",
+   "title": "Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
+   "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/"
+  },
+  {
+   "date": "2026-12-16",
+   "note": "The 18-year-old Japanese prospect picked Yomiuri over MLB clubs after meeting several teams in November; the Dodgers were seen as favorites. The next international signing period is in limbo because of the lockout (Dylan Hernandez, NY Post).",
+   "source": "RotoWire / New York Post",
+   "title": "Shoki Oda stays in Japan, signs with Yomiuri",
+   "url": "https://rotowire.com/baseball/headlines/shoki-oda-news-remaining-in-japan-1028918"
   }
  ],
  "sources": [
   {
-   "title": "SportsToday: MLB and the union meet today for the last time before the holidays",
-   "url": "https://sportstoday.fyi/news/mlb-and-players-meet-again-thursday-with-salary-cap-still-dividing-lockout-talks"
+   "title": "MLB Trade Rumors: Union rejects MLB's free-agent signing window",
+   "url": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-free-agent-signing-window.html"
+  },
+  {
+   "title": "Bleacher Report: Final bargaining session of 2026 ends with no movement",
+   "url": "https://bleacherreport.com/articles/25546454-mlb-mlbpas-final-cba-bargaining-session-2026-detailed-new-report-amid-lockout"
+  },
+  {
+   "title": "MyNewsLA: Dodgers owner Mark Walter reportedly in talks to resolve federal fraud probe",
+   "url": "https://mynewsla.com/crime/2026/12/16/mark-walter-reportedly-in-talks-to-resolve-criminal-probe/"
   },
   {
    "title": "RotoBaller / MassLive: Whitlock: last week's talks were 'a 15-minute Zoom'",
@@ -58,10 +73,6 @@
   {
    "title": "Bleacher Nation: Paul Skenes: 'I want to go to free agency at this point. I want to win.'",
    "url": "https://bleachernation.com/cubs/2026/12/16/paul-skenes-said-some-things-that-probably-wont-thrill-pirates-fans/"
-  },
-  {
-   "title": "MLB Trade Rumors: Yankees re-sign Eli Morgan to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/new-york-yankees"
   },
   {
    "title": "RotoWire / New York Post: Shoki Oda stays in Japan, signs with Yomiuri",
