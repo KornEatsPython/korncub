@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:40-05:00",
+ "updatedAt": "2026-12-18T22:40-05:00",
  "season": 2026,
  "gameType": "Regular season",
  "team": {
@@ -18,7 +18,7 @@
    "ot": 83,
    "pct": 51.2,
    "rank": 8,
-   "mlb": 48.9
+   "mlb": 48.8
   },
   "catchers": {
    "chal": 174,
@@ -62,22 +62,22 @@
    "id": 133,
    "abbr": "ATH",
    "name": "Athletics",
-   "chal": 373,
+   "chal": 374,
    "ot": 225,
-   "tot": 60.3,
-   "bat": 56.8,
-   "batC": 155,
+   "tot": 60.2,
+   "bat": 56.4,
+   "batC": 156,
    "cat": 63.5,
    "catC": 208,
    "pit": 50.0,
    "pitC": 10,
    "pitO": 5,
-   "runs": 9.2,
+   "runs": 9.0,
    "r_tot": 2,
    "r_bat": 2,
    "r_cat": 6,
    "r_chal": 9,
-   "r_runs": 2
+   "r_runs": 3
   },
   {
    "id": 109,
