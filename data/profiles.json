@@ -152,7 +152,7 @@
     "Two cheap years left; no free-agent bidding"
    ],
    "role": "SP",
-   "status": "Trade target · Giants listening; Cubs and White Sox have monitored him (Levine, Nov. 30) · Bleacher Report's No. 1 trade target for the Cubs (Reuter, Dec. 18)",
+   "status": "Trade target · Giants listening; Cubs and White Sox have monitored him (Levine, Nov. 30) · Bleacher Report's No. 1 trade target for the Cubs (Reuter, Dec. 18) · Mets floated as a fit too (Sporting News, Dec. 20)",
    "take": "Webb had his worst ERA since 2021 (4.31) but a 3.45 FIP, and he still made 27 starts around knee bursitis and a blister. From 2021 to 2025 he ran a 3.19 ERA over 968 innings and led the NL in innings three straight years. Two years at $23M-ish a year is cheaper than Peralta or King, with no Skubal wait attached. Trade for him.",
    "verdict": "The best arm the Cubs can actually get this winter. A No. 1 on their staff."
   },
@@ -204,7 +204,7 @@
     ".816 OPS vs. righties"
    ],
    "role": "LF",
-   "status": "Free agent · unsigned at the lockout; Blue Jays interest (Bannon); Bleacher Report projects $42M from the Reds (Dec. 16); Mooney won't rule out a Cubs reunion (Dec. 12)",
+   "status": "Free agent · unsigned at the lockout; Blue Jays interest (Bannon); Bleacher Report projects $42M from the Reds (Dec. 16); Mooney won't rule out a Cubs reunion (Dec. 12) · Reds, Yankees, Phillies, Guardians and Angels named as fits (Cubbies Crib, Dec. 19)",
    "take": "Happ is a four-time Gold Glove winner and a finalist again, with a 103 OPS+ and 2.9 bWAR. He also hit .218, struck out 189 times, and posted a .484 OPS against lefties, which put him in a platoon by September. A $23.15M qualifying offer is more than he's worth, and he might accept it. The Cubs need a better left fielder, not a pricier version of this one. The Cubs passed on the QO Monday, which tells you they thought he'd take it.",
    "verdict": "Let him go unless the price drops."
   },
@@ -389,7 +389,8 @@
    "minus": [
     "Squared-up rate in the 15th percentile; 25.8% K rate",
     "xBA .263 vs. .280 actual",
-    ".846 OPS on the road vs. 1.045 at Wrigley"
+    ".846 OPS on the road vs. 1.045 at Wrigley",
+    "Steamer's 2027 projection: 127 wRC+ and 6.4 fWAR, with the walk rate falling to 8.9%"
    ],
    "name": "Pete Crow-Armstrong",
    "plus": [
@@ -402,7 +403,7 @@
    ],
    "role": "CF · Leadoff",
    "status": "Signed through 2032 · 2026 NL MVP (unanimous) · Hank Aaron Award · All-MLB First Team · Platinum Glove · Record $3.55M pre-arb bonus (Nov. 25)",
-   "take": "A unanimous MVP: 45 homers, 41 steals, 119 runs, 357 total bases and the best defensive season in baseball (+26 OAA). First Cub in the 40-40 club and the first unanimous Cubs MVP. He hit .225 through May 20, then .302/.400/.658 with 40 homers over his last 112 games. The bat ran hot: a .400 wOBA against a .372 xwOBA and a .327 BABIP. Even with some regression he's elite, but treat 2026 as the ceiling, not the floor. He was hitless in the Wild Card round.",
+   "take": "A unanimous MVP: 45 homers, 41 steals, 119 runs, 357 total bases and the best defensive season in baseball (+26 OAA). First Cub in the 40-40 club and the first unanimous Cubs MVP. He hit .225 through May 20, then .302/.400/.658 with 40 homers over his last 112 games. The bat ran hot: a .400 wOBA against a .372 xwOBA and a .327 BABIP. Even with some regression he's elite, but treat 2026 as the ceiling, not the floor. Steamer's first 2027 line agrees: .258/.333/.496, 33 homers, 34 steals. He was hitless in the Wild Card round.",
    "verdict": "The MVP was earned. The expected stats say 'great,' not 'otherworldly,' and great at $19M a year is the best contract in the sport."
   },
   "694037": {
@@ -496,5 +497,5 @@
    "verdict": "The Suzuki replacement, five years younger. Big power, real swing-and-miss."
   }
  },
- "updatedAt": "2026-12-19T22:47-05:00"
+ "updatedAt": "2026-12-20T09:49-05:00"
 }

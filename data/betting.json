@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.1 cents Saturday night. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
+    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.3 cents Sunday morning, about +1790, so a sportsbook is the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -45,7 +45,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Day 18 of the lockout and the board is frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18) and 5.1 cents to buy on Kalshi Saturday night. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11); FanDuel shows +310 for the division. A shorter season would help a thin rotation a little. Not enough to bet on yet.",
+  "note": "Day 19 of the lockout and the board is frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18) and 5.3 cents to buy on Kalshi Sunday morning. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11); FanDuel shows +310 for the division. A shorter season would help a thin rotation a little. Not enough to bet on yet.",
   "status": "Posted"
  },
  "market": null,
@@ -54,7 +54,7 @@
  "props": [],
  "sources": [
   {
-   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 19)",
+   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 20)",
    "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"
   },
   {
@@ -138,5 +138,5 @@
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   }
  ],
- "updatedAt": "2026-12-19T22:47-05:00"
+ "updatedAt": "2026-12-20T09:49-05:00"
 }

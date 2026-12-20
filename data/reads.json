@@ -2,21 +2,21 @@
  "articles": [
   {
    "source": "Cubbies Crib",
-   "author": "Brandon Glick",
-   "date": "2026-12-19",
-   "title": "Cubs' chances of a Carson Kelly reunion feel increasingly slim with Yankees lurking",
-   "url": "https://cubbiescrib.com/cubs-chances-of-a-carson-kelly-reunion-feel-increasingly-slim-with-yankees-lurking",
-   "verdict": "Half right",
-   "take": "Right about the threat: Kelly's .736 OPS the last two years beats the .672 the Yankees got from their catchers, and they can pay. Too relaxed about the other end. Handing Amaya the full-time job because Ayers is coming is how you punt a position for a year on a team with the reigning MVP."
+   "author": "Jordan Campbell",
+   "date": "2026-12-20",
+   "title": "Pete Crow-Armstrong's 2027 Steamer projections offer first glimpse at potential regression",
+   "url": "https://cubbiescrib.com/pete-crow-armstrong-s-2027-steamer-projections-offer-first-glimpse-at-potential-regression",
+   "verdict": "Strong",
+   "take": "Right conclusion: nobody should budget for another 10.6-win season, and the lineup needs a second bat. It undersells the projection, though. A 127 wRC+ with that glove is still 6.4 wins. The walk rate is the number to watch, and he's right to lead with it."
   },
   {
    "source": "Bleacher Nation",
    "author": "Jacob Zanolla",
-   "date": "2026-12-19",
-   "title": "Opening Day Prediction, Shaw's Trade Value, Trevor Bauer Ejected, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/19/cubs-bullets-121926/",
-   "verdict": "Strong",
-   "take": "He has been planning on June 1, which looks a lot less gloomy now that executives are whispering Memorial Day. The best point is about Shaw: if the Cubs like Ramírez more, so will everyone else, and the buyer picks the player. That's the hole in the 'just trade Shaw' plan, this page's version included."
+   "date": "2026-12-20",
+   "title": "Cubs Sign Cooper Hummel and Cody Bolton, Swanson's Contract, Salary Cap Punishments, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/20/cubs-bullets-122026/",
+   "verdict": "Half right",
+   "take": "Honest about Hummel: a 58 wRC+ in 119 big-league games is what it is. The Swanson tally, 15.8 fWAR in four years, backs the contract so far. But a .716 OPS and a career-low Cubs year at the plate are in the same paragraph, and the three years left are the ones that matter."
   },
   {
    "author": "Tyler Courtney",
@@ -269,6 +269,11 @@
       "grade": "C+",
       "name": "Hummel minor-league signing (outfielder)",
       "note": "A .422 OBP at Triple-A and a .163 average in the majors. Free, and the right position to stock if Shaw is leaving. He isn't the answer in left."
+     },
+     {
+      "grade": "C",
+      "name": "Bolton minor-league signing (reliever)",
+      "note": "A 5.66 big-league ERA and a 3.39 mark in the minors. Iowa depth and nothing else."
      },
      {
       "grade": "C",
@@ -555,7 +560,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 19 (evening): Day 18 of the lockout; talks are off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 20 (morning): Day 19 of the lockout; talks are off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -572,11 +577,19 @@
   "669020": "Middle-relief ERA, back-end peripherals. Fine in low leverage.",
   "673548": "The expected line is still well above average. Price him on that, not the surface numbers.",
   "676962": "Still very good, just not 228-ERA+ good.",
-  "691718": "Even after the haircut, a .372 xwOBA is elite.",
+  "691718": "Even after the haircut, a .372 xwOBA is elite. Steamer agrees on both halves: down to a 127 wRC+, still 6.4 wins.",
   "699393": "The largest gap on the team. Don't pencil him into a corner spot off this line.",
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Cubbies Crib (Campbell): Crow-Armstrong's 2027 Steamer projection (Dec. 20)",
+   "url": "https://cubbiescrib.com/pete-crow-armstrong-s-2027-steamer-projections-offer-first-glimpse-at-potential-regression"
+  },
+  {
+   "title": "Bleacher Nation (Zanolla): Hummel, Bolton, Swanson's contract (Dec. 20)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/20/cubs-bullets-122026/"
+  },
   {
    "title": "MLBTR (Wright): Cubs to sign Cooper Hummel to minor-league deal (Dec. 19)",
    "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html"
@@ -686,5 +699,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-19T22:47-05:00"
+ "updatedAt": "2026-12-20T09:49-05:00"
 }

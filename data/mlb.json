@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T22:39-05:00",
- "date": "2026-12-19",
+ "updatedAt": "2026-12-20T09:41-05:00",
+ "date": "2026-12-20",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,8 +8,29 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 18 of the lockout, and the date front offices whisper about is Memorial Day, not March.",
+ "headline": "Day 19 of the lockout, and minor-league deals are the only business anyone can do.",
  "news": [
+  {
+   "title": "Mets linked to Giants ace Logan Webb, even after signing Skubal",
+   "source": "Sporting News via Yahoo",
+   "date": "2026-12-20",
+   "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html",
+   "note": "It's a suggested fit from Bleacher Report's Joel Reuter, not a reported offer. Webb is signed through 2028, and no trade can happen until the lockout ends."
+  },
+  {
+   "title": "Rangers sign lefty Kazuto Taguchi from Japan",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-19",
+   "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html",
+   "note": "It's a minor-league contract after 12 seasons in NPB with Yomiuri and Yakult. He had a 3.14 ERA in 14 1/3 innings in 2026."
+  },
+  {
+   "title": "Orioles sign Zach Penrod and plan to start him",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-19",
+   "url": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html",
+   "note": "The 29-year-old lefty gets $900K if he makes the active roster. He walked 16% of hitters at Triple-A in 2026."
+  },
   {
    "date": "2026-12-19",
    "note": "Spring training brought Arizona $806.9 million in 2026, per an Arizona State study. Some Scottsdale restaurants make up to 70% of their yearly revenue in that stretch.",
@@ -18,42 +39,33 @@
    "url": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant"
   },
   {
-   "title": "Executives privately expect a Memorial Day weekend Opening Day",
+   "date": "2026-12-18",
+   "note": "Bob Nightengale (USA Today) says a deal is needed by the first week of March to save 162 games. One by the end of May would still allow 100-plus games and the July 13 All-Star Game at Wrigley Field.",
    "source": "RotoBaller",
-   "date": "2026-12-18",
-   "url": "https://www.rotoballer.com/player-news/several-mlb-executives-privately-believe-opening-day-could-be-memorial-day-weekend/2024793",
-   "note": "Bob Nightengale (USA Today) says a deal is needed by the first week of March to save 162 games. One by the end of May would still allow 100-plus games and the July 13 All-Star Game at Wrigley Field."
+   "title": "Executives privately expect a Memorial Day weekend Opening Day",
+   "url": "https://www.rotoballer.com/player-news/several-mlb-executives-privately-believe-opening-day-could-be-memorial-day-weekend/2024793"
   },
   {
-   "title": "Union chief calls owners' view of Latino players 'offensive'",
+   "date": "2026-12-18",
+   "note": "Bruce Meyer pushed back on the idea that Latino players could break ranks in the labor fight. The union's liaison to Latino players recently resigned.",
    "source": "ESPN via The Game Nashville",
-   "date": "2026-12-18",
-   "url": "https://www.thegamenashville.com/2026/12/18/mlbpa-chief-rips-owners-offensive-view-latino-players-may-break-union-ranks/",
-   "note": "Bruce Meyer pushed back on the idea that Latino players could break ranks in the labor fight. The union's liaison to Latino players recently resigned."
-  },
-  {
-   "date": "2026-12-18",
-   "note": "Wilson pitched for the Phillies, Cubs and Brewers in 2026, with a 4.33 ERA over 35 1/3 innings. Brennan hit .302 at Triple-A Sacramento.",
-   "source": "MLB Trade Rumors",
-   "title": "Reds add Bryse Wilson, Will Brennan and Alejo Lopez on minor-league deals",
-   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html"
-  },
-  {
-   "date": "2026-12-18",
-   "note": "Rob Segedin moves up to senior director of player development, with Michael Taylor (not the former outfielder) as director.",
-   "source": "MLB Trade Rumors",
-   "title": "Phillies hire ex-Reds coach Matt Tracy to run pitching development",
-   "url": "https://www.mlbtraderumors.com/2026/12/phillies-announce-personnel-moves.html"
-  },
-  {
-   "date": "2026-12-18",
-   "note": "He heads to Triple-A Buffalo. Jackson has hit .175 over 194 big-league games with six clubs.",
-   "source": "MLB Trade Rumors",
-   "title": "Blue Jays sign catcher Alex Jackson to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html"
+   "title": "Union chief calls owners' view of Latino players 'offensive'",
+   "url": "https://www.thegamenashville.com/2026/12/18/mlbpa-chief-rips-owners-offensive-view-latino-players-may-break-union-ranks/"
   }
  ],
  "sources": [
+  {
+   "title": "Sporting News via Yahoo: Mets linked to Giants ace Logan Webb, even after signing Skubal",
+   "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Rangers sign lefty Kazuto Taguchi from Japan",
+   "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Orioles sign Zach Penrod and plan to start him",
+   "url": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html"
+  },
   {
    "title": "Fox News: Arizona businesses brace for a lost Cactus League",
    "url": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant"
@@ -65,18 +77,6 @@
   {
    "title": "ESPN via The Game Nashville: Union chief calls owners' view of Latino players 'offensive'",
    "url": "https://www.thegamenashville.com/2026/12/18/mlbpa-chief-rips-owners-offensive-view-latino-players-may-break-union-ranks/"
-  },
-  {
-   "title": "MLB Trade Rumors: Reds add Bryse Wilson, Will Brennan and Alejo Lopez on minor-league deals",
-   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Phillies hire ex-Reds coach Matt Tracy to run pitching development",
-   "url": "https://www.mlbtraderumors.com/2026/12/phillies-announce-personnel-moves.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Blue Jays sign catcher Alex Jackson to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html"
   }
  ]
 }
