@@ -1,31 +1,40 @@
 {
  "articles": [
   {
-   "source": "Last Word On Sports",
+   "source": "Cubbies Crib",
+   "author": "Brandon Glick",
+   "date": "2026-12-19",
+   "title": "Cubs' chances of a Carson Kelly reunion feel increasingly slim with Yankees lurking",
+   "url": "https://cubbiescrib.com/cubs-chances-of-a-carson-kelly-reunion-feel-increasingly-slim-with-yankees-lurking",
+   "verdict": "Half right",
+   "take": "Right about the threat: Kelly's .736 OPS the last two years beats the .672 the Yankees got from their catchers, and they can pay. Too relaxed about the other end. Handing Amaya the full-time job because Ayers is coming is how you punt a position for a year on a team with the reigning MVP."
+  },
+  {
+   "source": "Bleacher Nation",
+   "author": "Jacob Zanolla",
+   "date": "2026-12-19",
+   "title": "Opening Day Prediction, Shaw's Trade Value, Trevor Bauer Ejected, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/19/cubs-bullets-121926/",
+   "verdict": "Strong",
+   "take": "He has been planning on June 1, which looks a lot less gloomy now that executives are whispering Memorial Day. The best point is about Shaw: if the Cubs like Ramírez more, so will everyone else, and the buyer picks the player. That's the hole in the 'just trade Shaw' plan, this page's version included."
+  },
+  {
    "author": "Tyler Courtney",
    "date": "2026-12-19",
+   "source": "Last Word On Sports",
+   "take": "Says the pen has no true closer, then says it's coming together pretty well. Pick one. The useful part is Zeferjahn's finish: a 2.70 ERA and 2.13 FIP from Aug. 24 on after he leaned on the sinker. Calling for a dominant closer while predicting a committee is how a team ends up with 28 blown saves again.",
    "title": "2027 Chicago Cubs Bullpen Breakdown: Best Arms And Top Needs",
    "url": "https://lastwordonsports.com/baseball/2026/12/19/chicago-cubs-bullpen-2027",
-   "verdict": "Half right",
-   "take": "Says the pen has no true closer, then says it's coming together pretty well. Pick one. The useful part is Zeferjahn's finish: a 2.70 ERA and 2.13 FIP from Aug. 24 on after he leaned on the sinker. Calling for a dominant closer while predicting a committee is how a team ends up with 28 blown saves again."
+   "verdict": "Half right"
   },
   {
-   "source": "Roundtable Sports",
    "author": "Sam Phalen",
    "date": "2026-12-18",
+   "source": "Roundtable Sports",
+   "take": "The most useful Cubs piece of the week because it checks the names. Megill is in Milwaukee, O'Brien is in St. Louis, and Hoffman probably isn't moving, so the road leads back to Iglesias. It should have dealt with the price: at the $20M he reportedly wants, he doesn't fit under the line they're guarding.",
    "title": "Trade Market Is Working Against the Chicago Cubs",
    "url": "https://sports.yahoo.com/mlb/articles/trade-market-working-against-chicago-224155084.html",
-   "verdict": "Strong",
-   "take": "The most useful Cubs piece of the week because it checks the names. Megill is in Milwaukee, O'Brien is in St. Louis, and Hoffman probably isn't moving, so the road leads back to Iglesias. It should have dealt with the price: at the $20M he reportedly wants, he doesn't fit under the line they're guarding."
-  },
-  {
-   "source": "Cubs on SI",
-   "author": "Doug Schwamb",
-   "date": "2026-12-18",
-   "title": "Projecting the Cubs' 2027 Opening Day Starting Rotation and Bullpen",
-   "url": "https://si.com/mlb/cubs/onsi/projecting-the-cubs-2027-opening-day-starting-rotation-and-bullpen-18",
-   "verdict": "Soft",
-   "take": "A fair inventory that never says the obvious thing about it. Steele slots in second without a big-league pitch since April 2025, and Cabrera is fourth off a 5.96 ERA. Penciling Horton back into the rotation this season skips over a timeline that starts in the second half at best."
+   "verdict": "Strong"
   },
   {
    "author": "Aldo Soto",
@@ -44,15 +53,6 @@
    "title": "Swansons in Chicago, a Quality Deal, Aging Curve Changes, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/18/swansons-in-chicago-a-quality-deal-aging-curve-changes-and-other-cubs-bullets/",
    "verdict": "Strong"
-  },
-  {
-   "source": "Cubbies Crib",
-   "author": "Jake Misener",
-   "date": "2026-12-17",
-   "title": "5 starting pitchers Cubs should prioritize trading for post-lockout",
-   "url": "https://cubbiescrib.com/5-starting-pitchers-cubs-should-prioritize-trading-for-post-lockout",
-   "verdict": "Strong",
-   "take": "Gets the most important call right: Warren over Weathers, because health is the thing this rotation lacks. Webb and Detmers are the obvious names. Keller is the miss: just under $39M over two years for a 5.29 ERA is buying low on something that isn't cheap."
   }
  ],
  "column": {
@@ -265,6 +265,11 @@
    },
    {
     "items": [
+     {
+      "grade": "C+",
+      "name": "Hummel minor-league signing (outfielder)",
+      "note": "A .422 OBP at Triple-A and a .163 average in the majors. Free, and the right position to stock if Shaw is leaving. He isn't the answer in left."
+     },
      {
       "grade": "C",
       "name": "Acuña minor-league signing (infielder)",
@@ -550,7 +555,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 19 (morning): Day 18 of the lockout; talks are off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 19 (evening): Day 18 of the lockout; talks are off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -572,6 +577,18 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "MLBTR (Wright): Cubs to sign Cooper Hummel to minor-league deal (Dec. 19)",
+   "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html"
+  },
+  {
+   "title": "Bleacher Nation (Zanolla): Opening Day prediction, Shaw's trade value (Dec. 19)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/19/cubs-bullets-121926/"
+  },
+  {
+   "title": "Cubbies Crib (Glick): Kelly reunion increasingly slim (Dec. 19)",
+   "url": "https://cubbiescrib.com/cubs-chances-of-a-carson-kelly-reunion-feel-increasingly-slim-with-yankees-lurking"
+  },
   {
    "title": "Last Word On Sports: 2027 Chicago Cubs Bullpen Breakdown: Best Arms And Top Needs",
    "url": "https://lastwordonsports.com/baseball/2026/12/19/chicago-cubs-bullpen-2027"
@@ -669,5 +686,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-19T09:48-05:00"
+ "updatedAt": "2026-12-19T22:47-05:00"
 }

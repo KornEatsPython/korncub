@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings and bet365 +2200; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.2 cents. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
+    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.1 cents Saturday night. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -20,7 +20,7 @@
     "call": "Pass",
     "implied": "27.0%",
     "market": "Cubs to win 2027 NL Central",
-    "note": "Bovada (via LVSB, updated Dec. 11): Brewers -130, Cubs +270, Pirates +550, Cardinals +1200. Fair on paper for the clear No. 2, but they finished 14 games back and the gap hasn't closed. Wait for the post-lockout starter; this number won't run away during a freeze.",
+    "note": "Bovada (via LVSB, updated Dec. 11): Brewers -130, Cubs +270, Pirates +550, Cardinals +1200. Fair on paper for the clear No. 2, but they finished 14 games back and the gap hasn't closed. Wait for the post-lockout starter; this number won't run away during a freeze. FanDuel's board shows +310, so that's the price to take if you ever want it.",
     "odds": "+270"
    },
    {
@@ -45,7 +45,7 @@
     "odds": "+3000"
    }
   ],
-  "note": "Day 18 of the lockout and nothing has moved: +2000 to +2200 at five books (VegasInsider, Dec. 18) and 5.2 cents to buy on Kalshi Saturday morning. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11). Nothing to bet until the arm is real.",
+  "note": "Day 18 of the lockout and the board is frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18) and 5.1 cents to buy on Kalshi Saturday night. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11); FanDuel shows +310 for the division. A shorter season would help a thin rotation a little. Not enough to bet on yet.",
   "status": "Posted"
  },
  "market": null,
@@ -56,6 +56,10 @@
   {
    "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 19)",
    "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"
+  },
+  {
+   "title": "FanDuel: Cubs futures board (checked Dec. 19)",
+   "url": "https://sportsbook.fanduel.com/teams/mlb/chicago-cubs/odds"
   },
   {
    "title": "VegasInsider: 2027 World Series odds, five books (Dec. 18)",
@@ -70,7 +74,7 @@
    "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-national-league-odds"
   },
   {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 14)",
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 17)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds/"
   },
   {
@@ -134,5 +138,5 @@
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   }
  ],
- "updatedAt": "2026-12-19T09:48-05:00"
+ "updatedAt": "2026-12-19T22:47-05:00"
 }

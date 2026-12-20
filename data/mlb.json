@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:48-05:00",
+ "updatedAt": "2026-12-19T22:39-05:00",
  "date": "2026-12-19",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,14 +8,28 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 18 of the lockout: no talks until January, and Arizona is starting to count what an empty spring would cost.",
+ "headline": "Day 18 of the lockout, and the date front offices whisper about is Memorial Day, not March.",
  "news": [
   {
    "date": "2026-12-19",
+   "note": "Spring training brought Arizona $806.9 million in 2026, per an Arizona State study. Some Scottsdale restaurants make up to 70% of their yearly revenue in that stretch.",
    "source": "Fox News",
    "title": "Arizona businesses brace for a lost Cactus League",
-   "url": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant",
-   "note": "Spring training brought Arizona $806.9 million in 2026, per an Arizona State study. Some Scottsdale restaurants make up to 70% of their yearly revenue in that stretch."
+   "url": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant"
+  },
+  {
+   "title": "Executives privately expect a Memorial Day weekend Opening Day",
+   "source": "RotoBaller",
+   "date": "2026-12-18",
+   "url": "https://www.rotoballer.com/player-news/several-mlb-executives-privately-believe-opening-day-could-be-memorial-day-weekend/2024793",
+   "note": "Bob Nightengale (USA Today) says a deal is needed by the first week of March to save 162 games. One by the end of May would still allow 100-plus games and the July 13 All-Star Game at Wrigley Field."
+  },
+  {
+   "title": "Union chief calls owners' view of Latino players 'offensive'",
+   "source": "ESPN via The Game Nashville",
+   "date": "2026-12-18",
+   "url": "https://www.thegamenashville.com/2026/12/18/mlbpa-chief-rips-owners-offensive-view-latino-players-may-break-union-ranks/",
+   "note": "Bruce Meyer pushed back on the idea that Latino players could break ranks in the labor fight. The union's liaison to Latino players recently resigned."
   },
   {
    "date": "2026-12-18",
@@ -33,30 +47,24 @@
   },
   {
    "date": "2026-12-18",
+   "note": "He heads to Triple-A Buffalo. Jackson has hit .175 over 194 big-league games with six clubs.",
    "source": "MLB Trade Rumors",
    "title": "Blue Jays sign catcher Alex Jackson to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html",
-   "note": "He heads to Triple-A Buffalo. Jackson has hit .175 over 194 big-league games with six clubs."
-  },
-  {
-   "date": "2026-12-18",
-   "source": "MLB Trade Rumors",
-   "title": "Athletics set their 2027 coaching staff",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-announce-coaching-staff.html",
-   "note": "Braxton Martinez joins as assistant hitting coach, Dan Hubbs is assistant pitching coach and Mike Aldrete is quality control coach. Casey Weathers was already reported as the new pitching coach."
-  },
-  {
-   "date": "2026-12-18",
-   "note": "Law professor Nathaniel Grow says owners could declare an impasse and install a cap on their own. They tried it in December 1994, and a judge blocked it the next spring.",
-   "source": "MLB Trade Rumors",
-   "title": "How owners could try to impose a salary cap",
-   "url": "https://mlbtraderumors.com/2026/12/how-mlb-legally-impose-salary-cap.html"
+   "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html"
   }
  ],
  "sources": [
   {
    "title": "Fox News: Arizona businesses brace for a lost Cactus League",
    "url": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant"
+  },
+  {
+   "title": "RotoBaller: Executives privately expect a Memorial Day weekend Opening Day",
+   "url": "https://www.rotoballer.com/player-news/several-mlb-executives-privately-believe-opening-day-could-be-memorial-day-weekend/2024793"
+  },
+  {
+   "title": "ESPN via The Game Nashville: Union chief calls owners' view of Latino players 'offensive'",
+   "url": "https://www.thegamenashville.com/2026/12/18/mlbpa-chief-rips-owners-offensive-view-latino-players-may-break-union-ranks/"
   },
   {
    "title": "MLB Trade Rumors: Reds add Bryse Wilson, Will Brennan and Alejo Lopez on minor-league deals",
@@ -69,22 +77,6 @@
   {
    "title": "MLB Trade Rumors: Blue Jays sign catcher Alex Jackson to a minor-league deal",
    "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html"
-  },
-  {
-   "title": "MLB Trade Rumors: Athletics set their 2027 coaching staff",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-announce-coaching-staff.html"
-  },
-  {
-   "title": "MLB Trade Rumors: How owners could try to impose a salary cap",
-   "url": "https://mlbtraderumors.com/2026/12/how-mlb-legally-impose-salary-cap.html"
-  },
-  {
-   "title": "Front Office Sports: Holiday break narrows window to save full season",
-   "url": "https://frontofficesports.com/article/mlb-lockout-holiday-break-narrows-window-to-save-full-season/"
-  },
-  {
-   "title": "ESPN: MLB, MLBPA hold final CBA talks of year",
-   "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement"
   }
  ]
 }
