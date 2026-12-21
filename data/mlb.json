@@ -1,1 +1,82 @@
-{"updatedAt": "2026-12-20T22:39-05:00", "date": "2026-12-20", "games": [], "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.", "next": {"date": "2027-02-19", "count": 17, "first": "Toronto Blue Jays at Pittsburgh Pirates"}, "headline": "Day 19 of the lockout: the Angels are down to two GM finalists, and the only signings in baseball are minor-league deals.", "news": [{"title": "Angels narrow GM search to Mike Groopman and Mike Fitzgerald", "source": "USA Today", "date": "2026-12-20", "url": "https://www.usatoday.com/story/sports/mlb/angels/2026/12/20/angels-gm-search-finalists-mike-groopman-mike-fitzgerald/93321026007", "note": "ESPN's Alden González first reported the two finalists: Boston assistant GM Groopman and Arizona assistant GM Fitzgerald. The hire waits on MLB approving Stan Kroenke's purchase of the club."}, {"title": "Astros postpone 2027 FanFest indefinitely", "source": "Astros Icebox", "date": "2026-12-20", "url": "https://astrosicebox.com/astros-postpone-fanfest-as-mlb-lockout-continues/", "note": "It was set for Jan. 23 at Daikin Park; 40-man players can't attend club events during the lockout. Caravan stops in January may go on with minor leaguers."}, {"title": "Mets linked to Giants ace Logan Webb, even after signing Skubal", "source": "Sporting News via Yahoo", "date": "2026-12-20", "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html", "note": "It's a suggested fit from Bleacher Report's Joel Reuter, not a reported offer. Webb is signed through 2028, and no trade can happen until the lockout ends."}, {"title": "Where the union and owners already agree, and why it doesn't matter yet", "source": "Pinstripe Alley via SportFusion", "date": "2026-12-19", "url": "https://www.sportfusion.com/news/85945717/mlb-lockout-where-mlbpa-owners-stand-as-sides-adjourn-until-the-new-year", "note": "There's agreement in principle on local-media revenue sharing, earlier free agency and the end of the qualifying offer, playoff reseeding and dropping salary escrow. Owners say none of it counts without a salary cap."}, {"title": "Rosenthal: clubs 'on edge' about lockout penalties", "source": "ClutchPoints", "date": "2026-12-19", "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-news-club-side-on-edge-talking-to-players-lockout", "note": "Ken Rosenthal says nearly every GM is refusing to talk about players for fear of severe penalties. Teams have told players to prepare for a normal Opening Day."}, {"title": "Rangers sign lefty Kazuto Taguchi from Japan", "source": "MLB Trade Rumors", "date": "2026-12-19", "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html", "note": "It's a minor-league contract after 12 seasons in NPB with Yomiuri and Yakult. He had a 3.14 ERA in 14 1/3 innings in 2026."}], "sources": [{"title": "USA Today: Angels narrow GM search to Mike Groopman and Mike Fitzgerald", "url": "https://www.usatoday.com/story/sports/mlb/angels/2026/12/20/angels-gm-search-finalists-mike-groopman-mike-fitzgerald/93321026007"}, {"title": "Astros Icebox: Astros postpone 2027 FanFest indefinitely", "url": "https://astrosicebox.com/astros-postpone-fanfest-as-mlb-lockout-continues/"}, {"title": "Sporting News via Yahoo: Mets linked to Giants ace Logan Webb, even after signing Skubal", "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html"}, {"title": "Pinstripe Alley via SportFusion: Where the union and owners already agree, and why it doesn't matter yet", "url": "https://www.sportfusion.com/news/85945717/mlb-lockout-where-mlbpa-owners-stand-as-sides-adjourn-until-the-new-year"}, {"title": "ClutchPoints: Rosenthal: clubs 'on edge' about lockout penalties", "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-news-club-side-on-edge-talking-to-players-lockout"}, {"title": "MLB Trade Rumors: Rangers sign lefty Kazuto Taguchi from Japan", "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html"}]}
+{
+ "updatedAt": "2026-12-21T09:39-05:00",
+ "date": "2026-12-21",
+ "games": [],
+ "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Day 20 of the lockout, no games until spring: the Angels' GM race now has three finalists, and nothing else in the majors can move.",
+ "news": [
+  {
+   "title": "Dodgers executive Billy Gasparino emerges as finalist for Angels' GM job",
+   "source": "NY Post via Yahoo",
+   "date": "2026-12-21",
+   "url": "https://sports.yahoo.com/mlb/articles/top-dodgers-executive-emerges-finalist-051914879.html",
+   "note": "The Orange County Register puts Dodgers AGM Billy Gasparino in the mix with Boston's Mike Groopman and Arizona's Mike Fitzgerald. The Angels are the only club without a head of baseball operations, and Kroenke's $4 billion purchase should close just after New Year's."
+  },
+  {
+   "date": "2026-12-20",
+   "note": "ESPN's Alden González first reported the two finalists: Boston assistant GM Groopman and Arizona assistant GM Fitzgerald. The hire waits on MLB approving Stan Kroenke's purchase of the club.",
+   "source": "USA Today",
+   "title": "Angels narrow GM search to Mike Groopman and Mike Fitzgerald",
+   "url": "https://www.usatoday.com/story/sports/mlb/angels/2026/12/20/angels-gm-search-finalists-mike-groopman-mike-fitzgerald/93321026007"
+  },
+  {
+   "date": "2026-12-20",
+   "note": "It was set for Jan. 23 at Daikin Park; 40-man players can't attend club events during the lockout. Caravan stops in January may go on with minor leaguers.",
+   "source": "Astros Icebox",
+   "title": "Astros postpone 2027 FanFest indefinitely",
+   "url": "https://astrosicebox.com/astros-postpone-fanfest-as-mlb-lockout-continues/"
+  },
+  {
+   "date": "2026-12-20",
+   "note": "It's a suggested fit from Bleacher Report's Joel Reuter, not a reported offer. Webb is signed through 2028, and no trade can happen until the lockout ends.",
+   "source": "Sporting News via Yahoo",
+   "title": "Mets linked to Giants ace Logan Webb, even after signing Skubal",
+   "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "There's agreement in principle on local-media revenue sharing, earlier free agency and the end of the qualifying offer, playoff reseeding and dropping salary escrow. Owners say none of it counts without a salary cap.",
+   "source": "Pinstripe Alley via SportFusion",
+   "title": "Where the union and owners already agree, and why it doesn't matter yet",
+   "url": "https://www.sportfusion.com/news/85945717/mlb-lockout-where-mlbpa-owners-stand-as-sides-adjourn-until-the-new-year"
+  },
+  {
+   "date": "2026-12-19",
+   "note": "Ken Rosenthal says nearly every GM is refusing to talk about players for fear of severe penalties. Teams have told players to prepare for a normal Opening Day.",
+   "source": "ClutchPoints",
+   "title": "Rosenthal: clubs 'on edge' about lockout penalties",
+   "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-news-club-side-on-edge-talking-to-players-lockout"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Dodgers executive Billy Gasparino emerges as finalist for Angels' GM job",
+   "url": "https://sports.yahoo.com/mlb/articles/top-dodgers-executive-emerges-finalist-051914879.html"
+  },
+  {
+   "title": "Angels narrow GM search to Mike Groopman and Mike Fitzgerald",
+   "url": "https://www.usatoday.com/story/sports/mlb/angels/2026/12/20/angels-gm-search-finalists-mike-groopman-mike-fitzgerald/93321026007"
+  },
+  {
+   "title": "Astros postpone 2027 FanFest indefinitely",
+   "url": "https://astrosicebox.com/astros-postpone-fanfest-as-mlb-lockout-continues/"
+  },
+  {
+   "title": "Mets linked to Giants ace Logan Webb, even after signing Skubal",
+   "url": "https://sports.yahoo.com/mlb/articles/mets-linked-trade-3-50-003943643.html"
+  },
+  {
+   "title": "Where the union and owners already agree, and why it doesn't matter yet",
+   "url": "https://www.sportfusion.com/news/85945717/mlb-lockout-where-mlbpa-owners-stand-as-sides-adjourn-until-the-new-year"
+  },
+  {
+   "title": "Rosenthal: clubs 'on edge' about lockout penalties",
+   "url": "https://clutchpoints.com/mlb/mlb-stories/mlb-news-club-side-on-edge-talking-to-players-lockout"
+  }
+ ]
+}
