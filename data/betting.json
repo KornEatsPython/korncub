@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi still asks 5.2 cents Monday night, about +1820, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
+    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi still asks 5.2 cents Tuesday morning, about +1820, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -27,25 +27,25 @@
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi still asks 12.4 cents Monday night, about +706, so a sportsbook ticket is the worst way to buy them. No value.",
+    "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi still asks 12.4 cents Tuesday morning, about +706, so a sportsbook ticket is the worst way to buy them. No value.",
     "odds": "+500"
    },
    {
     "call": "Pass",
     "implied": "4.8%",
     "market": "Padres to win 2027 World Series",
-    "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi asks 7.6 cents Monday night (about +1216), still worse than the +2500.",
+    "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi's ask jumped to 8.4 cents Tuesday morning (about +1090) from 7.6, still worse than the +2500.",
     "odds": "+2000"
    },
    {
     "call": "Pass",
     "implied": "3.2%",
     "market": "Pirates to win 2027 World Series",
-    "note": "+3000 at DraftKings, +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi asks 1.9 cents Monday night. The DraftKings number is the bad one.",
+    "note": "+3000 at DraftKings, +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi asks 1.9 cents Tuesday morning. The DraftKings number is the bad one.",
     "odds": "+3000"
    }
   ],
-  "note": "Day 20 of the lockout and the board is frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18) and still 5.2 cents to buy on Kalshi Monday night. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11); FanDuel shows +310 for the division. A shorter season would help a thin rotation a little. Not enough to bet on yet.",
+  "note": "Day 21 of the lockout and the board is frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18) and still 5.2 cents to buy on Kalshi Tuesday morning. Bovada was +1100 for the pennant (LVSB, Dec. 16) and +270 for the division (Dec. 11); FanDuel shows +310 for the division. A shorter season would help a thin rotation a little. Not enough to bet on yet.",
   "status": "Posted"
  },
  "market": null,
@@ -54,7 +54,7 @@
  "props": [],
  "sources": [
   {
-   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 21, evening)",
+   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 22, morning)",
    "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"
   },
   {
@@ -138,5 +138,5 @@
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   }
  ],
- "updatedAt": "2026-12-21T22:55-05:00"
+ "updatedAt": "2026-12-22T09:47-05:00"
 }

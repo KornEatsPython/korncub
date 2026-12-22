@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21T22:40-05:00",
- "date": "2026-12-21",
+ "updatedAt": "2026-12-22T09:40-05:00",
+ "date": "2026-12-22",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,35 +8,35 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 20 of the lockout, no games until spring: the union wants daily talks, MLB says it's waiting on answers, and the Angels' GM race is down to three.",
+ "headline": "Day 21 of the lockout: union chief Bruce Meyer says the sides are 'very far apart,' international signings are frozen, and the Angels' GM race is down to three.",
  "news": [
   {
+   "date": "2026-12-21",
+   "note": "Chris Bassitt, on the union's executive subcommittee, says the sides should meet every day and can still save spring. MLB's Glen Caplin replied that the union hasn't answered offers including a $1M minimum for 0-6 players and an end to escrow.",
+   "source": "MLB Trade Rumors",
    "title": "Bassitt wants daily bargaining; MLB says it's available 'on any cadence'",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-21",
-   "url": "https://mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html",
-   "note": "Chris Bassitt, on the union's executive subcommittee, says the sides should meet every day and can still save spring. MLB's Glen Caplin replied that the union hasn't answered offers including a $1M minimum for 0-6 players and an end to escrow."
+   "url": "https://mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html"
   },
   {
-   "title": "Angels add Dodgers AGM Billy Gasparino to head-of-baseball-ops finalists",
+   "date": "2026-12-21",
+   "note": "Gasparino joins Arizona's Mike Fitzgerald and Boston's Mike Groopman, per the Orange County Register. MLBTR adds that Guardians AGM Matt Forman and Braves AGM Ben Sestanovich are out of the running.",
    "source": "Dodgers Nation via Yahoo",
-   "date": "2026-12-21",
-   "url": "https://sports.yahoo.com/mlb/articles/angels-add-dodgers-assistant-gm-195035412.html",
-   "note": "Gasparino joins Arizona's Mike Fitzgerald and Boston's Mike Groopman, per the Orange County Register. MLBTR adds that Guardians AGM Matt Forman and Braves AGM Ben Sestanovich are out of the running."
+   "title": "Angels add Dodgers AGM Billy Gasparino to head-of-baseball-ops finalists",
+   "url": "https://sports.yahoo.com/mlb/articles/angels-add-dodgers-assistant-gm-195035412.html"
   },
   {
+   "date": "2026-12-21",
+   "note": "The NC Dinos signed infielder Edouard Julien for $1M guaranteed and right-hander Jason Alexander for $700K plus incentives. With MLB frozen, overseas and minor-league deals are the only market.",
+   "source": "MLB Trade Rumors",
    "title": "Edouard Julien and Jason Alexander head to the KBO",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-21",
-   "url": "https://www.mlbtraderumors.com/transactions",
-   "note": "The NC Dinos signed infielder Edouard Julien for $1M guaranteed and right-hander Jason Alexander for $700K plus incentives. With MLB frozen, overseas and minor-league deals are the only market."
+   "url": "https://www.mlbtraderumors.com/transactions"
   },
   {
-   "title": "Correa says he's '100 percent' back from ankle surgery",
-   "source": "MLB Trade Rumors",
    "date": "2026-12-21",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-gm-search-player-chat-correa.html",
-   "note": "Carlos Correa says he's fully recovered from midseason ankle surgery and expects to be ready for 2027. Free-agent Lourdes Gurriel Jr. is 15-for-30 in the Dominican winter league."
+   "note": "Carlos Correa says he's fully recovered from midseason ankle surgery and expects to be ready for 2027. Free-agent Lourdes Gurriel Jr. is 15-for-30 in the Dominican winter league.",
+   "source": "MLB Trade Rumors",
+   "title": "Correa says he's '100 percent' back from ankle surgery",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-gm-search-player-chat-correa.html"
   },
   {
    "date": "2026-12-20",
