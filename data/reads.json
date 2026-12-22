@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "Roundtable Sports",
+   "source": "ChiCitySports",
+   "author": "Paul Magno",
+   "date": "2026-12-21",
+   "title": "Have the Chicago Cubs overlooked a potential infield disaster?",
+   "url": "https://www.chicitysports.com/chicago-cubs-first-base-michael-busch-decline-backup-2027/",
+   "take": "Argues the Cubs have no real plan behind Busch after his drop from 34 homers to 20, with Long traded and the backups all part-timers learning the spot. The diagnosis is right and overdue. The fix it implies, a free-agent backup, is the wrong size: the risk is Busch himself, and that's a bat-in-left-or-DH problem, not a bench problem.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-21",
+   "title": "Lockout Milestone, End Structure, Player Plans, Knuckleball, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/21/lockout-milestone-end-structure-player-plans-knuckleball-and-other-cubs-bullets/",
+   "take": "Calls this the third-longest lockout ever, expects it to pass 100 days, and reads the end state as a cap in everything but name. That's the most honest read of where the money talk is headed. The Levine note on Cubs players organizing their own camp at Bregman's facility is the useful Cubs nugget.",
+   "verdict": "Strong"
+  },
+  {
    "author": "Joey Pollizze",
    "date": "2026-12-20",
+   "source": "Roundtable Sports",
+   "take": "Argues the Cubs need a backup to Busch and offers Tyler Austin, Dominic Smith and Ryan Mountcastle. The need is fine; the list isn't. Austin is 35 and missed all of 2026, Mountcastle played eight games, and Smith is the only real option. A bench spot this small should go to someone who can also play an outfield corner.",
    "title": "Cubs Could Look At 3 First Baseman In Free Agency",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-could-look-3-first-031630005.html",
-   "take": "Argues the Cubs need a backup to Busch and offers Tyler Austin, Dominic Smith and Ryan Mountcastle. The need is fine; the list isn't. Austin is 35 and missed all of 2026, Mountcastle played eight games, and Smith is the only real option. A bench spot this small should go to someone who can also play an outfield corner.",
    "verdict": "Half right"
   },
   {
@@ -35,24 +53,6 @@
    "title": "Pete Crow-Armstrong's 2027 Steamer projections offer first glimpse at potential regression",
    "url": "https://cubbiescrib.com/pete-crow-armstrong-s-2027-steamer-projections-offer-first-glimpse-at-potential-regression",
    "verdict": "Strong"
-  },
-  {
-   "author": "Jacob Zanolla",
-   "date": "2026-12-20",
-   "source": "Bleacher Nation",
-   "take": "Honest about Hummel: a 58 wRC+ in 119 big-league games is what it is. The Swanson tally, 15.8 fWAR in four years, backs the contract so far. But a .716 OPS and a career-low Cubs year at the plate are in the same paragraph, and the three years left are the ones that matter.",
-   "title": "Cubs Sign Cooper Hummel and Cody Bolton, Swanson's Contract, Salary Cap Punishments, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/20/cubs-bullets-122026/",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Tyler Courtney",
-   "date": "2026-12-19",
-   "source": "Last Word On Sports",
-   "take": "Says the pen has no true closer, then says it's coming together pretty well. Pick one. The useful part is Zeferjahn's finish: a 2.70 ERA and 2.13 FIP from Aug. 24 on after he leaned on the sinker. Calling for a dominant closer while predicting a committee is how a team ends up with 28 blown saves again.",
-   "title": "2027 Chicago Cubs Bullpen Breakdown: Best Arms And Top Needs",
-   "url": "https://lastwordonsports.com/baseball/2026/12/19/chicago-cubs-bullpen-2027",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -711,5 +711,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-21T09:58-05:00"
+ "updatedAt": "2026-12-21T22:55-05:00"
 }
