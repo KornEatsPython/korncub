@@ -1,12 +1,21 @@
 {
  "articles": [
   {
-   "source": "Cubbies Crib",
+   "source": "Heavy (via Yahoo)",
+   "author": "Terrance Biggs",
+   "date": "2026-12-23",
+   "title": "Cubs' $120 Million Pitcher Trevor Rogers Opens Up About A Hidden Perk of Signing",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-120-million-pitcher-trevor-020726405.html",
+   "take": "A radio-hit recap dressed up as a story: Rogers wanted a winner, likes having Cabrera and Garrett around, and his in-laws can drive to Wrigley. The one useful number is the 69% first-pitch strike rate. It never touches the real question, which is why his ERA went from 1.81 to 4.03 and which one the Cubs paid $120M for.",
+   "verdict": "Soft"
+  },
+  {
    "author": "Jordan Campbell",
    "date": "2026-12-22",
+   "source": "Cubbies Crib",
+   "take": "Campbell uses Assad (3.64 ERA, optioned four times anyway) to show what a cap on options would change: MLB offered four a season, the union three. He's right that it hits pitching staffs hardest and that up-and-down arms won't vanish. He undersells the upside: a cap would stop the Cubs from treating a useful swingman as roster filler.",
    "title": "Cubs could lose a valuable roster-management crutch under MLB's next CBA",
    "url": "https://cubbiescrib.com/cubs-could-lose-a-valuable-roster-management-crutch-under-mlb-s-next-cba",
-   "take": "Campbell uses Assad (3.64 ERA, optioned four times anyway) to show what a cap on options would change: MLB offered four a season, the union three. He's right that it hits pitching staffs hardest and that up-and-down arms won't vanish. He undersells the upside: a cap would stop the Cubs from treating a useful swingman as roster filler.",
    "verdict": "Strong"
   },
   {
@@ -551,7 +560,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 22 (morning): Day 21 of the lockout; no big-league moves possible, talks off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 23 (morning): Day 22 of the lockout; no big-league moves possible, talks off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -706,5 +715,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-22T22:55-05:00"
+ "updatedAt": "2026-12-23T09:48-05:00"
 }

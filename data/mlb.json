@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T22:41-05:00",
- "date": "2026-12-22",
+ "updatedAt": "2026-12-23T09:48-05:00",
+ "date": "2026-12-23",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,52 +8,60 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 21 of the lockout: Congress wants MLB's books by tomorrow, Mexico and Venezuela are holding roster spots for big leaguers, and Michael Lorenzen just took $1 million to pitch in Korea.",
+ "headline": "Day 22 of the lockout: MLB owes Congress an answer on its finances today, and big leaguers keep drifting to winter ball and Asia.",
  "news": [
   {
-   "title": "House Democrats weigh antitrust bill as MLB's Dec. 23 deadline arrives",
+   "title": "MLB's deadline to answer House Democrats on its finances arrives",
+   "source": "USA Today (via Yahoo)",
+   "date": "2026-12-23",
+   "url": "https://sports.yahoo.com/sports-business/articles/mlb-owners-reveal-profits-congress-110348844.html",
+   "note": "Twelve House Democrats led by Dave Min want 10 years of league revenue and expenses plus every club's profit and loss by today; MLB says it will respond. The letter can't compel anything, but Democrats can subpoena once they take the committees in January."
+  },
+  {
+   "title": "Bassitt wants daily talks; Uribe debuts in the Dominican; Ozuna rebuilding in LIDOM",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-22",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html",
+   "note": "Brewers reliever Abner Uribe made his first LIDOM appearance since 2022 with Milwaukee closer Trevor Megill on the trade block. Marcell Ozuna, released by Pittsburgh in August, has an .875 OPS in 45 winter games and may need a minor-league deal."
+  },
+  {
+   "date": "2026-12-22",
+   "note": "MLB owes a group of House members a decade of club finances by Wednesday. Politico reports Reps. Dave Min and Val Hoyle are discussing legislation aimed at baseball's antitrust exemption; there's no bill or hearing yet.",
    "source": "SocialSportsWire (citing Politico)",
-   "date": "2026-12-22",
-   "url": "https://socialsportswire.com/story/mlb-faces-congressional-response-deadline-as-lawmakers-weigh-more",
-   "note": "MLB owes a group of House members a decade of club finances by Wednesday. Politico reports Reps. Dave Min and Val Hoyle are discussing legislation aimed at baseball's antitrust exemption; there's no bill or hearing yet."
+   "title": "House Democrats weigh antitrust bill as MLB's Dec. 23 deadline arrives",
+   "url": "https://socialsportswire.com/story/mlb-faces-congressional-response-deadline-as-lawmakers-weigh-more"
   },
   {
+   "date": "2026-12-22",
+   "note": "One year, $1 million including a $200,000 bonus. He can leave mid-season for a big-league deal if the new club pays KT a transfer fee, a lockout-era template other veterans may copy.",
+   "source": "PicksHub",
    "title": "Michael Lorenzen signs with KBO's KT Wiz, with an MLB out",
-   "source": "PicksHub",
-   "date": "2026-12-22",
-   "url": "https://www.pickshub.ca/blog/michael-lorenzen-kt-wiz-mlb-return-clause-2026",
-   "note": "One year, $1 million including a $200,000 bonus. He can leave mid-season for a big-league deal if the new club pays KT a transfer fee, a lockout-era template other veterans may copy."
+   "url": "https://www.pickshub.ca/blog/michael-lorenzen-kt-wiz-mlb-return-clause-2026"
   },
   {
+   "date": "2026-12-22",
+   "note": "ESPN has Boston's Mike Groopman and Arizona's Mike Fitzgerald still in it; the California Post adds the Dodgers' Billy Gasparino. The hire picks the next manager, but likely won't be announced until Kroenke's $4 billion purchase closes in the first quarter.",
+   "source": "PicksHub",
    "title": "Angels' baseball-ops search down to Groopman, Fitzgerald and Gasparino",
-   "source": "PicksHub",
-   "date": "2026-12-22",
-   "url": "https://www.pickshub.ca/blog/angels-baseball-operations-search-gasparino-groopman-fitzgerald-2026",
-   "note": "ESPN has Boston's Mike Groopman and Arizona's Mike Fitzgerald still in it; the California Post adds the Dodgers' Billy Gasparino. The hire picks the next manager, but likely won't be announced until Kroenke's $4 billion purchase closes in the first quarter."
+   "url": "https://www.pickshub.ca/blog/angels-baseball-operations-search-gasparino-groopman-fitzgerald-2026"
   },
   {
-   "title": "Mexico and Venezuela open roster spots for locked-out big leaguers",
+   "date": "2026-12-21",
+   "note": "Mexican League clubs can add up to six MLB players (one 'franchise player' at an open-market salary); Venezuelan clubs up to four. Both seasons start April 17.",
    "source": "AP via ABC News",
-   "date": "2026-12-21",
-   "url": "https://abcnews.com/Sports/wireStory/mexico-venezuela-open-roster-spots-big-leaguers-mlb-139104415",
-   "note": "Mexican League clubs can add up to six MLB players (one 'franchise player' at an open-market salary); Venezuelan clubs up to four. Both seasons start April 17."
-  },
-  {
-   "date": "2026-12-21",
-   "note": "Chris Bassitt, on the union's executive subcommittee, says the sides should meet every day and can still save spring. MLB's Glen Caplin replied that the union hasn't answered offers including a $1M minimum for 0-6 players and an end to escrow.",
-   "source": "MLB Trade Rumors",
-   "title": "Bassitt wants daily bargaining; MLB says it's available 'on any cadence'",
-   "url": "https://mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html"
-  },
-  {
-   "date": "2026-12-21",
-   "note": "The NC Dinos signed infielder Edouard Julien for $1M guaranteed and right-hander Jason Alexander for $700K plus incentives. With MLB frozen, overseas and minor-league deals are the only market.",
-   "source": "MLB Trade Rumors",
-   "title": "Edouard Julien and Jason Alexander head to the KBO",
-   "url": "https://www.mlbtraderumors.com/transactions"
+   "title": "Mexico and Venezuela open roster spots for locked-out big leaguers",
+   "url": "https://abcnews.com/Sports/wireStory/mexico-venezuela-open-roster-spots-big-leaguers-mlb-139104415"
   }
  ],
  "sources": [
+  {
+   "title": "USA Today via Yahoo (Kristie Ackert): Will MLB owners reveal profits? Congress wants answers on lockout (Dec. 23)",
+   "url": "https://sports.yahoo.com/sports-business/articles/mlb-owners-reveal-profits-congress-110348844.html"
+  },
+  {
+   "title": "MLB Trade Rumors (Charlie Wright): The Opener: Labor Negotiations, Player Chat, Ozuna (Dec. 22)",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html"
+  },
   {
    "title": "SocialSportsWire (citing Politico): House Democrats weigh antitrust bill as MLB's Dec. 23 deadline arrives",
    "url": "https://socialsportswire.com/story/mlb-faces-congressional-response-deadline-as-lawmakers-weigh-more"
