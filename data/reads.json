@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "source": "Cubbies Crib",
+   "author": "Jordan Campbell",
+   "date": "2026-12-22",
+   "title": "Cubs could lose a valuable roster-management crutch under MLB's next CBA",
+   "url": "https://cubbiescrib.com/cubs-could-lose-a-valuable-roster-management-crutch-under-mlb-s-next-cba",
+   "take": "Campbell uses Assad (3.64 ERA, optioned four times anyway) to show what a cap on options would change: MLB offered four a season, the union three. He's right that it hits pitching staffs hardest and that up-and-down arms won't vanish. He undersells the upside: a cap would stop the Cubs from treating a useful swingman as roster filler.",
+   "verdict": "Strong"
+  },
+  {
    "author": "Paul Magno",
    "date": "2026-12-21",
    "source": "ChiCitySports",
@@ -28,15 +37,6 @@
    "verdict": "Half right"
   },
   {
-   "author": "Jordan Campbell",
-   "date": "2026-12-20",
-   "source": "Cubbies Crib",
-   "take": "Calls Hummel bench competition, then makes the only point that matters: 40-man players can't play in the minors during a lockout, so Alcántara, Murray and Triantos have nowhere to go if April is lost. It also flags his .173/.291/.262 line against righties, which kills the platoon idea. Better than the transaction recaps, even if it lists him as a right-handed hitter while others call him a switch-hitter.",
-   "title": "Cubs sign former Brewers draft pick back from Japan with latest minor-league deal",
-   "url": "https://cubbiescrib.com/cubs-sign-former-brewers-draft-pick-back-from-japan-with-latest-minor-league-deal",
-   "verdict": "Strong"
-  },
-  {
    "author": "Inside The Diamonds staff",
    "date": "2026-12-20",
    "source": "Inside The Diamonds",
@@ -44,15 +44,6 @@
    "title": "Cubs Outfield 2027: Crow-Armstrong, Sato and One Open Corner",
    "url": "https://insidethediamonds.com/cubs-outfield-2027-crow-armstrong-sato-hummel/",
    "verdict": "Half right"
-  },
-  {
-   "author": "Jordan Campbell",
-   "date": "2026-12-20",
-   "source": "Cubbies Crib",
-   "take": "Right conclusion: nobody should budget for another 10.6-win season, and the lineup needs a second bat. It undersells the projection, though. A 127 wRC+ with that glove is still 6.4 wins. The walk rate is the number to watch, and he's right to lead with it.",
-   "title": "Pete Crow-Armstrong's 2027 Steamer projections offer first glimpse at potential regression",
-   "url": "https://cubbiescrib.com/pete-crow-armstrong-s-2027-steamer-projections-offer-first-glimpse-at-potential-regression",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -583,6 +574,10 @@
  },
  "sources": [
   {
+   "title": "Cubbies Crib: roster-management crutch under the next CBA (Dec. 22)",
+   "url": "https://cubbiescrib.com/cubs-could-lose-a-valuable-roster-management-crutch-under-mlb-s-next-cba"
+  },
+  {
    "title": "Cubs Could Look At 3 First Baseman In Free Agency (Roundtable Sports)",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-could-look-3-first-031630005.html"
   },
@@ -711,5 +706,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-22T09:47-05:00"
+ "updatedAt": "2026-12-22T22:55-05:00"
 }
