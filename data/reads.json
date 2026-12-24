@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "Heavy (via Yahoo)",
+   "source": "Last Word On Sports",
+   "author": "Tyler Courtney",
+   "date": "2026-12-23",
+   "title": "How the 2027 Chicago Cubs Outfield Is Shaping Up",
+   "url": "https://lastwordonsports.com/baseball/2026/12/23/cubs-outfield-2027",
+   "take": "Center and right are set with Crow-Armstrong and Sato, and left is an internal fight between Alcántara and Shaw. Correct on the board, thin on the why: no numbers for either left-field candidate, and it glosses over Sato's glove, which is the real right-field question. Arozarena and Happ get name-checked without a price.",
+   "verdict": "Soft"
+  },
+  {
+   "source": "Roundtable Sports (via Yahoo)",
+   "author": "Joey Pollizze",
+   "date": "2026-12-23",
+   "title": "Giants Pitcher Named Trade Fit For The Cubs",
+   "url": "https://sports.yahoo.com/mlb/articles/giants-pitcher-named-trade-fit-210436596.html",
+   "take": "Rehashes Bleacher Report's Logan Webb pick and makes the case: 1,189 innings since 2021, a 3.35 ERA over six years, a 4.31 in 2026 with the same underlying shape. The durability case is right and Webb is the right top target. But 'the Giants are said to be open to listening' has no source, and it never prices the deal beyond Shaw or Ramírez.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Terrance Biggs",
    "date": "2026-12-23",
+   "source": "Heavy (via Yahoo)",
+   "take": "A radio-hit recap dressed up as a story: Rogers wanted a winner, likes having Cabrera and Garrett around, and his in-laws can drive to Wrigley. The one useful number is the 69% first-pitch strike rate. It never touches the real question, which is why his ERA went from 1.81 to 4.03 and which one the Cubs paid $120M for.",
    "title": "Cubs' $120 Million Pitcher Trevor Rogers Opens Up About A Hidden Perk of Signing",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-120-million-pitcher-trevor-020726405.html",
-   "take": "A radio-hit recap dressed up as a story: Rogers wanted a winner, likes having Cabrera and Garrett around, and his in-laws can drive to Wrigley. The one useful number is the 69% first-pitch strike rate. It never touches the real question, which is why his ERA went from 1.81 to 4.03 and which one the Cubs paid $120M for.",
    "verdict": "Soft"
   },
   {
@@ -35,24 +53,6 @@
    "title": "Lockout Milestone, End Structure, Player Plans, Knuckleball, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/21/lockout-milestone-end-structure-player-plans-knuckleball-and-other-cubs-bullets/",
    "verdict": "Strong"
-  },
-  {
-   "author": "Joey Pollizze",
-   "date": "2026-12-20",
-   "source": "Roundtable Sports",
-   "take": "Argues the Cubs need a backup to Busch and offers Tyler Austin, Dominic Smith and Ryan Mountcastle. The need is fine; the list isn't. Austin is 35 and missed all of 2026, Mountcastle played eight games, and Smith is the only real option. A bench spot this small should go to someone who can also play an outfield corner.",
-   "title": "Cubs Could Look At 3 First Baseman In Free Agency",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-could-look-3-first-031630005.html",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Inside The Diamonds staff",
-   "date": "2026-12-20",
-   "source": "Inside The Diamonds",
-   "take": "The clean version of the left-field problem: Shaw, Ramírez and Alcántara hit 12 homers combined in 2026, while Suzuki and Happ hit 50. It lands on the right answer (don't leave the third spot to a minor-league invite) but treats Happ as a natural fit without facing the .218 average or the platoon split. Useful framing, soft conclusion.",
-   "title": "Cubs Outfield 2027: Crow-Armstrong, Sato and One Open Corner",
-   "url": "https://insidethediamonds.com/cubs-outfield-2027-crow-armstrong-sato-hummel/",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -715,5 +715,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/13/cubs-bullets-121326/"
   }
  ],
- "updatedAt": "2026-12-23T09:48-05:00"
+ "updatedAt": "2026-12-23T23:05-05:00"
 }
