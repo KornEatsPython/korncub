@@ -1,1 +1,142 @@
-{"card": [], "futures": {"items": [{"call": "Pass", "implied": "4.3%", "market": "Cubs to win 2027 World Series", "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.1 cents Wednesday morning, about +1860, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.", "odds": "+2200"}, {"call": "Pass", "implied": "8.3%", "market": "Cubs to win 2027 NL pennant", "note": "Bovada via LVSB (updated Dec. 16): Dodgers +205, Brewers +350, Mets +650, Phillies and Padres +1000, Cubs and Braves +1100. Roughly double their title price, which is the right ratio. No edge until the third starter is real.", "odds": "+1100"}, {"call": "Pass", "implied": "27.0%", "market": "Cubs to win 2027 NL Central", "note": "Bovada (via LVSB, updated Dec. 11): Brewers -130, Cubs +270, Pirates +550, Cardinals +1200. Fair on paper for the clear No. 2, but they finished 14 games back and the gap hasn't closed. Wait for the post-lockout starter; this number won't run away during a freeze. FanDuel's board shows +310, so that's the price to take if you ever want it.", "odds": "+270"}, {"call": "Pass", "implied": "16.7%", "market": "Brewers to win 2027 World Series", "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi asks 12.6 cents Wednesday morning, about +694, so a sportsbook ticket is the worst way to buy them. No value.", "odds": "+500"}, {"call": "Pass", "implied": "4.8%", "market": "Padres to win 2027 World Series", "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi's ask slipped back to 8.1 cents Wednesday morning (about +1135) from 8.4, still worse than the +2500.", "odds": "+2000"}, {"call": "Pass", "implied": "3.2%", "market": "Pirates to win 2027 World Series", "note": "+3000 at DraftKings, +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi still asks 1.9 cents Wednesday morning. The DraftKings number is the bad one.", "odds": "+3000"}], "note": "Day 23 of the lockout and the board is still frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18), 5.1 cents on Kalshi Wednesday morning. Bovada +1100 pennant (LVSB, Dec. 16), +270 division (Dec. 11); FanDuel +310 division. MLB's letter to Congress moved nothing; a shorter season would help a thin rotation a little. Not enough to bet on yet.", "status": "Posted"}, "market": null, "mode": "offseason", "pass": "No Cubs game until the spring opener on Feb. 19, and the lockout puts even that in doubt. No daily pick in the offseason.", "props": [], "sources": [{"title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 23, morning)", "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"}, {"title": "FanDuel: Cubs futures board (checked Dec. 19)", "url": "https://sportsbook.fanduel.com/teams/mlb/chicago-cubs/odds"}, {"title": "VegasInsider: 2027 World Series odds, five books (Dec. 18)", "url": "https://www.vegasinsider.com/mlb/odds/futures/"}, {"title": "Boyd's Bets: 2027 World Series odds, five-book middle (Dec. 15)", "url": "https://www.boydsbets.com/odds-to-win-the-world-series/"}, {"title": "LVSB: 2027 National League odds (Bovada; updated Dec. 16)", "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-national-league-odds"}, {"title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 17)", "url": "https://www.cbssports.com/betting/news/world-series-odds/"}, {"title": "PredictionBetting: Kalshi and Polymarket World Series board (Dec. 17)", "url": "https://predictionbetting.com/mlb/world-series/"}, {"title": "LVSB: 2027 MLB divisions odds (Bovada; updated Dec. 11)", "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-divisions-odds"}, {"title": "MLB.com (Feinsand): First post-lockout bargaining session (Dec. 10)", "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"}, {"title": "TheSpread: MLB futures board (NL pennant, NL Central; Dec. 9)", "url": "https://www.thespread.com/mlb-futures/"}, {"title": "Betfirm: World Series odds by sportsbook (Dec. 8)", "url": "https://www.betfirm.com/world-series-odds/"}, {"title": "ESPN: MLB futures, 2027 World Series (DraftKings, Dec. 7)", "url": "https://www.espn.com/mlb/futures"}, {"title": "Prediction Markets Picks: Kalshi vs Polymarket World Series board (Dec. 5)", "url": "https://predictionmarketspicks.com/mlb/world-series-odds"}, {"title": "SI: World Series odds for every team following lockout (Dec. 2)", "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"}, {"title": "AP via Newsday: Brewers reach 1-year, $16.5M deal with Soroka (Dec. 1)", "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632"}, {"title": "Field Level Media: Padres acquire Jarren Duran for 3 prospects (Dec. 1)", "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/"}, {"title": "ESPN: Mason Miller, Padres reach 6-year, $83M extension (Dec. 1)", "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension"}, {"title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)", "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"}, {"title": "FanDuel Sportsbook: World Series 2027 (Nov. 30)", "url": "https://sportsbook.fanduel.com/navigation/mlb"}, {"title": "FOX Sports: World Series futures (Nov. 30)", "url": "https://www.foxsports.com/mlb/team-futures?future=World_Series_Champion&id=3613&segmentId=0"}, {"title": "FOX Sports: Chicago Cubs odds (Nov. 29)", "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"}], "updatedAt": "2026-12-24T22:55-05:00"}
+{
+ "card": [],
+ "futures": {
+  "items": [
+   {
+    "call": "Pass",
+    "implied": "4.3%",
+    "market": "Cubs to win 2027 World Series",
+    "note": "DraftKings still +2200 (CBS, Dec. 17), same as bet365; BetMGM, Caesars and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 5.1 cents Wednesday morning, about +1860, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
+    "odds": "+2200"
+   },
+   {
+    "call": "Pass",
+    "implied": "8.3%",
+    "market": "Cubs to win 2027 NL pennant",
+    "note": "Bovada via LVSB (updated Dec. 16): Dodgers +205, Brewers +350, Mets +650, Phillies and Padres +1000, Cubs and Braves +1100. Roughly double their title price, which is the right ratio. No edge until the third starter is real.",
+    "odds": "+1100"
+   },
+   {
+    "call": "Pass",
+    "implied": "27.0%",
+    "market": "Cubs to win 2027 NL Central",
+    "note": "Bovada (via LVSB, updated Dec. 11): Brewers -130, Cubs +270, Pirates +550, Cardinals +1200. Fair on paper for the clear No. 2, but they finished 14 games back and the gap hasn't closed. Wait for the post-lockout starter; this number won't run away during a freeze. FanDuel's board shows +310, so that's the price to take if you ever want it.",
+    "odds": "+270"
+   },
+   {
+    "call": "Pass",
+    "implied": "16.7%",
+    "market": "Brewers to win 2027 World Series",
+    "note": "+500 at DraftKings, +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi asks 12.6 cents Wednesday morning, about +694, so a sportsbook ticket is the worst way to buy them. No value.",
+    "odds": "+500"
+   },
+   {
+    "call": "Pass",
+    "implied": "4.8%",
+    "market": "Padres to win 2027 World Series",
+    "note": "+2000 at DraftKings and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi's ask slipped back to 8.1 cents Wednesday morning (about +1135) from 8.4, still worse than the +2500.",
+    "odds": "+2000"
+   },
+   {
+    "call": "Pass",
+    "implied": "3.2%",
+    "market": "Pirates to win 2027 World Series",
+    "note": "+3000 at DraftKings, +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi still asks 1.9 cents Wednesday morning. The DraftKings number is the bad one.",
+    "odds": "+3000"
+   }
+  ],
+  "note": "Christmas Day, Day 24 of the lockout, and the board is still frozen: +2000 to +2200 at five books (VegasInsider, Dec. 18), 5.1 cents on Kalshi as of Wednesday. Bovada +1100 pennant (LVSB, Dec. 16), +270 division (Dec. 11); FanDuel +310 division. No talks until January, so no reason to move. Not enough to bet on yet.",
+  "status": "Posted"
+ },
+ "market": null,
+ "mode": "offseason",
+ "pass": "No Cubs game until the spring opener on Feb. 19, and the lockout puts even that in doubt. No daily pick in the offseason.",
+ "props": [],
+ "sources": [
+  {
+   "title": "Kalshi: 2027 Pro Baseball Champion market (Dec. 23, morning)",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXMLB&status=open&with_nested_markets=true"
+  },
+  {
+   "title": "FanDuel: Cubs futures board (checked Dec. 19)",
+   "url": "https://sportsbook.fanduel.com/teams/mlb/chicago-cubs/odds"
+  },
+  {
+   "title": "VegasInsider: 2027 World Series odds, five books (Dec. 18)",
+   "url": "https://www.vegasinsider.com/mlb/odds/futures/"
+  },
+  {
+   "title": "Boyd's Bets: 2027 World Series odds, five-book middle (Dec. 15)",
+   "url": "https://www.boydsbets.com/odds-to-win-the-world-series/"
+  },
+  {
+   "title": "LVSB: 2027 National League odds (Bovada; updated Dec. 16)",
+   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-national-league-odds"
+  },
+  {
+   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 17)",
+   "url": "https://www.cbssports.com/betting/news/world-series-odds/"
+  },
+  {
+   "title": "PredictionBetting: Kalshi and Polymarket World Series board (Dec. 17)",
+   "url": "https://predictionbetting.com/mlb/world-series/"
+  },
+  {
+   "title": "LVSB: 2027 MLB divisions odds (Bovada; updated Dec. 11)",
+   "url": "https://lasvegassportsbetting.com/mlb-baseball/2027-mlb-divisions-odds"
+  },
+  {
+   "title": "MLB.com (Feinsand): First post-lockout bargaining session (Dec. 10)",
+   "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
+  },
+  {
+   "title": "TheSpread: MLB futures board (NL pennant, NL Central; Dec. 9)",
+   "url": "https://www.thespread.com/mlb-futures/"
+  },
+  {
+   "title": "Betfirm: World Series odds by sportsbook (Dec. 8)",
+   "url": "https://www.betfirm.com/world-series-odds/"
+  },
+  {
+   "title": "ESPN: MLB futures, 2027 World Series (DraftKings, Dec. 7)",
+   "url": "https://www.espn.com/mlb/futures"
+  },
+  {
+   "title": "Prediction Markets Picks: Kalshi vs Polymarket World Series board (Dec. 5)",
+   "url": "https://predictionmarketspicks.com/mlb/world-series-odds"
+  },
+  {
+   "title": "SI: World Series odds for every team following lockout (Dec. 2)",
+   "url": "https://www.si.com/betting/world-series-odds-for-every-mlb-team-following-lockout-dodgers-favored-mets-biggest-movers"
+  },
+  {
+   "title": "AP via Newsday: Brewers reach 1-year, $16.5M deal with Soroka (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/milwaukee-brewers-michael-soroka-g35632"
+  },
+  {
+   "title": "Field Level Media: Padres acquire Jarren Duran for 3 prospects (Dec. 1)",
+   "url": "https://fieldlevelmedia.com/mlb/reports-padres-acquire-jarren-duran-from-red-sox-for-3-prospects/"
+  },
+  {
+   "title": "ESPN: Mason Miller, Padres reach 6-year, $83M extension (Dec. 1)",
+   "url": "https://www.espn.co.uk/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension"
+  },
+  {
+   "title": "AP via Newsday: Nationals land Pivetta, 1 yr, $10M (Dec. 1)",
+   "url": "https://www.newsday.com/sports/baseball/washington-nationals-nick-pivetta-d66781"
+  },
+  {
+   "title": "FanDuel Sportsbook: World Series 2027 (Nov. 30)",
+   "url": "https://sportsbook.fanduel.com/navigation/mlb"
+  },
+  {
+   "title": "FOX Sports: World Series futures (Nov. 30)",
+   "url": "https://www.foxsports.com/mlb/team-futures?future=World_Series_Champion&id=3613&segmentId=0"
+  },
+  {
+   "title": "FOX Sports: Chicago Cubs odds (Nov. 29)",
+   "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
+  }
+ ],
+ "updatedAt": "2026-12-25T09:55-05:00"
+}

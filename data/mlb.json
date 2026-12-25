@@ -1,1 +1,90 @@
-{"updatedAt": "2026-12-24T22:40-05:00", "date": "2026-12-24", "games": [], "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.", "next": {"date": "2027-02-19", "count": 17, "first": "Toronto Blue Jays at Pittsburgh Pirates"}, "headline": "Christmas Eve, Day 23 of the lockout: Sugano goes home to Yomiuri and the Cardinals and Phillies fill out camp with minor-league deals while the big-league market sleeps.", "news": [{"title": "Tomoyuki Sugano returns to the Yomiuri Giants", "source": "MLB Trade Rumors", "date": "2026-12-24", "url": "https://www.mlbtraderumors.com/transactions", "note": "The 37-year-old right-hander goes back to the NPB club where he spent his first 12 pro seasons (team announcement). He threw 154 1/3 innings over 29 starts for Colorado in 2026."}, {"title": "Cardinals sign James Outman to a minor-league deal", "source": "MLB Trade Rumors", "date": "2026-12-24", "url": "https://www.mlbtraderumors.com/transactions", "note": "The 29-year-old outfielder gets a spring invite after hitting .156 in 49 games for Minnesota and posting a .606 OPS in 100 plate appearances for Detroit in 2026."}, {"title": "Phillies bring back Lou Trivino on another minor-league deal", "source": "MLB Trade Rumors", "date": "2026-12-24", "url": "https://www.mlbtraderumors.com/transactions", "note": "Jon Heyman (NY Post) reported Trivino's fifth minors pact with Philadelphia since August 2025; lefty Josh Simpson also signed. Trivino had a 15.00 ERA in six big-league innings in 2026."}, {"date": "2026-12-23", "note": "The outfielder gets a spring-training invite and $1M if he reaches the majors (Robert Murray, FanSided; Fabian Ardaya, The Athletic). Minor-league deals are still allowed during the lockout.", "source": "MLB Trade Rumors", "title": "Dodgers sign Heston Kjerstad to a minor-league deal", "url": "https://www.mlbtraderumors.com/transactions"}, {"date": "2026-12-23", "note": "Manfred's 25-page letter to 12 House Democrats claims seven straight losing seasons but gives no club revenue or team P&Ls. The union says it 'completely ignored' the request; talks are expected to resume in January.", "source": "AP (via Yahoo)", "title": "MLB tells Congress it has lost money for seven straight seasons", "url": "https://sports.yahoo.com/sports-business/articles/mlb-tells-congress-lost-money-201700084.html"}, {"date": "2026-12-23", "note": "The league's version puts the player revenue share at 47.4% for 2022-26, down from 57.6% in 2003-06. It offers a $1M minimum and a ratification bonus of up to $285,000 a player for a deal by Feb. 1.", "source": "MLB.com", "title": "MLB's letter lays out its cap plan: $258M cap, $180M floor, five-year limit on free-agent deals", "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout"}], "sources": [{"title": "MLB Trade Rumors: Transactions", "url": "https://www.mlbtraderumors.com/transactions"}, {"title": "AP (via Yahoo): MLB tells Congress it has lost money for seven straight seasons", "url": "https://sports.yahoo.com/sports-business/articles/mlb-tells-congress-lost-money-201700084.html"}, {"title": "MLB.com: MLB's letter lays out its cap plan: $258M cap, $180M floor, five-year limit on free-agent deals", "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout"}, {"title": "EssentiallySports: Bruce Meyer: 'They avoided' Congress's request", "url": "https://www.essentiallysports.com/mlb-baseball-news-they-avoided-bruce-meyer-challenges-rob-manfreds-letter-with-thirty-billion-question/"}, {"title": "Heavy (via Yahoo): Patrick Wisdom reportedly signing with Hanshin", "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-5-slugger-suddenly-210905179.html"}, {"title": "MLB Trade Rumors: Bassitt wants daily talks; Uribe debuts in the Dominican; Ozuna rebuilding in LIDOM", "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html"}, {"title": "PicksHub: Michael Lorenzen signs with KBO's KT Wiz, with an MLB out", "url": "https://www.pickshub.ca/blog/michael-lorenzen-kt-wiz-mlb-return-clause-2026"}]}
+{
+ "updatedAt": "2026-12-25T09:40-05:00",
+ "date": "2026-12-25",
+ "games": [],
+ "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Christmas Day, Day 24 of the lockout: no games, no talks until January, and the only signings are minor-league deals and players heading overseas.",
+ "news": [
+  {
+   "title": "Mets sign Lenny Torres to a minor-league deal",
+   "source": "Sport Relay",
+   "date": "2026-12-24",
+   "url": "https://sportrelay.com/mlb/2026/12/24/mets-lenny-torres-agree-to-minor-league-deal/",
+   "note": "The right-hander, Cleveland's 2018 first-round pick (41st overall), announced it on Instagram. He has a 5.05 ERA over seven minor-league seasons and joins Rafael Montero and Ethan Roberts on Mets minors deals this month."
+  },
+  {
+   "date": "2026-12-24",
+   "note": "The 37-year-old right-hander goes back to the NPB club where he spent his first 12 pro seasons (team announcement). He threw 154 1/3 innings over 29 starts for Colorado in 2026.",
+   "source": "MLB Trade Rumors",
+   "title": "Tomoyuki Sugano returns to the Yomiuri Giants",
+   "url": "https://www.mlbtraderumors.com/transactions"
+  },
+  {
+   "date": "2026-12-24",
+   "note": "The 29-year-old outfielder gets a spring invite after hitting .156 in 49 games for Minnesota and posting a .606 OPS in 100 plate appearances for Detroit in 2026.",
+   "source": "MLB Trade Rumors",
+   "title": "Cardinals sign James Outman to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/transactions"
+  },
+  {
+   "date": "2026-12-24",
+   "note": "Jon Heyman (NY Post) reported Trivino's fifth minors pact with Philadelphia since August 2025; lefty Josh Simpson also signed. Trivino had a 15.00 ERA in six big-league innings in 2026.",
+   "source": "MLB Trade Rumors",
+   "title": "Phillies bring back Lou Trivino on another minor-league deal",
+   "url": "https://www.mlbtraderumors.com/transactions"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "The outfielder gets a spring-training invite and $1M if he reaches the majors (Robert Murray, FanSided; Fabian Ardaya, The Athletic). Minor-league deals are still allowed during the lockout.",
+   "source": "MLB Trade Rumors",
+   "title": "Dodgers sign Heston Kjerstad to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/transactions"
+  },
+  {
+   "date": "2026-12-23",
+   "note": "Manfred's 25-page letter to 12 House Democrats claims seven straight losing seasons but gives no club revenue or team P&Ls. The union says it 'completely ignored' the request; talks are expected to resume in January.",
+   "source": "AP (via Yahoo)",
+   "title": "MLB tells Congress it has lost money for seven straight seasons",
+   "url": "https://sports.yahoo.com/sports-business/articles/mlb-tells-congress-lost-money-201700084.html"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sport Relay: Mets, Lenny Torres agree to minor-league deal",
+   "url": "https://sportrelay.com/mlb/2026/12/24/mets-lenny-torres-agree-to-minor-league-deal/"
+  },
+  {
+   "title": "MLB Trade Rumors: Transactions",
+   "url": "https://www.mlbtraderumors.com/transactions"
+  },
+  {
+   "title": "AP (via Yahoo): MLB tells Congress it has lost money for seven straight seasons",
+   "url": "https://sports.yahoo.com/sports-business/articles/mlb-tells-congress-lost-money-201700084.html"
+  },
+  {
+   "title": "MLB.com: MLB's letter lays out its cap plan: $258M cap, $180M floor, five-year limit on free-agent deals",
+   "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout"
+  },
+  {
+   "title": "EssentiallySports: Bruce Meyer: 'They avoided' Congress's request",
+   "url": "https://www.essentiallysports.com/mlb-baseball-news-they-avoided-bruce-meyer-challenges-rob-manfreds-letter-with-thirty-billion-question/"
+  },
+  {
+   "title": "Heavy (via Yahoo): Patrick Wisdom reportedly signing with Hanshin",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-5-slugger-suddenly-210905179.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Bassitt wants daily talks; Uribe debuts in the Dominican; Ozuna rebuilding in LIDOM",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html"
+  },
+  {
+   "title": "PicksHub: Michael Lorenzen signs with KBO's KT Wiz, with an MLB out",
+   "url": "https://www.pickshub.ca/blog/michael-lorenzen-kt-wiz-mlb-return-clause-2026"
+  }
+ ]
+}
