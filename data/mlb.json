@@ -1,9 +1,43 @@
 {
- "date": "2026-12-26",
+ "updatedAt": "2026-12-27T09:40-05:00",
+ "date": "2026-12-27",
  "games": [],
- "headline": "Day 25 of the lockout and the only signings are overseas or on minor-league deals: Wisdom is officially a Hanshin Tiger and the Dodgers stock up on infield depth.",
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Day 26 of the lockout and the winter has gone global: Kyle Nicolas heads to Orix, Patrick Wisdom to Hanshin, and the only MLB deals are minor-league invites.",
  "news": [
+  {
+   "title": "Angels sign Kenny Rosenberg to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-26",
+   "url": "https://mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html",
+   "note": "The 31-year-old lefty comes back from two seasons in Korea with Kiwoom, where he had a 4.80 ERA in seven starts in 2026. The Angels still have no new head of baseball operations."
+  },
+  {
+   "title": "Kyle Nicolas signs with NPB's Orix Buffaloes",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-26",
+   "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html",
+   "note": "Orix announced the deal for the right-hander, whom Washington released in November. Another big-league arm taking a guaranteed job overseas instead of waiting out the lockout."
+  },
+  {
+   "title": "Athletics sign John Brebbia to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-26",
+   "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html",
+   "note": "The 36-year-old reliever gets a camp invite, per Robert Murray. Minor-league deals are the only MLB contracts clubs can sign during the lockout."
+  },
+  {
+   "title": "MLB says it has lost money seven straight seasons in letter to Congress",
+   "source": "AP via Boston.com",
+   "date": "2026-12-26",
+   "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress",
+   "note": "Manfred's 25-page letter says the players' share of revenue fell from 57.6% (2003-06) to 47.4% (2022-26). Rep. Dave Min says it fails 'to answer the key questions,' the union calls it 'filled with its usual distortions,' and bargaining resumes in January."
+  },
   {
    "title": "Hanshin makes Patrick Wisdom's signing official",
    "source": "MLB Trade Rumors",
@@ -16,43 +50,26 @@
    "source": "MLB Trade Rumors",
    "date": "2026-12-26",
    "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html",
-   "note": "Toro gets a spring invite and $1.2M if he makes the active roster (Fabian Ardaya, The Athletic). He hit .270/.351/.478 at Triple-A Omaha in 2026 and is out of options."
-  },
-  {
-   "date": "2026-12-25",
-   "note": "The former Braves and Rays outfielder gets one year worth up to $800,000 ($500,000 guaranteed). One more depth player taking a sure job overseas while MLB transactions stay frozen.",
-   "source": "Atlanta Braves On SI (via Yahoo)",
-   "title": "Stuart Fairchild signs with the KBO's Hanwha Eagles",
-   "url": "https://sports.yahoo.com/mlb/articles/former-braves-outfielder-inks-contract-200002059.html"
-  },
-  {
-   "date": "2026-12-24",
-   "note": "The right-hander, Cleveland's 2018 first-round pick (41st overall), announced it on Instagram. He has a 5.05 ERA over seven minor-league seasons and joins Rafael Montero and Ethan Roberts on Mets minors deals this month.",
-   "source": "Sport Relay",
-   "title": "Mets sign Lenny Torres to a minor-league deal",
-   "url": "https://sportrelay.com/mlb/2026/12/24/mets-lenny-torres-agree-to-minor-league-deal/"
-  },
-  {
-   "date": "2026-12-24",
-   "note": "The 37-year-old right-hander goes back to the NPB club where he spent his first 12 pro seasons (team announcement). He threw 154 1/3 innings over 29 starts for Colorado in 2026.",
-   "source": "MLB Trade Rumors",
-   "title": "Tomoyuki Sugano returns to the Yomiuri Giants",
-   "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "date": "2026-12-24",
-   "note": "The 29-year-old outfielder gets a spring invite after hitting .156 in 49 games for Minnesota and posting a .606 OPS in 100 plate appearances for Detroit in 2026.",
-   "source": "MLB Trade Rumors",
-   "title": "Cardinals sign James Outman to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
+   "note": "Toro gets a camp invite and $1.2M if he makes the active roster. Infield depth for the champs while the big-league market is frozen."
   }
  ],
- "next": {
-  "count": 17,
-  "date": "2027-02-19",
-  "first": "Toronto Blue Jays at Pittsburgh Pirates"
- },
  "sources": [
+  {
+   "title": "Angels sign Kenny Rosenberg to a minor-league deal",
+   "url": "https://mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html"
+  },
+  {
+   "title": "Kyle Nicolas signs with NPB's Orix Buffaloes",
+   "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html"
+  },
+  {
+   "title": "Athletics sign John Brebbia to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html"
+  },
+  {
+   "title": "MLB says it has lost money seven straight seasons in letter to Congress",
+   "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress"
+  },
   {
    "title": "Hanshin makes Patrick Wisdom's signing official",
    "url": "https://mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html"
@@ -62,21 +79,8 @@
    "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html"
   },
   {
-   "title": "Stuart Fairchild signs with the KBO's Hanwha Eagles",
-   "url": "https://sports.yahoo.com/mlb/articles/former-braves-outfielder-inks-contract-200002059.html"
-  },
-  {
-   "title": "Mets sign Lenny Torres to a minor-league deal",
-   "url": "https://sportrelay.com/mlb/2026/12/24/mets-lenny-torres-agree-to-minor-league-deal/"
-  },
-  {
-   "title": "Tomoyuki Sugano returns to the Yomiuri Giants",
-   "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "title": "Cardinals sign James Outman to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
+   "title": "MLB Stats API schedule",
+   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
   }
- ],
- "updatedAt": "2026-12-26T22:48-05:00"
+ ]
 }

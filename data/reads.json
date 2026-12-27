@@ -1,30 +1,39 @@
 {
  "articles": [
   {
-   "source": "Bleacher Nation",
-   "author": "Michael Cerami",
-   "date": "2026-12-26",
-   "title": "Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/",
-   "take": "The best money piece of the winter. Cerami shows the work: $224.75M on the tax books, a ten-year history of end-of-season payrolls, and a reasoned path to a ~$242M target that leaves about $17M. The conclusion follows from the numbers: the starter comes by trade and the cash goes to a reliever. The only soft spot is the target itself, which is his estimate of what ownership will tolerate, not anything the club has said.",
-   "verdict": "Nails it"
-  },
-  {
-   "source": "ChiCitySports",
-   "author": "Paul Magno",
-   "date": "2026-12-26",
-   "title": "Chicago Cubs 2027: The great bullpen debate",
-   "url": "https://www.chicitysports.com/chicago-cubs-2027-the-great-bullpen-debate-palencia-miller-zeferjahn-yarbrough/",
-   "take": "Useful for the ZiPS line (worst pen of any 2026 playoff team) and then talks itself out of it. 'The horses already exist' rests on bounce-backs from Palencia and Maton, seven scoreless Zeferjahn outings and a Hodge return with no date. That's the same hope that produced 28 blown saves. Right on the facts, wrong on the conclusion.",
+   "source": "Cubbies Crib",
+   "author": "Jordan Campbell",
+   "date": "2026-12-27",
+   "title": "Predicting the first Cubs' move Jed Hoyer will make as soon as the MLB lockout ends",
+   "url": "https://cubbiescrib.com/predicting-the-first-cubs-move-jed-hoyer-will-make-as-soon-as-the-mlb-lockout-ends",
+   "take": "Picks Logan Webb as the first move and argues the Cubs should absorb the roughly $47M left on his deal to keep the prospect cost down. That's the correct lever for a team with payroll room and a thin top of the farm. But it's a prediction with no reporting behind it; the only sourcing is old deadline interest in Detmers, and it never prices what Shaw alone actually buys.",
    "verdict": "Half right"
   },
   {
-   "source": "Roundtable Sports (via Yahoo)",
+   "author": "Michael Cerami",
+   "date": "2026-12-26",
+   "source": "Bleacher Nation",
+   "take": "The best money piece of the winter. Cerami shows the work: $224.75M on the tax books, a ten-year history of end-of-season payrolls, and a reasoned path to a ~$242M target that leaves about $17M. The conclusion follows from the numbers: the starter comes by trade and the cash goes to a reliever. The only soft spot is the target itself, which is his estimate of what ownership will tolerate, not anything the club has said.",
+   "title": "Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/",
+   "verdict": "Nails it"
+  },
+  {
+   "author": "Paul Magno",
+   "date": "2026-12-26",
+   "source": "ChiCitySports",
+   "take": "Useful for the ZiPS line (worst pen of any 2026 playoff team) and then talks itself out of it. 'The horses already exist' rests on bounce-backs from Palencia and Maton, seven scoreless Zeferjahn outings and a Hodge return with no date. That's the same hope that produced 28 blown saves. Right on the facts, wrong on the conclusion.",
+   "title": "Chicago Cubs 2027: The great bullpen debate",
+   "url": "https://www.chicitysports.com/chicago-cubs-2027-the-great-bullpen-debate-palencia-miller-zeferjahn-yarbrough/",
+   "verdict": "Half right"
+  },
+  {
    "author": "Joey Pollizze",
    "date": "2026-12-26",
+   "source": "Roundtable Sports (via Yahoo)",
+   "take": "Detmers over Webb and Eovaldi because he's younger. The 2026 line (3.36 ERA, 28.5% strikeouts) makes the case, but the piece skips the two things that decide it: the Angels have no baseball boss until the Kroenke sale closes, and the price is Shaw or Ramírez 'and more' with no sense of what more means. A list, not an argument.",
    "title": "The Chicago Cubs' Perfect Trade Target",
    "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-perfect-trade-target-150028059.html",
-   "take": "Detmers over Webb and Eovaldi because he's younger. The 2026 line (3.36 ERA, 28.5% strikeouts) makes the case, but the piece skips the two things that decide it: the Angels have no baseball boss until the Kroenke sale closes, and the price is Shaw or Ramírez 'and more' with no sense of what more means. A list, not an argument.",
    "verdict": "Soft"
   },
   {
@@ -43,15 +52,6 @@
    "take": "With the major-league Rule 5 on ice, protecting Wiggins bought nothing and costs him a supervised winter and minor-league games until the lockout ends; he's coming off a 6.75 ERA and a 17.3% walk rate in 42 2/3 innings. The cost is real and well spotted. 'Blunder' is pure hindsight; Glick admits as much in his subhead, and nobody was leaving a former top-100 arm exposed in November.",
    "title": "Cubs made a massive roster blunder with Jaxon Wiggins prior to the lockout",
    "url": "https://cubbiescrib.com/cubs-made-a-massive-roster-blunder-with-jaxon-wiggins-prior-to-the-lockout",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Paul Magno",
-   "date": "2026-12-24",
-   "source": "ChiCitySports",
-   "take": "Runs through FanGraphs' ZiPS for Crow-Armstrong (6.8 WAR), Bregman (.245/.334/.412) and Sato (25 HR) and calls it a troubling decline. The numbers are useful; the framing isn't. A drop from a career year is the default for any projection system, and the piece lists Happ and Kelly as lost when both are still unsigned. The Bregman line is the real takeaway, and it goes unexplored.",
-   "title": "Chicago Cubs' 2027 projections show troubling offensive declines",
-   "url": "https://www.chicitysports.com/chicago-cubs-2027-projections-pete-crow-armstrong-alex-bregman-teruaki-sato/",
    "verdict": "Half right"
   }
  ],
@@ -589,6 +589,10 @@
  },
  "sources": [
   {
+   "title": "Cubbies Crib: Predicting the first Cubs' move Jed Hoyer will make as soon as the MLB lockout ends (Dec. 27)",
+   "url": "https://cubbiescrib.com/predicting-the-first-cubs-move-jed-hoyer-will-make-as-soon-as-the-mlb-lockout-ends"
+  },
+  {
    "title": "Bleacher Nation: Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/"
   },
@@ -737,5 +741,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-26T22:48-05:00"
+ "updatedAt": "2026-12-27T09:58-05:00"
 }
