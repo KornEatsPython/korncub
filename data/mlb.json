@@ -1,21 +1,29 @@
 {
- "updatedAt": "2026-12-26T09:39-05:00",
  "date": "2026-12-26",
  "games": [],
+ "headline": "Day 25 of the lockout and the only signings are overseas or on minor-league deals: Wisdom is officially a Hanshin Tiger and the Dodgers stock up on infield depth.",
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
- "next": {
-  "date": "2027-02-19",
-  "count": 17,
-  "first": "Toronto Blue Jays at Pittsburgh Pirates"
- },
- "headline": "Day 25 of the lockout: no games, no talks until January, and the winter's signings keep going to Korea and Japan.",
  "news": [
   {
-   "title": "Stuart Fairchild signs with the KBO's Hanwha Eagles",
-   "source": "Atlanta Braves On SI (via Yahoo)",
+   "title": "Hanshin makes Patrick Wisdom's signing official",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-26",
+   "url": "https://mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html",
+   "note": "The Tigers announced a one-year deal for the former Cub, his second stint overseas after 35 homers for KIA in 2025. He hit 35 homers at Triple-A Tacoma in 2026 but went 5-for-50 in the majors."
+  },
+  {
+   "title": "Dodgers sign Abraham Toro to a minor-league deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-26",
+   "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html",
+   "note": "Toro gets a spring invite and $1.2M if he makes the active roster (Fabian Ardaya, The Athletic). He hit .270/.351/.478 at Triple-A Omaha in 2026 and is out of options."
+  },
+  {
    "date": "2026-12-25",
-   "url": "https://sports.yahoo.com/mlb/articles/former-braves-outfielder-inks-contract-200002059.html",
-   "note": "The former Braves and Rays outfielder gets one year worth up to $800,000 ($500,000 guaranteed). One more depth player taking a sure job overseas while MLB transactions stay frozen."
+   "note": "The former Braves and Rays outfielder gets one year worth up to $800,000 ($500,000 guaranteed). One more depth player taking a sure job overseas while MLB transactions stay frozen.",
+   "source": "Atlanta Braves On SI (via Yahoo)",
+   "title": "Stuart Fairchild signs with the KBO's Hanwha Eagles",
+   "url": "https://sports.yahoo.com/mlb/articles/former-braves-outfielder-inks-contract-200002059.html"
   },
   {
    "date": "2026-12-24",
@@ -37,23 +45,22 @@
    "source": "MLB Trade Rumors",
    "title": "Cardinals sign James Outman to a minor-league deal",
    "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "date": "2026-12-24",
-   "note": "Jon Heyman (NY Post) reported Trivino's fifth minors pact with Philadelphia since August 2025; lefty Josh Simpson also signed. Trivino had a 15.00 ERA in six big-league innings in 2026.",
-   "source": "MLB Trade Rumors",
-   "title": "Phillies bring back Lou Trivino on another minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "date": "2026-12-23",
-   "note": "The outfielder gets a spring-training invite and $1M if he reaches the majors (Robert Murray, FanSided; Fabian Ardaya, The Athletic). Minor-league deals are still allowed during the lockout.",
-   "source": "MLB Trade Rumors",
-   "title": "Dodgers sign Heston Kjerstad to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
   }
  ],
+ "next": {
+  "count": 17,
+  "date": "2027-02-19",
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
  "sources": [
+  {
+   "title": "Hanshin makes Patrick Wisdom's signing official",
+   "url": "https://mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html"
+  },
+  {
+   "title": "Dodgers sign Abraham Toro to a minor-league deal",
+   "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html"
+  },
   {
    "title": "Stuart Fairchild signs with the KBO's Hanwha Eagles",
    "url": "https://sports.yahoo.com/mlb/articles/former-braves-outfielder-inks-contract-200002059.html"
@@ -69,14 +76,7 @@
   {
    "title": "Cardinals sign James Outman to a minor-league deal",
    "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "title": "Phillies bring back Lou Trivino on another minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
-  },
-  {
-   "title": "Dodgers sign Heston Kjerstad to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/transactions"
   }
- ]
+ ],
+ "updatedAt": "2026-12-26T22:48-05:00"
 }

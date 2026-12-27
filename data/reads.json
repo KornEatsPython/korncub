@@ -1,40 +1,49 @@
 {
  "articles": [
   {
+   "source": "Bleacher Nation",
+   "author": "Michael Cerami",
+   "date": "2026-12-26",
+   "title": "Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/",
+   "take": "The best money piece of the winter. Cerami shows the work: $224.75M on the tax books, a ten-year history of end-of-season payrolls, and a reasoned path to a ~$242M target that leaves about $17M. The conclusion follows from the numbers: the starter comes by trade and the cash goes to a reliever. The only soft spot is the target itself, which is his estimate of what ownership will tolerate, not anything the club has said.",
+   "verdict": "Nails it"
+  },
+  {
+   "source": "ChiCitySports",
+   "author": "Paul Magno",
+   "date": "2026-12-26",
+   "title": "Chicago Cubs 2027: The great bullpen debate",
+   "url": "https://www.chicitysports.com/chicago-cubs-2027-the-great-bullpen-debate-palencia-miller-zeferjahn-yarbrough/",
+   "take": "Useful for the ZiPS line (worst pen of any 2026 playoff team) and then talks itself out of it. 'The horses already exist' rests on bounce-backs from Palencia and Maton, seven scoreless Zeferjahn outings and a Hodge return with no date. That's the same hope that produced 28 blown saves. Right on the facts, wrong on the conclusion.",
+   "verdict": "Half right"
+  },
+  {
    "source": "Roundtable Sports (via Yahoo)",
    "author": "Joey Pollizze",
    "date": "2026-12-26",
-   "title": "Top 3 Projected Cubs ERA Leaders In 2027",
-   "url": "https://sports.yahoo.com/mlb/articles/top-3-projected-cubs-era-033042058.html",
-   "take": "A ZiPS readout: Rogers 3.47 ERA over 160 2/3 innings, Steele 3.74 over 101, Brown 3.74 over 91 1/3. The numbers are fine; the framing isn't. It reads the ERAs as good news and skips that the innings totals are the story: two of the top three are projected for barely half a season, and one of them had neck surgery in November.",
+   "title": "The Chicago Cubs' Perfect Trade Target",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-perfect-trade-target-150028059.html",
+   "take": "Detmers over Webb and Eovaldi because he's younger. The 2026 line (3.36 ERA, 28.5% strikeouts) makes the case, but the piece skips the two things that decide it: the Angels have no baseball boss until the Kroenke sale closes, and the price is Shaw or Ramírez 'and more' with no sense of what more means. A list, not an argument.",
    "verdict": "Soft"
   },
   {
-   "source": "Cubbies Crib",
    "author": "Jordan Campbell",
    "date": "2026-12-25",
+   "source": "Cubbies Crib",
+   "take": "Argues extensions would be priced against cap space, not the tax line, if MLB gets the $258M cap it wants, using Crow-Armstrong's six-year, $115M deal as the model of buying early. The Crow-Armstrong point is right and worth repeating. The Bears comparison is a Christmas-Day stretch: the union calls a cap a non-starter, and nothing in the talks suggests one lands for 2027.",
    "title": "MLB salary cap would have Cubs taking notes from Bears' Caleb Williams contract talks",
    "url": "https://cubbiescrib.com/mlb-salary-cap-would-have-cubs-taking-notes-from-bears-caleb-williams-contract-talks",
-   "take": "Argues extensions would be priced against cap space, not the tax line, if MLB gets the $258M cap it wants, using Crow-Armstrong's six-year, $115M deal as the model of buying early. The Crow-Armstrong point is right and worth repeating. The Bears comparison is a Christmas-Day stretch: the union calls a cap a non-starter, and nothing in the talks suggests one lands for 2027.",
    "verdict": "Half right"
   },
   {
-   "source": "Cubbies Crib",
    "author": "Brandon Glick",
    "date": "2026-12-24",
+   "source": "Cubbies Crib",
+   "take": "With the major-league Rule 5 on ice, protecting Wiggins bought nothing and costs him a supervised winter and minor-league games until the lockout ends; he's coming off a 6.75 ERA and a 17.3% walk rate in 42 2/3 innings. The cost is real and well spotted. 'Blunder' is pure hindsight; Glick admits as much in his subhead, and nobody was leaving a former top-100 arm exposed in November.",
    "title": "Cubs made a massive roster blunder with Jaxon Wiggins prior to the lockout",
    "url": "https://cubbiescrib.com/cubs-made-a-massive-roster-blunder-with-jaxon-wiggins-prior-to-the-lockout",
-   "take": "With the major-league Rule 5 on ice, protecting Wiggins bought nothing and costs him a supervised winter and minor-league games until the lockout ends; he's coming off a 6.75 ERA and a 17.3% walk rate in 42 2/3 innings. The cost is real and well spotted. 'Blunder' is pure hindsight; Glick admits as much in his subhead, and nobody was leaving a former top-100 arm exposed in November.",
    "verdict": "Half right"
-  },
-  {
-   "source": "Roundtable Sports",
-   "author": "Joey Pollizze",
-   "date": "2026-12-24",
-   "title": "Clear Weakness For Cubs In Latest ZiPS Projection",
-   "url": "https://roundtable.io/sports/mlb/cubs/players/clear-weakness-for-cubs-in-latest-zips-projection",
-   "take": "The useful ZiPS piece: Rogers 3.2 WAR, Steele 2.1, then Itoh 1.7, Cabrera 1.0, Garrett 0.8, Horton 0.8, Brown 0.6, Assad 0.5, against five 1.5-WAR starters last year. That's the cleanest one-paragraph case for a post-lockout starter trade out there. It stops short of naming a price, which is the only part that matters now.",
-   "verdict": "Strong"
   },
   {
    "author": "Paul Magno",
@@ -44,15 +53,6 @@
    "title": "Chicago Cubs' 2027 projections show troubling offensive declines",
    "url": "https://www.chicitysports.com/chicago-cubs-2027-projections-pete-crow-armstrong-alex-bregman-teruaki-sato/",
    "verdict": "Half right"
-  },
-  {
-   "author": "Paul Magno",
-   "date": "2026-12-24",
-   "source": "ChiCitySports",
-   "take": "Argues Sato carries outsized pressure because the lineup lost Suzuki and probably Happ, Kelly and Conforto, and leans on Sharma's swing-rate note to show he got more aggressive as he got better. The swing-rate nugget is the useful part. The pressure thesis isn't: Crow-Armstrong, Bregman and Busch carry this lineup, and the piece's own facts are sloppy (it puts his Triple Crown in 2027).",
-   "title": "Chicago Cubs: Teruaki Sato will face extreme pressure to adapt and thrive",
-   "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-will-face-extreme-pressure-to-adapt-and-thrive-2027/",
-   "verdict": "Soft"
   }
  ],
  "column": {
@@ -271,9 +271,9 @@
       "note": "A .422 OBP at Triple-A and a .163 average in the majors. Free, and the right position to stock if Shaw is leaving. He isn't the answer in left."
      },
      {
+      "grade": "B",
       "id": 694393,
       "name": "Protecting Wiggins on the 40-man",
-      "grade": "B",
       "note": "Right call in November; the lockout turned it into a winter without the club's pitching staff for an arm with a 17.3% walk rate. Bad luck, not bad process."
      },
      {
@@ -566,7 +566,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 26 (morning): Day 25 of the lockout; no big-league moves possible, talks off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 26 (evening): Day 25 of the lockout; no big-league moves possible, talks off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -588,6 +588,18 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Bleacher Nation: Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/"
+  },
+  {
+   "title": "ChiCitySports: Chicago Cubs 2027: The great bullpen debate",
+   "url": "https://www.chicitysports.com/chicago-cubs-2027-the-great-bullpen-debate-palencia-miller-zeferjahn-yarbrough/"
+  },
+  {
+   "title": "Roundtable Sports (via Yahoo): The Chicago Cubs' Perfect Trade Target",
+   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-perfect-trade-target-150028059.html"
+  },
   {
    "title": "Top 3 Projected Cubs ERA Leaders In 2027",
    "url": "https://sports.yahoo.com/mlb/articles/top-3-projected-cubs-era-033042058.html"
@@ -725,5 +737,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-26T09:55-05:00"
+ "updatedAt": "2026-12-26T22:48-05:00"
 }
