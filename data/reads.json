@@ -1,12 +1,30 @@
 {
  "articles": [
   {
-   "source": "Cubbies Crib",
+   "source": "ChiCitySports",
+   "author": "Paul Magno",
+   "date": "2026-12-27",
+   "title": "Chicago Cubs make two intriguing pitching signings over the holiday weekend",
+   "url": "https://www.chicitysports.com/chicago-cubs-make-two-intriguing-pitching-signings-over-the-holiday-weekend-eduarniel-nunez-xavier-richards/",
+   "take": "Frames Nuñez and Richards as low-cost lottery tickets for a rotation and bullpen that are short on proven arms. The scouting read is right: triple-digit velocity and a plus slider are worth a free minor-league deal. But calling them 'intriguing' oversells it for a team whose real problem is a missing No. 3 starter; neither one changes the 2027 math.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Bleacher Nation",
+   "author": "Jacob Zanolla",
+   "date": "2026-12-27",
+   "title": "Sato's Confident Mentality, New Tread Signing, Triantos' Case for a Bench Spot, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/27/cubs-bullets-122726/",
+   "take": "Light lockout-week bullets, but the Triantos item is a real point: a .300 Triple-A hitter with 27 steals is a better bench answer than another veteran flier. The Sato section is cheerleading, and the Tread note is useful context on how the club is building pitching depth for free.",
+   "verdict": "Soft"
+  },
+  {
    "author": "Jordan Campbell",
    "date": "2026-12-27",
+   "source": "Cubbies Crib",
+   "take": "Picks Logan Webb as the first move and argues the Cubs should absorb the roughly $47M left on his deal to keep the prospect cost down. That's the correct lever for a team with payroll room and a thin top of the farm. But it's a prediction with no reporting behind it; the only sourcing is old deadline interest in Detmers, and it never prices what Shaw alone actually buys.",
    "title": "Predicting the first Cubs' move Jed Hoyer will make as soon as the MLB lockout ends",
    "url": "https://cubbiescrib.com/predicting-the-first-cubs-move-jed-hoyer-will-make-as-soon-as-the-mlb-lockout-ends",
-   "take": "Picks Logan Webb as the first move and argues the Cubs should absorb the roughly $47M left on his deal to keep the prospect cost down. That's the correct lever for a team with payroll room and a thin top of the farm. But it's a prediction with no reporting behind it; the only sourcing is old deadline interest in Detmers, and it never prices what Shaw alone actually buys.",
    "verdict": "Half right"
   },
   {
@@ -35,24 +53,6 @@
    "title": "The Chicago Cubs' Perfect Trade Target",
    "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-perfect-trade-target-150028059.html",
    "verdict": "Soft"
-  },
-  {
-   "author": "Jordan Campbell",
-   "date": "2026-12-25",
-   "source": "Cubbies Crib",
-   "take": "Argues extensions would be priced against cap space, not the tax line, if MLB gets the $258M cap it wants, using Crow-Armstrong's six-year, $115M deal as the model of buying early. The Crow-Armstrong point is right and worth repeating. The Bears comparison is a Christmas-Day stretch: the union calls a cap a non-starter, and nothing in the talks suggests one lands for 2027.",
-   "title": "MLB salary cap would have Cubs taking notes from Bears' Caleb Williams contract talks",
-   "url": "https://cubbiescrib.com/mlb-salary-cap-would-have-cubs-taking-notes-from-bears-caleb-williams-contract-talks",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Brandon Glick",
-   "date": "2026-12-24",
-   "source": "Cubbies Crib",
-   "take": "With the major-league Rule 5 on ice, protecting Wiggins bought nothing and costs him a supervised winter and minor-league games until the lockout ends; he's coming off a 6.75 ERA and a 17.3% walk rate in 42 2/3 innings. The cost is real and well spotted. 'Blunder' is pure hindsight; Glick admits as much in his subhead, and nobody was leaving a former top-100 arm exposed in November.",
-   "title": "Cubs made a massive roster blunder with Jaxon Wiggins prior to the lockout",
-   "url": "https://cubbiescrib.com/cubs-made-a-massive-roster-blunder-with-jaxon-wiggins-prior-to-the-lockout",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -265,6 +265,11 @@
    },
    {
     "items": [
+     {
+      "name": "Nuñez minor-league re-signing (RHP)",
+      "grade": "B+",
+      "note": "Triple-digit heat and a 70-grade slider for nothing. The control may never come, but this is exactly the kind of free upside a 28-blown-save bullpen should be collecting."
+     },
      {
       "grade": "C+",
       "name": "Hummel minor-league signing (outfielder)",
@@ -566,7 +571,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 26 (evening): Day 25 of the lockout; no big-league moves possible, talks off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 27 (evening): Day 26 of the lockout; only minor-league moves possible, talks off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -588,6 +593,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "ChiCitySports (Paul Magno): Cubs make two intriguing pitching signings over the holiday weekend (Dec. 27)",
+   "url": "https://www.chicitysports.com/chicago-cubs-make-two-intriguing-pitching-signings-over-the-holiday-weekend-eduarniel-nunez-xavier-richards/"
+  },
+  {
+   "title": "Bleacher Nation (Jacob Zanolla): Sato's mentality, new Tread signing, Triantos' bench case (Dec. 27)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/27/cubs-bullets-122726/"
+  },
   {
    "title": "Cubbies Crib: Predicting the first Cubs' move Jed Hoyer will make as soon as the MLB lockout ends (Dec. 27)",
    "url": "https://cubbiescrib.com/predicting-the-first-cubs-move-jed-hoyer-will-make-as-soon-as-the-mlb-lockout-ends"
@@ -741,5 +754,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-27T09:58-05:00"
+ "updatedAt": "2026-12-27T22:47-05:00"
 }

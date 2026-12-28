@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:40-05:00",
+ "updatedAt": "2026-12-27T22:40-05:00",
  "date": "2026-12-27",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,79 +8,75 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 26 of the lockout and the winter has gone global: Kyle Nicolas heads to Orix, Patrick Wisdom to Hanshin, and the only MLB deals are minor-league invites.",
+ "headline": "Day 26 of the lockout, and the market is pure depth: the Reds bring Andrew Chafin home, the Mariners take a flier on Scott Effross, and nobody on a 40-man can move.",
  "news": [
   {
-   "title": "Angels sign Kenny Rosenberg to a minor-league deal",
+   "title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals",
    "source": "MLB Trade Rumors",
-   "date": "2026-12-26",
-   "url": "https://mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html",
-   "note": "The 31-year-old lefty comes back from two seasons in Korea with Kiwoom, where he had a 4.80 ERA in seven starts in 2026. The Angels still have no new head of baseball operations."
+   "date": "2026-12-27",
+   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html",
+   "note": "Jon Heyman first reported both lefties; each gets a big-league camp invite. Chafin, 36 and an Ohio native, sat out 2026 after a 2.41 ERA in 2025."
   },
   {
+   "title": "Mariners sign ex-Cub Scott Effross to a minor-league deal",
+   "source": "Roundtable Sports via Yahoo",
+   "date": "2026-12-27",
+   "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html",
+   "note": "The four-year Cubs and Yankees reliever, 33 on Monday, had an 8.44 ERA in 11 big-league games in 2025 and a 4.70 ERA in 11 games for Triple-A Tacoma to close 2026."
+  },
+  {
+   "title": "Blue Jays sign lefty Jhonathan Diaz to a minor-league deal",
+   "source": "Roundtable Sports via Yahoo",
+   "date": "2026-12-27",
+   "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-roster-team-192528551.html",
+   "note": "Diaz went 8-10 with a 6.19 ERA at Triple-A Tacoma in 2026. Off the 40-man, he can pitch in the minors even if the lockout eats games."
+  },
+  {
+   "title": "Tigers sign infielder Edwin Díaz to a minor-league contract",
+   "source": "NBC Sports",
+   "date": "2026-12-27",
+   "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-27/tigers-sign-edwin-diaz-to-minor-league-contract",
+   "note": "Not the closer: this Díaz is a 31-year-old infielder who spent 2026 in Houston's system. Upper-minors depth for Detroit."
+  },
+  {
+   "date": "2026-12-26",
+   "note": "Orix announced the deal for the right-hander, whom Washington released in November. Another big-league arm taking a guaranteed job overseas instead of waiting out the lockout.",
+   "source": "MLB Trade Rumors",
    "title": "Kyle Nicolas signs with NPB's Orix Buffaloes",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-26",
-   "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html",
-   "note": "Orix announced the deal for the right-hander, whom Washington released in November. Another big-league arm taking a guaranteed job overseas instead of waiting out the lockout."
+   "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html"
   },
   {
-   "title": "Athletics sign John Brebbia to a minor-league deal",
-   "source": "MLB Trade Rumors",
    "date": "2026-12-26",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html",
-   "note": "The 36-year-old reliever gets a camp invite, per Robert Murray. Minor-league deals are the only MLB contracts clubs can sign during the lockout."
-  },
-  {
-   "title": "MLB says it has lost money seven straight seasons in letter to Congress",
+   "note": "Manfred's 25-page letter says the players' share of revenue fell from 57.6% (2003-06) to 47.4% (2022-26). Rep. Dave Min says it fails 'to answer the key questions,' the union calls it 'filled with its usual distortions,' and bargaining resumes in January.",
    "source": "AP via Boston.com",
-   "date": "2026-12-26",
-   "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress",
-   "note": "Manfred's 25-page letter says the players' share of revenue fell from 57.6% (2003-06) to 47.4% (2022-26). Rep. Dave Min says it fails 'to answer the key questions,' the union calls it 'filled with its usual distortions,' and bargaining resumes in January."
-  },
-  {
-   "title": "Hanshin makes Patrick Wisdom's signing official",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-26",
-   "url": "https://mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html",
-   "note": "The Tigers announced a one-year deal for the former Cub, his second stint overseas after 35 homers for KIA in 2025. He hit 35 homers at Triple-A Tacoma in 2026 but went 5-for-50 in the majors."
-  },
-  {
-   "title": "Dodgers sign Abraham Toro to a minor-league deal",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-26",
-   "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html",
-   "note": "Toro gets a camp invite and $1.2M if he makes the active roster. Infield depth for the champs while the big-league market is frozen."
+   "title": "MLB says it has lost money seven straight seasons in letter to Congress",
+   "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress"
   }
  ],
  "sources": [
   {
-   "title": "Angels sign Kenny Rosenberg to a minor-league deal",
-   "url": "https://mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html"
+   "title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals",
+   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"
+  },
+  {
+   "title": "Mariners sign ex-Cub Scott Effross to a minor-league deal",
+   "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html"
+  },
+  {
+   "title": "Blue Jays sign lefty Jhonathan Diaz to a minor-league deal",
+   "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-roster-team-192528551.html"
+  },
+  {
+   "title": "Tigers sign infielder Edwin Díaz to a minor-league contract",
+   "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-27/tigers-sign-edwin-diaz-to-minor-league-contract"
   },
   {
    "title": "Kyle Nicolas signs with NPB's Orix Buffaloes",
    "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html"
   },
   {
-   "title": "Athletics sign John Brebbia to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html"
-  },
-  {
    "title": "MLB says it has lost money seven straight seasons in letter to Congress",
    "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress"
-  },
-  {
-   "title": "Hanshin makes Patrick Wisdom's signing official",
-   "url": "https://mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html"
-  },
-  {
-   "title": "Dodgers sign Abraham Toro to a minor-league deal",
-   "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html"
-  },
-  {
-   "title": "MLB Stats API schedule",
-   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
   }
  ]
 }
