@@ -1,1 +1,82 @@
-{"updatedAt": "2026-12-28T09:40-05:00", "date": "2026-12-28", "games": [], "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.", "next": {"date": "2027-02-19", "count": 17, "first": "Toronto Blue Jays at Pittsburgh Pirates"}, "headline": "Day 27 of the lockout and the last talks of 2026 went nowhere, so the market is overseas and in the minors: Rosenberg back to Anaheim, Irvin to San Diego, Fabian home from Hiroshima.", "news": [{"date": "2026-12-27", "note": "Jon Heyman first reported both lefties; each gets a big-league camp invite. Chafin, 36 and an Ohio native, sat out 2026 after a 2.41 ERA in 2025.", "source": "MLB Trade Rumors", "title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals", "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"}, {"date": "2026-12-27", "note": "The four-year Cubs and Yankees reliever, 33 on Monday, had an 8.44 ERA in 11 big-league games in 2025 and a 4.70 ERA in 11 games for Triple-A Tacoma to close 2026.", "source": "Roundtable Sports via Yahoo", "title": "Mariners sign ex-Cub Scott Effross to a minor-league deal", "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html"}, {"date": "2026-12-27", "note": "Diaz went 8-10 with a 6.19 ERA at Triple-A Tacoma in 2026. Off the 40-man, he can pitch in the minors even if the lockout eats games.", "source": "Roundtable Sports via Yahoo", "title": "Blue Jays sign lefty Jhonathan Diaz to a minor-league deal", "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-roster-team-192528551.html"}, {"date": "2026-12-27", "note": "Not the closer: this Díaz is a 31-year-old infielder who spent 2026 in Houston's system. Upper-minors depth for Detroit.", "source": "NBC Sports", "title": "Tigers sign infielder Edwin Díaz to a minor-league contract", "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-27/tigers-sign-edwin-diaz-to-minor-league-contract"}, {"date": "2026-12-26", "note": "Orix announced the deal for the right-hander, whom Washington released in November. Another big-league arm taking a guaranteed job overseas instead of waiting out the lockout.", "source": "MLB Trade Rumors", "title": "Kyle Nicolas signs with NPB's Orix Buffaloes", "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html"}, {"date": "2026-12-26", "note": "Manfred's 25-page letter says the players' share of revenue fell from 57.6% (2003-06) to 47.4% (2022-26). Rep. Dave Min says it fails 'to answer the key questions,' the union calls it 'filled with its usual distortions,' and bargaining resumes in January.", "source": "AP via Boston.com", "title": "MLB says it has lost money seven straight seasons in letter to Congress", "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress"}], "sources": [{"title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals", "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"}, {"title": "Mariners sign ex-Cub Scott Effross to a minor-league deal", "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html"}, {"title": "Blue Jays sign lefty Jhonathan Diaz to a minor-league deal", "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-roster-team-192528551.html"}, {"title": "Tigers sign infielder Edwin Díaz to a minor-league contract", "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-27/tigers-sign-edwin-diaz-to-minor-league-contract"}, {"title": "Kyle Nicolas signs with NPB's Orix Buffaloes", "url": "https://www.mlbtraderumors.com/2026/12/kyle-nicolas-signs-with-npbs-orix-buffaloes.html"}, {"title": "MLB says it has lost money seven straight seasons in letter to Congress", "url": "https://boston.com/sports/mlb/2026/12/26/mlb-lockout-rob-manfred-congress"}]}
+{
+ "updatedAt": "2026-12-28T22:40-05:00",
+ "date": "2026-12-28",
+ "games": [],
+ "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
+ "next": {
+  "date": "2027-02-19",
+  "count": 17,
+  "first": "Toronto Blue Jays at Pittsburgh Pirates"
+ },
+ "headline": "Day 27 of the lockout, no bargaining until January, and baseball spent Monday mourning a 19-year-old Marlins prospect while the market kept leaking to Japan and the minors.",
+ "news": [
+  {
+   "title": "Vladimir Guerrero Jr. sidelined by a virus in the Dominican winter league",
+   "source": "Forbes",
+   "date": "2026-12-28",
+   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/28/blue-jays-vladimir-guerrero-jr-suffers-unfortunate-health-setback-with-new-team-during-lockout/",
+   "note": "Guerrero, playing for his father's old club Licey during the lockout, missed the round-robin opener with a virus (broadcaster Yancen Pujols). He hit .260 with nine homers in 2026."
+  },
+  {
+   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
+   "source": "OnTap Sports Net",
+   "date": "2026-12-28",
+   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026",
+   "note": "Union subcommittee member Chris Bassitt says the sides should meet every day; the league says it's available. The gap is still a $258.2M cap and $180.2M floor against no cap at all."
+  },
+  {
+   "title": "Padres sign Cole Irvin to a minor-league deal",
+   "source": "SB Nation via Yahoo",
+   "date": "2026-12-28",
+   "url": "https://sports.yahoo.com/mlb/articles/cole-irvin-signs-minor-league-001021076.html",
+   "note": "The lefty spent 2026 at Triple-A Oklahoma City: 12-7, 3.33 ERA over 137 2/3 innings, with one big-league outing for the Dodgers."
+  },
+  {
+   "title": "Marlins prospect Pedro Montero dies in motorcycle accident at 19",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-27",
+   "url": "https://www.mlbtraderumors.com/2026/12/marlins-prospect-pedro-montero-passes-away.html",
+   "note": "The right-hander died in a traffic accident in his Dominican hometown of El Cercado, first reported by ESPN's Héctor Gómez. He signed for $35K in 2025 and posted a 3.00 ERA in the DSL that season."
+  },
+  {
+   "date": "2026-12-27",
+   "note": "Jon Heyman first reported both lefties; each gets a big-league camp invite. Chafin, 36 and an Ohio native, sat out 2026 after a 2.41 ERA in 2025.",
+   "source": "MLB Trade Rumors",
+   "title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals",
+   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"
+  },
+  {
+   "date": "2026-12-27",
+   "note": "The four-year Cubs and Yankees reliever, 33 on Monday, had an 8.44 ERA in 11 big-league games in 2025 and a 4.70 ERA in 11 games for Triple-A Tacoma to close 2026.",
+   "source": "Roundtable Sports via Yahoo",
+   "title": "Mariners sign ex-Cub Scott Effross to a minor-league deal",
+   "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Vladimir Guerrero Jr. sidelined by a virus in the Dominican winter league",
+   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/28/blue-jays-vladimir-guerrero-jr-suffers-unfortunate-health-setback-with-new-team-during-lockout/"
+  },
+  {
+   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
+   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026"
+  },
+  {
+   "title": "Padres sign Cole Irvin to a minor-league deal",
+   "url": "https://sports.yahoo.com/mlb/articles/cole-irvin-signs-minor-league-001021076.html"
+  },
+  {
+   "title": "Marlins prospect Pedro Montero dies in motorcycle accident at 19",
+   "url": "https://www.mlbtraderumors.com/2026/12/marlins-prospect-pedro-montero-passes-away.html"
+  },
+  {
+   "title": "Reds sign Andrew Chafin and Kolby Allard to minor-league deals",
+   "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"
+  },
+  {
+   "title": "Mariners sign ex-Cub Scott Effross to a minor-league deal",
+   "url": "https://sports.yahoo.com/mlb/articles/seattle-mariners-sign-intriguing-veteran-163613178.html"
+  }
+ ]
+}
