@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:40-05:00",
+ "updatedAt": "2026-12-29T22:41-05:00",
  "date": "2026-12-29",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,52 +8,42 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "No games, no talks, and the exits keep coming: Sugano is back with Yomiuri, Wallner and Wisdom are Hanshin's, and the top amateur in Japan picked NPB over a frozen MLB.",
+ "headline": "Day 28 of the lockout: no talks until January, Passan warns players to hold the line, and the only signings are minor-league deals and players leaving for Japan.",
  "news": [
   {
-   "title": "Japan's top amateur chose Yomiuri over MLB, and NPB is rethinking its future",
-   "source": "The Japan Times",
+   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
+   "source": "The Big Lead via Yahoo",
    "date": "2026-12-29",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus",
-   "note": "Shoki Oda, who had planned to sign with an MLB club out of high school, joined the Giants instead. The paper says his near-miss has NPB weighing how to keep young players home."
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html",
+   "note": "Jeff Passan warns players to stay united and keep quiet in public, pointing to the union reining in Lenny Dykstra in 1995. The owners are pushing a cap and floor, and a long stoppage puts 2027 at risk."
   },
   {
-   "title": "Yankees drew calls on Warren and Weathers; Cardinals more likely to move Crooks than Pagés",
+   "date": "2026-12-29",
+   "note": "Shoki Oda, who had planned to sign with an MLB club out of high school, joined the Giants instead. The paper says his near-miss has NPB weighing how to keep young players home.",
+   "source": "The Japan Times",
+   "title": "Japan's top amateur chose Yomiuri over MLB, and NPB is rethinking its future",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus"
+  },
+  {
+   "date": "2026-12-28",
+   "note": "New York heard interest in Warren (controlled through 2030), Weathers, Domínguez and Volpe before the freeze. The Cubs are expected to resume rotation trade talks once the lockout ends.",
    "source": "CBS Sports",
-   "date": "2026-12-28",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/",
-   "note": "New York heard interest in Warren (controlled through 2030), Weathers, Domínguez and Volpe before the freeze. The Cubs are expected to resume rotation trade talks once the lockout ends."
+   "title": "Yankees drew calls on Warren and Weathers; Cardinals more likely to move Crooks than Pagés",
+   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
   },
   {
-   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
+   "date": "2026-12-28",
+   "note": "Nothing is scheduled this week with New Year's on Friday. The first $15,000 player stipend is due in early January, and the Jan. 15 international window stays frozen.",
    "source": "OnTap Sports Net",
-   "date": "2026-12-28",
-   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026",
-   "note": "Nothing is scheduled this week with New Year's on Friday. The first $15,000 player stipend is due in early January, and the Jan. 15 international window stays frozen."
-  },
-  {
-   "title": "Sugano returns to Yomiuri; Oda gets the max bonus and an early posting clause",
-   "source": "JapanBall",
-   "date": "2026-12-27",
-   "url": "https://japanball.com/japanese-baseball-news/npb-newsletter/yomiuri-signs-prospect-oda-veteran-sugano",
-   "note": "Sugano, 37, went 12-12 with a 5.37 ERA for Colorado and goes home to the Giants. Oda, 18, met with 10 MLB clubs but signed for ¥100 million after the lockout and talks with manager Hideki Matsui changed his mind."
-  },
-  {
-   "title": "Hanshin replaces Sato's bat with Matt Wallner and Patrick Wisdom",
-   "source": "JapanBall",
-   "date": "2026-12-27",
-   "url": "https://japanball.com/japanese-baseball-news/npb-newsletter/yomiuri-signs-prospect-oda-veteran-sugano",
-   "note": "Wallner, 29, hit 55 homers with a 119 OPS+ over five Twins seasons and will likely DH as NPB adds the universal DH. Wisdom signed earlier in the week."
-  },
-  {
-   "title": "William Contreras can't sign a Brewers extension during the lockout",
-   "source": "Yahoo Sports",
-   "date": "2026-12-27",
-   "url": "https://sports.yahoo.com/mlb/articles/william-contreras-cant-sign-brewers-211500682.html",
-   "note": "Milwaukee picked up his $15.5M option for 2027 and he wants to stay, but teams can't talk to players. He can be a free agent after next season."
+   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
+   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026"
   }
  ],
  "sources": [
+  {
+   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
+  },
   {
    "title": "Japan's top amateur chose Yomiuri over MLB, and NPB is rethinking its future",
    "url": "https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus"
@@ -65,18 +55,6 @@
   {
    "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
    "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026"
-  },
-  {
-   "title": "Sugano returns to Yomiuri; Oda gets the max bonus and an early posting clause",
-   "url": "https://japanball.com/japanese-baseball-news/npb-newsletter/yomiuri-signs-prospect-oda-veteran-sugano"
-  },
-  {
-   "title": "William Contreras can't sign a Brewers extension during the lockout",
-   "url": "https://sports.yahoo.com/mlb/articles/william-contreras-cant-sign-brewers-211500682.html"
-  },
-  {
-   "title": "MLB Stats API schedule",
-   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
   }
  ]
 }
