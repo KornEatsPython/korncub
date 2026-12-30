@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-29T22:41-05:00",
- "date": "2026-12-29",
+ "updatedAt": "2026-12-30T09:40-05:00",
+ "date": "2026-12-30",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,14 +8,28 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 28 of the lockout: no talks until January, Passan warns players to hold the line, and the only signings are minor-league deals and players leaving for Japan.",
+ "headline": "Day 29 of the lockout: no talks until January, and locked-out players are booking camps abroad, from Okinawa to Taiwan.",
  "news": [
   {
-   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
-   "source": "The Big Lead via Yahoo",
+   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
+   "source": "Forbes via Yahoo",
+   "date": "2026-12-30",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html",
+   "note": "Weekly Chosun reports the Cubs' Hiromi Itoh is expected at Nippon-Ham's Okinawa camp, and Jung Hoo Lee, Ha-seong Kim, Hye-seong Kim and Sung-mun Song are likely to train in Kaohsiung, Taiwan. Big-leaguers can't use their clubs' facilities during the lockout."
+  },
+  {
+   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
+   "source": "Bleed Cubbie Blue via Yahoo",
+   "date": "2026-12-30",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html",
+   "note": "Citing The Athletic's Brendan Kuty, Weathers is the Yankee most likely to be traded after the lockout. He had a 3.60 ERA in 25 starts in 2026 before a flexor strain."
+  },
+  {
    "date": "2026-12-29",
-   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html",
-   "note": "Jeff Passan warns players to stay united and keep quiet in public, pointing to the union reining in Lenny Dykstra in 1995. The owners are pushing a cap and floor, and a long stoppage puts 2027 at risk."
+   "note": "Jeff Passan warns players to stay united and keep quiet in public, pointing to the union reining in Lenny Dykstra in 1995. The owners are pushing a cap and floor, and a long stoppage puts 2027 at risk.",
+   "source": "The Big Lead via Yahoo",
+   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
   },
   {
    "date": "2026-12-29",
@@ -40,6 +54,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html"
+  },
+  {
+   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html"
+  },
   {
    "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
    "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"

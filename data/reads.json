@@ -1,21 +1,39 @@
 {
  "articles": [
   {
-   "source": "Last Word On Sports",
+   "source": "Bleed Cubbie Blue",
+   "author": "Josh Timmers",
+   "date": "2026-12-30",
+   "title": "Cubs BCB After Dark: Should the Cubs trade for Ryan Weathers?",
+   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers",
+   "verdict": "Half right",
+   "take": "Asks whether Weathers is worth the same Shaw-or-Ramírez price as Warren, leaning on Kuty's read that Weathers is the Yankee most likely to move. The 3.60 ERA and 143 strikeouts are real, and so is the injury list it lays out: finger, flexor, lat, then another flexor strain that ended his 2026. Pricing him level with Warren ignores that. Useful facts, wrong conclusion."
+  },
+  {
+   "source": "Forbes",
+   "author": "Peter Chawaga",
+   "date": "2026-12-30",
+   "title": "Cubs' New $8 Million Pitcher Expected To Return To Old Team If Lockout Persists",
+   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/",
+   "verdict": "Soft",
+   "take": "The news is one secondhand line: Weekly Chosun says Itoh will likely train at Nippon-Ham's Okinawa camp if the lockout runs into February. The piece frames it as a rough start for him, but it's the best ramp-up he could get. The option detail has no source. A thin aggregation of someone else's scoop."
+  },
+  {
    "author": "Tyler Courtney",
    "date": "2026-12-29",
+   "source": "Last Word On Sports",
+   "take": "Webb, Detmers, Kirby, Jax and Kwan: the same five names every list has run all month. Jax is the only fresh thought, and he's a reliever. Kwan doesn't belong on a list whose point is pitching, and nothing here prices what any of them would cost.",
    "title": "5 Chicago Cubs' Trade Targets to Examine Before 2027 Season",
    "url": "https://lastwordonsports.com/baseball/2026/12/29/cubs-trade-targets-2027/",
-   "take": "Webb, Detmers, Kirby, Jax and Kwan: the same five names every list has run all month. Jax is the only fresh thought, and he's a reliever. Kwan doesn't belong on a list whose point is pitching, and nothing here prices what any of them would cost.",
    "verdict": "Soft"
   },
   {
-   "source": "Roundtable Sports",
    "author": "Joey Pollizze",
    "date": "2026-12-29",
+   "source": "Roundtable Sports",
+   "take": "Makes the Yankees the logical partner: five starters gone, Rogers and Itoh in, and New York with Warren and Weathers to spare behind Cole, Fried, Rodón and Schlittler. Right target, but 'new' oversells it; this is Heyman's Dec. 24 report rewrapped. It never deals with the real risk, that other clubs' calls push the price past Shaw.",
    "title": "A New Trade Partner Could Be Emerging For The Cubs",
    "url": "https://sports.yahoo.com/mlb/articles/trade-partner-could-emerging-cubs-213023783.html",
-   "take": "Makes the Yankees the logical partner: five starters gone, Rogers and Itoh in, and New York with Warren and Weathers to spare behind Cole, Fried, Rodón and Schlittler. Right target, but 'new' oversells it; this is Heyman's Dec. 24 report rewrapped. It never deals with the real risk, that other clubs' calls push the price past Shaw.",
    "verdict": "Half right"
   },
   {
@@ -35,24 +53,6 @@
    "title": "3 immediate changes Cubs must make once MLB lockout ends",
    "url": "https://clutchpoints.com/mlb/chicago-cubs/3-immediate-changes-cubs-mlb-lockout",
    "verdict": "Soft"
-  },
-  {
-   "author": "Mike Axisa",
-   "date": "2026-12-28",
-   "source": "CBS Sports",
-   "take": "Mostly a relay of the Post and The Athletic, but the useful detail is control: Warren through 2030, Weathers through 2028, and the Yankees' top four set, so both are spare. That makes Warren the better Cubs target and the pricier one. Axisa's 'even a back-end innings guy' undersells it: with Brown and Horton out, the Cubs need a No. 2 or 3, not filler.",
-   "title": "MLB rumors: Yankees fielded plenty of trade calls, plus Cubs' post-lockout targets and a Cardinals priority",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Elias Schuster",
-   "date": "2026-12-28",
-   "source": "Cubs On SI",
-   "take": "Two minor-league arms and a catching question. The sharp line is that Hoyer took the blame for the bullpen and then kept buying the same reclamation fliers. The Ayers worry is fair: one breakout year (.289/.403/.526) is a thin base for a contender's No. 1 or No. 2 catcher, and it's the real argument for re-signing Kelly.",
-   "title": "Cubs Notes: A Familiar Face, Signing Reiss Knehr, Too Much Trust in Owen Ayers?",
-   "url": "https://www.si.com/mlb/cubs/onsi/cubs-notes-a-familiar-face-signing-reiss-knehr-too-much-trust-in-owen-ayers-28",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -265,6 +265,16 @@
    },
    {
     "items": [
+     {
+      "name": "Knehr minor-league signing (RHP)",
+      "grade": "C",
+      "note": "A 3.08 ERA at Triple-A Nashville is fine Iowa depth. A 5.96 big-league ERA says that's all he is."
+     },
+     {
+      "name": "Sánchez minor-league signing (RHP)",
+      "grade": "C+",
+      "note": "Cheap strikeout lottery ticket: 167 K in 133 1/3 minor-league innings, never above High-A, walks everywhere."
+     },
      {
       "grade": "B+",
       "name": "Nuñez minor-league re-signing (RHP)",
@@ -576,7 +586,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 29 (morning): Day 28 of the lockout; only minor-league moves possible, talks off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 30 (morning): Day 29 of the lockout; only minor-league moves possible, talks off until January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -598,6 +608,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Bleed Cubbie Blue (Josh Timmers): Should the Cubs trade for Ryan Weathers? (Dec. 30)",
+   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers"
+  },
+  {
+   "title": "Forbes (Peter Chawaga): Itoh expected to return to Nippon-Ham camp if lockout persists (Dec. 30)",
+   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/"
+  },
   {
    "title": "5 Chicago Cubs' Trade Targets to Examine Before 2027 Season",
    "url": "https://lastwordonsports.com/baseball/2026/12/29/cubs-trade-targets-2027/"
@@ -775,5 +793,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-29T22:43-05:00"
+ "updatedAt": "2026-12-30T09:58-05:00"
 }
