@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:40-05:00",
+ "updatedAt": "2026-12-30T22:39-05:00",
  "date": "2026-12-30",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,21 +8,28 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 29 of the lockout: no talks until January, and locked-out players are booking camps abroad, from Okinawa to Taiwan.",
+ "headline": "Day 29 of the lockout: no talks until January, so the winter's moves are minor-league deals, Tyler Austin back with the Yankees among them.",
  "news": [
   {
-   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
-   "source": "Forbes via Yahoo",
+   "title": "Tyler Austin returns to the Yankees on a minor-league deal",
+   "source": "Yankees On SI via Yahoo",
    "date": "2026-12-30",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html",
-   "note": "Weekly Chosun reports the Cubs' Hiromi Itoh is expected at Nippon-Ham's Okinawa camp, and Jung Hoo Lee, Ha-seong Kim, Hye-seong Kim and Sung-mun Song are likely to train in Kaohsiung, Taiwan. Big-leaguers can't use their clubs' facilities during the lockout."
+   "url": "https://sports.yahoo.com/mlb/articles/tyler-austin-signing-could-solve-230002051.html",
+   "note": "Austin, 35, missed all of 2026 with the Cubs after a knee debridement and agreed to a minor-league deal with New York on Tuesday. He has an .884 career OPS against lefties."
   },
   {
-   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
-   "source": "Bleed Cubbie Blue via Yahoo",
    "date": "2026-12-30",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html",
-   "note": "Citing The Athletic's Brendan Kuty, Weathers is the Yankee most likely to be traded after the lockout. He had a 3.60 ERA in 25 starts in 2026 before a flexor strain."
+   "note": "Weekly Chosun reports the Cubs' Hiromi Itoh is expected at Nippon-Ham's Okinawa camp, and Jung Hoo Lee, Ha-seong Kim, Hye-seong Kim and Sung-mun Song are likely to train in Kaohsiung, Taiwan. Big-leaguers can't use their clubs' facilities during the lockout.",
+   "source": "Forbes via Yahoo",
+   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Citing The Athletic's Brendan Kuty, Weathers is the Yankee most likely to be traded after the lockout. He had a 3.60 ERA in 25 starts in 2026 before a flexor strain.",
+   "source": "Bleed Cubbie Blue via Yahoo",
+   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html"
   },
   {
    "date": "2026-12-29",
@@ -44,16 +51,13 @@
    "source": "CBS Sports",
    "title": "Yankees drew calls on Warren and Weathers; Cardinals more likely to move Crooks than Pagés",
    "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
-  },
-  {
-   "date": "2026-12-28",
-   "note": "Nothing is scheduled this week with New Year's on Friday. The first $15,000 player stipend is due in early January, and the Jan. 15 international window stays frozen.",
-   "source": "OnTap Sports Net",
-   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
-   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026"
   }
  ],
  "sources": [
+  {
+   "title": "Yankees On SI via Yahoo: Tyler Austin signing (Dec. 30)",
+   "url": "https://sports.yahoo.com/mlb/articles/tyler-austin-signing-could-solve-230002051.html"
+  },
   {
    "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html"

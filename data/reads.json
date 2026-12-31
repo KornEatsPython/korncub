@@ -1,22 +1,31 @@
 {
  "articles": [
   {
-   "source": "Bleed Cubbie Blue",
-   "author": "Josh Timmers",
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
    "date": "2026-12-30",
-   "title": "Cubs BCB After Dark: Should the Cubs trade for Ryan Weathers?",
-   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers",
-   "verdict": "Half right",
-   "take": "Asks whether Weathers is worth the same Shaw-or-Ramírez price as Warren, leaning on Kuty's read that Weathers is the Yankee most likely to move. The 3.60 ERA and 143 strikeouts are real, and so is the injury list it lays out: finger, flexor, lat, then another flexor strain that ended his 2026. Pricing him level with Warren ignores that. Useful facts, wrong conclusion."
+   "title": "Farewell, Tyler Austin, We Hardly Knew Ye",
+   "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/",
+   "take": "A short goodbye to a $1.25M signing who never played a Cubs game after a 'relatively minor' knee surgery ate his season, now back with the Yankees on a minors deal. Taylor's real point is the bench: Alcántara, Triantos and Murray Jr. aren't the answer and an outside add is coming after the thaw. Right, but he lets the front office off easy on how many cheap bench bets have missed.",
+   "verdict": "Half right"
   },
   {
-   "source": "Forbes",
+   "author": "Josh Timmers",
+   "date": "2026-12-30",
+   "source": "Bleed Cubbie Blue",
+   "take": "Asks whether Weathers is worth the same Shaw-or-Ramírez price as Warren, leaning on Kuty's read that Weathers is the Yankee most likely to move. The 3.60 ERA and 143 strikeouts are real, and so is the injury list it lays out: finger, flexor, lat, then another flexor strain that ended his 2026. Pricing him level with Warren ignores that. Useful facts, wrong conclusion.",
+   "title": "Cubs BCB After Dark: Should the Cubs trade for Ryan Weathers?",
+   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers",
+   "verdict": "Half right"
+  },
+  {
    "author": "Peter Chawaga",
    "date": "2026-12-30",
+   "source": "Forbes",
+   "take": "The news is one secondhand line: Weekly Chosun says Itoh will likely train at Nippon-Ham's Okinawa camp if the lockout runs into February. The piece frames it as a rough start for him, but it's the best ramp-up he could get. The option detail has no source. A thin aggregation of someone else's scoop.",
    "title": "Cubs' New $8 Million Pitcher Expected To Return To Old Team If Lockout Persists",
    "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/",
-   "verdict": "Soft",
-   "take": "The news is one secondhand line: Weekly Chosun says Itoh will likely train at Nippon-Ham's Okinawa camp if the lockout runs into February. The piece frames it as a rough start for him, but it's the best ramp-up he could get. The option detail has no source. A thin aggregation of someone else's scoop."
+   "verdict": "Soft"
   },
   {
    "author": "Tyler Courtney",
@@ -44,15 +53,6 @@
    "title": "Ranking every Cubs' first-round pick of the Jed Hoyer era",
    "url": "https://cubbiescrib.com/ranking-every-cubs-first-round-pick-of-the-jed-hoyer-era",
    "verdict": "Strong"
-  },
-  {
-   "author": "Josh Davis",
-   "date": "2026-12-28",
-   "source": "ClutchPoints",
-   "take": "Starter, late-inning reliever, left field: the right three needs in the right order. But it's a shopping list with no budget. Mize and Ray don't fit in $17M next to a closer, and calling Cabrera's upside a reason for comfort ignores a 5.96 ERA. Pérez as the cheap fallback is the only useful idea.",
-   "title": "3 immediate changes Cubs must make once MLB lockout ends",
-   "url": "https://clutchpoints.com/mlb/chicago-cubs/3-immediate-changes-cubs-mlb-lockout",
-   "verdict": "Soft"
   }
  ],
  "column": {
@@ -266,13 +266,18 @@
    {
     "items": [
      {
-      "name": "Knehr minor-league signing (RHP)",
+      "name": "Tyler Austin, 1 yr, $1.25M (2026)",
+      "grade": "D",
+      "note": "Zero games after a February knee scope, outrighted, now a Yankee on a minors deal. Cheap, but the backup first-base hole it was meant to fill is still open."
+     },
+     {
       "grade": "C",
+      "name": "Knehr minor-league signing (RHP)",
       "note": "A 3.08 ERA at Triple-A Nashville is fine Iowa depth. A 5.96 big-league ERA says that's all he is."
      },
      {
-      "name": "Sánchez minor-league signing (RHP)",
       "grade": "C+",
+      "name": "Sánchez minor-league signing (RHP)",
       "note": "Cheap strikeout lottery ticket: 167 K in 133 1/3 minor-league innings, never above High-A, walks everywhere."
      },
      {
@@ -609,6 +614,10 @@
  },
  "sources": [
   {
+   "title": "Bleacher Nation (Brett Taylor): Farewell, Tyler Austin (Dec. 30)",
+   "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/"
+  },
+  {
    "title": "Bleed Cubbie Blue (Josh Timmers): Should the Cubs trade for Ryan Weathers? (Dec. 30)",
    "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers"
   },
@@ -793,5 +802,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-30T09:58-05:00"
+ "updatedAt": "2026-12-30T22:55-05:00"
 }
