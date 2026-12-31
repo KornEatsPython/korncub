@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T22:39-05:00",
- "date": "2026-12-30",
+ "updatedAt": "2026-12-31T09:39-05:00",
+ "date": "2026-12-31",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,79 +8,52 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 29 of the lockout: no talks until January, so the winter's moves are minor-league deals, Tyler Austin back with the Yankees among them.",
+ "headline": "Day 30 of the lockout closes out 2026 with no bargaining date on the calendar; the league's news is front-office hires and minor-league deals.",
  "news": [
   {
-   "title": "Tyler Austin returns to the Yankees on a minor-league deal",
-   "source": "Yankees On SI via Yahoo",
+   "title": "Yankees open to trade offers for Heliot Ramos",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-30",
-   "url": "https://sports.yahoo.com/mlb/articles/tyler-austin-signing-could-solve-230002051.html",
-   "note": "Austin, 35, missed all of 2026 with the Cubs after a knee debridement and agreed to a minor-league deal with New York on Tuesday. He has an .884 career OPS against lefties."
+   "url": "https://www.mlbtraderumors.com/",
+   "note": "Joel Sherman (NY Post) says the Yankees were at least listening on Ramos, their deadline pickup from the Giants. Trades of major-leaguers have to wait for the lockout to end."
   },
   {
+   "title": "Marlins plan to talk extension with Eury Pérez after the lockout",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-30",
-   "note": "Weekly Chosun reports the Cubs' Hiromi Itoh is expected at Nippon-Ham's Okinawa camp, and Jung Hoo Lee, Ha-seong Kim, Hye-seong Kim and Sung-mun Song are likely to train in Kaohsiung, Taiwan. Big-leaguers can't use their clubs' facilities during the lockout.",
-   "source": "Forbes via Yahoo",
-   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html"
+   "url": "https://www.mlbtraderumors.com/",
+   "note": "Barry Jackson (Miami Herald) reports the Marlins intend to approach Pérez's agent once the freeze lifts. Miami signed Javier Sanoja to a seven-year, $65M extension just before the lockout."
   },
   {
+   "title": "White Sox hire Nick Otte as director of pitching",
+   "source": "MLB Trade Rumors",
    "date": "2026-12-30",
-   "note": "Citing The Athletic's Brendan Kuty, Weathers is the Yankee most likely to be traded after the lockout. He had a 3.60 ERA in 25 starts in 2026 before a flexor strain.",
-   "source": "Bleed Cubbie Blue via Yahoo",
-   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html"
+   "url": "https://www.mlbtraderumors.com/",
+   "note": "Now official; Otte was Boston's pitching coordinator. Robert Murray first reported the hire Dec. 22."
   },
   {
+   "title": "Tyler Austin returns to the Yankees on a split deal",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-30",
+   "url": "https://www.mlbtraderumors.com/",
+   "note": "$2.25M if he reaches the majors, plus $850K in incentives. Sherman says the Rays, Blue Jays, Mets and Cubs were also interested."
+  },
+  {
+   "title": "MLB lockout heads into the new year with the salary cap unresolved",
+   "source": "HERE",
    "date": "2026-12-29",
-   "note": "Jeff Passan warns players to stay united and keep quiet in public, pointing to the union reining in Lenny Dykstra in 1995. The owners are pushing a cap and floor, and a long stoppage puts 2027 at risk.",
-   "source": "The Big Lead via Yahoo",
-   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
-   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
-  },
-  {
-   "date": "2026-12-29",
-   "note": "Shoki Oda, who had planned to sign with an MLB club out of high school, joined the Giants instead. The paper says his near-miss has NPB weighing how to keep young players home.",
-   "source": "The Japan Times",
-   "title": "Japan's top amateur chose Yomiuri over MLB, and NPB is rethinking its future",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus"
-  },
-  {
-   "date": "2026-12-28",
-   "note": "New York heard interest in Warren (controlled through 2030), Weathers, Domínguez and Volpe before the freeze. The Cubs are expected to resume rotation trade talks once the lockout ends.",
-   "source": "CBS Sports",
-   "title": "Yankees drew calls on Warren and Weathers; Cardinals more likely to move Crooks than Pagés",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
+   "url": "https://www.hereirmo.com/2026/12/29/mlb-lockout-salary-cap-unresolved-2027/",
+   "note": "No session since Dec. 17 and none scheduled. Owners want a $180.2M floor and $258.2M cap from 2028; players say they won't accept a cap."
   }
  ],
  "sources": [
   {
-   "title": "Yankees On SI via Yahoo: Tyler Austin signing (Dec. 30)",
-   "url": "https://sports.yahoo.com/mlb/articles/tyler-austin-signing-could-solve-230002051.html"
+   "title": "MLB Trade Rumors",
+   "url": "https://www.mlbtraderumors.com/"
   },
   {
-   "title": "Itoh, four Kiwoom alumni line up camps abroad if the lockout runs into February",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-8-million-pitcher-expected-113000826.html"
-  },
-  {
-   "title": "Should the Cubs trade for Ryan Weathers? The Yankees' spare arms keep drawing talk",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-cubs-trade-044919310.html"
-  },
-  {
-   "title": "Passan: any player who breaks ranks on the lockout will 'get smacked'",
-   "url": "https://sports.yahoo.com/mlb/articles/mlb-players-face-warning-could-174701619.html"
-  },
-  {
-   "title": "Japan's top amateur chose Yomiuri over MLB, and NPB is rethinking its future",
-   "url": "https://www.japantimes.co.jp/sports/2026/12/29/baseball/japanese-baseball/npb-mlb-exodus"
-  },
-  {
-   "title": "Yankees drew calls on Warren and Weathers; Cardinals more likely to move Crooks than Pagés",
-   "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/"
-  },
-  {
-   "title": "Lockout Day 27: no meeting since Dec. 17, none set before January",
-   "url": "https://ontapsportsnet.com/mlb/mlb-lockout-update-december-28-2026"
+   "title": "HERE: MLB lockout heads into new year",
+   "url": "https://www.hereirmo.com/2026/12/29/mlb-lockout-salary-cap-unresolved-2027/"
   }
  ]
 }

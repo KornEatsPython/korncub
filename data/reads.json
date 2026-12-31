@@ -1,12 +1,21 @@
 {
  "articles": [
   {
-   "source": "Bleacher Nation",
+   "source": "Bleed Cubbie Blue",
+   "author": "Josh Timmers",
+   "date": "2026-12-30",
+   "title": "Cubs BCB After Dark: Remembering the forgotten Cubs of 2026",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-remembering-forgotten-015338830.html",
+   "take": "A lockout-week nostalgia piece on the depth shuttle: Owen Miller's one inning at second base, Scott Kingery's 1-for-4, Vince Velazquez's two DFAs, Charlie Barnes and Ty Blach. Fun, and it quietly makes a real point: the Cubs burned a lot of roster spots on filler in 2026, and the minor-league signings this winter look like more of the same. Also has the reader poll on Weathers, 40% yes, 37% no, which tells you the fan base is split on the arm everyone keeps naming.",
+   "verdict": "Soft"
+  },
+  {
    "author": "Brett Taylor",
    "date": "2026-12-30",
+   "source": "Bleacher Nation",
+   "take": "A short goodbye to a $1.25M signing who never played a Cubs game after a 'relatively minor' knee surgery ate his season, now back with the Yankees on a minors deal. Taylor's real point is the bench: Alcántara, Triantos and Murray Jr. aren't the answer and an outside add is coming after the thaw. Right, but he lets the front office off easy on how many cheap bench bets have missed.",
    "title": "Farewell, Tyler Austin, We Hardly Knew Ye",
    "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/",
-   "take": "A short goodbye to a $1.25M signing who never played a Cubs game after a 'relatively minor' knee surgery ate his season, now back with the Yankees on a minors deal. Taylor's real point is the bench: Alcántara, Triantos and Murray Jr. aren't the answer and an outside add is coming after the thaw. Right, but he lets the front office off easy on how many cheap bench bets have missed.",
    "verdict": "Half right"
   },
   {
@@ -25,15 +34,6 @@
    "take": "The news is one secondhand line: Weekly Chosun says Itoh will likely train at Nippon-Ham's Okinawa camp if the lockout runs into February. The piece frames it as a rough start for him, but it's the best ramp-up he could get. The option detail has no source. A thin aggregation of someone else's scoop.",
    "title": "Cubs' New $8 Million Pitcher Expected To Return To Old Team If Lockout Persists",
    "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/",
-   "verdict": "Soft"
-  },
-  {
-   "author": "Tyler Courtney",
-   "date": "2026-12-29",
-   "source": "Last Word On Sports",
-   "take": "Webb, Detmers, Kirby, Jax and Kwan: the same five names every list has run all month. Jax is the only fresh thought, and he's a reliever. Kwan doesn't belong on a list whose point is pitching, and nothing here prices what any of them would cost.",
-   "title": "5 Chicago Cubs' Trade Targets to Examine Before 2027 Season",
-   "url": "https://lastwordonsports.com/baseball/2026/12/29/cubs-trade-targets-2027/",
    "verdict": "Soft"
   },
   {
@@ -266,9 +266,9 @@
    {
     "items": [
      {
-      "name": "Tyler Austin, 1 yr, $1.25M (2026)",
       "grade": "D",
-      "note": "Zero games after a February knee scope, outrighted, now a Yankee on a minors deal. Cheap, but the backup first-base hole it was meant to fill is still open."
+      "name": "Tyler Austin, 1 yr, $1.25M (2026)",
+      "note": "Zero games after a February knee scope, outrighted, now a Yankee on a split deal ($2.25M in the majors). The Cubs were among the teams that wanted him back (Sherman), which says more about the bench than about Austin."
      },
      {
       "grade": "C",
@@ -614,6 +614,10 @@
  },
  "sources": [
   {
+   "title": "Bleed Cubbie Blue (via Yahoo, Dec. 30): Remembering the forgotten Cubs of 2026",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-remembering-forgotten-015338830.html"
+  },
+  {
    "title": "Bleacher Nation (Brett Taylor): Farewell, Tyler Austin (Dec. 30)",
    "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/"
   },
@@ -802,5 +806,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-30T22:55-05:00"
+ "updatedAt": "2026-12-31T09:58-05:00"
 }
