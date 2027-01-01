@@ -1,13 +1,31 @@
 {
  "articles": [
   {
-   "source": "Bleed Cubbie Blue",
-   "author": "Josh Timmers",
+   "source": "Cubbies Crib",
+   "author": "Jake Misener",
+   "date": "2026-12-31",
+   "title": "Ranking Cubs players most likely to lose their roster spot when MLB lockout ends",
+   "url": "https://cubbiescrib.com/ranking-cubs-players-most-likely-to-lose-their-roster-spot-when-mlb-lockout-ends",
+   "take": "Sorts the 40-man by the one thing that forces decisions, no options left, and lands on Alcántara, Orze, Ferguson and Hollowell. Useful and correct on the relievers: Hollowell's 2.45 ERA over a 5.15 FIP is a mirage. It misses the obvious play, which is to spend Alcántara in the pitching trade instead of ranking whether he survives camp.",
+   "verdict": "Strong"
+  },
+  {
+   "source": "ChicagoSportsHQ",
+   "author": "",
+   "date": "2026-12-31",
+   "title": "Cubs could turn to former All-Star Josh Bell to bolster lineup",
+   "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732",
+   "take": "Pitches Bell (.255, 21 HR, 96 RBI for the Twins) as a left field, first base and DH fill-in at about $7-8M with a player option. The DH-and-Busch-caddy logic holds. Calling a 35-year-old first baseman a left fielder doesn't, and 'similar production to Happ' ignores the glove entirely.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Cubbies Crib",
+   "author": "Jake Misener",
    "date": "2026-12-30",
-   "title": "Cubs BCB After Dark: Remembering the forgotten Cubs of 2026",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-remembering-forgotten-015338830.html",
-   "take": "A lockout-week nostalgia piece on the depth shuttle: Owen Miller's one inning at second base, Scott Kingery's 1-for-4, Vince Velazquez's two DFAs, Charlie Barnes and Ty Blach. Fun, and it quietly makes a real point: the Cubs burned a lot of roster spots on filler in 2026, and the minor-league signings this winter look like more of the same. Also has the reader poll on Weathers, 40% yes, 37% no, which tells you the fan base is split on the arm everyone keeps naming.",
-   "verdict": "Soft"
+   "title": "Glaring Cubs question nobody is talking about rears its ugly head in 2027 projections",
+   "url": "https://cubbiescrib.com/glaring-cubs-question-nobody-is-talking-about-rears-its-ugly-head-in-2027-projections",
+   "take": "Uses ZiPS to show the fallback behind Shaw in left is ugly: Alcántara .233/.298/.380 with a 33% strikeout rate, Murray an 88 OPS+. Right, and it's the hidden cost of trading Shaw that nobody prices in. 'Nobody is talking about' is headline padding; Bleacher Nation said the same thing the same day.",
+   "verdict": "Strong"
   },
   {
    "author": "Brett Taylor",
@@ -28,15 +46,6 @@
    "verdict": "Half right"
   },
   {
-   "author": "Peter Chawaga",
-   "date": "2026-12-30",
-   "source": "Forbes",
-   "take": "The news is one secondhand line: Weekly Chosun says Itoh will likely train at Nippon-Ham's Okinawa camp if the lockout runs into February. The piece frames it as a rough start for him, but it's the best ramp-up he could get. The option detail has no source. A thin aggregation of someone else's scoop.",
-   "title": "Cubs' New $8 Million Pitcher Expected To Return To Old Team If Lockout Persists",
-   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/",
-   "verdict": "Soft"
-  },
-  {
    "author": "Joey Pollizze",
    "date": "2026-12-29",
    "source": "Roundtable Sports",
@@ -44,15 +53,6 @@
    "title": "A New Trade Partner Could Be Emerging For The Cubs",
    "url": "https://sports.yahoo.com/mlb/articles/trade-partner-could-emerging-cubs-213023783.html",
    "verdict": "Half right"
-  },
-  {
-   "author": "",
-   "date": "2026-12-29",
-   "source": "Cubbies Crib",
-   "take": "Ranks Hoyer's six first-rounders: Horton on top, Cam Smith second as a trade chip, Shaw a B, Wicks a D and a likely bust, Conrad and Townsend incomplete. The order holds. What it skips is the real indictment: five years in, the drafts have produced one healthy big-league starter's worth of pitching, which is why this winter's rotation has to be bought.",
-   "title": "Ranking every Cubs' first-round pick of the Jed Hoyer era",
-   "url": "https://cubbiescrib.com/ranking-every-cubs-first-round-pick-of-the-jed-hoyer-era",
-   "verdict": "Strong"
   }
  ],
  "column": {
@@ -591,7 +591,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 30 (morning): Day 29 of the lockout; only minor-league moves possible, talks off until January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 31 (evening): Day 30 of the lockout; only minor-league moves possible, no bargaining date before January. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -613,6 +613,18 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Cubbies Crib: Ranking Cubs players most likely to lose their roster spot when MLB lockout ends",
+   "url": "https://cubbiescrib.com/ranking-cubs-players-most-likely-to-lose-their-roster-spot-when-mlb-lockout-ends"
+  },
+  {
+   "title": "ChicagoSportsHQ: Cubs could turn to former All-Star Josh Bell to bolster lineup",
+   "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732"
+  },
+  {
+   "title": "Cubbies Crib: Glaring Cubs question nobody is talking about rears its ugly head in 2027 projections",
+   "url": "https://cubbiescrib.com/glaring-cubs-question-nobody-is-talking-about-rears-its-ugly-head-in-2027-projections"
+  },
   {
    "title": "Bleed Cubbie Blue (via Yahoo, Dec. 30): Remembering the forgotten Cubs of 2026",
    "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-remembering-forgotten-015338830.html"
@@ -806,5 +818,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-31T09:58-05:00"
+ "updatedAt": "2026-12-31T22:55-05:00"
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T09:39-05:00",
+ "updatedAt": "2026-12-31T22:40-05:00",
  "date": "2026-12-31",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,52 +8,67 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 30 of the lockout closes out 2026 with no bargaining date on the calendar; the league's news is front-office hires and minor-league deals.",
+ "headline": "Baseball closes 2026 locked out, with Feb. 1 now circled twice: the union's deadline to answer MLB's lawsuit and the expiry of the owners' $285,000 ratification bonus.",
  "news": [
   {
-   "title": "Yankees open to trade offers for Heliot Ramos",
-   "source": "MLB Trade Rumors",
+   "title": "Feb. 1 looms for MLB's lawsuit and the ratification bonus",
+   "source": "Front Office Sports",
    "date": "2026-12-30",
-   "url": "https://www.mlbtraderumors.com/",
-   "note": "Joel Sherman (NY Post) says the Yankees were at least listening on Ramos, their deadline pickup from the Giants. Trades of major-leaguers have to wait for the lockout to end."
+   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
+   "note": "The union and its executive subcommittee have until early February to answer MLB's suit seeking a ruling that the lockout is legal. The $285,000-per-player bonus for a deal by Feb. 1 expires the same day; talks are on holiday break."
   },
   {
-   "title": "Marlins plan to talk extension with Eury Pérez after the lockout",
+   "title": "Astros hire Daniel Robertson to manage Triple-A Sugar Land",
    "source": "MLB Trade Rumors",
    "date": "2026-12-30",
-   "url": "https://www.mlbtraderumors.com/",
-   "note": "Barry Jackson (Miami Herald) reports the Marlins intend to approach Pérez's agent once the freeze lifts. Miami signed Javier Sanoja to a seven-year, $65M extension just before the lockout."
-  },
-  {
-   "title": "White Sox hire Nick Otte as director of pitching",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-30",
-   "url": "https://www.mlbtraderumors.com/",
-   "note": "Now official; Otte was Boston's pitching coordinator. Robert Murray first reported the hire Dec. 22."
+   "url": "https://mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html",
+   "note": "Per Chandler Rome, the former big-league outfielder replaces Mickey Storey, who moves up to Houston's third base coach. It's another piece of Brad Ausmus' rebuilt staff after an 81-win season."
   },
   {
    "title": "Tyler Austin returns to the Yankees on a split deal",
    "source": "MLB Trade Rumors",
    "date": "2026-12-30",
-   "url": "https://www.mlbtraderumors.com/",
-   "note": "$2.25M if he reaches the majors, plus $850K in incentives. Sherman says the Rays, Blue Jays, Mets and Cubs were also interested."
+   "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html",
+   "note": "$2.25M if he reaches the majors, plus $850K in incentives (Sherman). He never played for the Cubs after February knee surgery."
   },
   {
-   "title": "MLB lockout heads into the new year with the salary cap unresolved",
-   "source": "HERE",
-   "date": "2026-12-29",
-   "url": "https://www.hereirmo.com/2026/12/29/mlb-lockout-salary-cap-unresolved-2027/",
-   "note": "No session since Dec. 17 and none scheduled. Owners want a $180.2M floor and $258.2M cap from 2028; players say they won't accept a cap."
+   "date": "2026-12-30",
+   "note": "Joel Sherman (NY Post) says the Yankees were at least listening on Ramos, their deadline pickup from the Giants. Trades of major-leaguers have to wait for the lockout to end.",
+   "source": "MLB Trade Rumors",
+   "title": "Yankees open to trade offers for Heliot Ramos",
+   "url": "https://www.mlbtraderumors.com/"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Barry Jackson (Miami Herald) reports the Marlins intend to approach Pérez's agent once the freeze lifts. Miami signed Javier Sanoja to a seven-year, $65M extension just before the lockout.",
+   "source": "MLB Trade Rumors",
+   "title": "Marlins plan to talk extension with Eury Pérez after the lockout",
+   "url": "https://www.mlbtraderumors.com/"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "Now official; Otte was Boston's pitching coordinator. Robert Murray first reported the hire Dec. 22.",
+   "source": "MLB Trade Rumors",
+   "title": "White Sox hire Nick Otte as director of pitching",
+   "url": "https://www.mlbtraderumors.com/"
   }
  ],
  "sources": [
   {
-   "title": "MLB Trade Rumors",
-   "url": "https://www.mlbtraderumors.com/"
+   "title": "Front Office Sports: legal deadline and bonuses loom (Dec. 30)",
+   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
   },
   {
-   "title": "HERE: MLB lockout heads into new year",
-   "url": "https://www.hereirmo.com/2026/12/29/mlb-lockout-salary-cap-unresolved-2027/"
+   "title": "MLB Trade Rumors: Astros to hire Daniel Robertson (Dec. 30)",
+   "url": "https://mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html"
+  },
+  {
+   "title": "MLB Trade Rumors: Yankees to sign Tyler Austin (Dec. 30)",
+   "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html"
+  },
+  {
+   "title": "MLB Trade Rumors",
+   "url": "https://www.mlbtraderumors.com/"
   }
  ]
 }
