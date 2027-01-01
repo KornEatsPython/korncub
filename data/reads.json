@@ -1,40 +1,49 @@
 {
  "articles": [
   {
-   "source": "Cubbies Crib",
+   "source": "Cubs On SI",
+   "author": "Doug Schwamb",
+   "date": "2027-01-01",
+   "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
+   "url": "https://www.si.com/mlb/cubs/onsi/3-new-year-s-resolutions-the-chicago-cubs-should-make-for-2027-01maw9v3s9aa",
+   "take": "Three resolutions: Sato adjusts fast, Cabrera earns a rotation spot, and Ayers gets a real chance at catcher. The Sato and Ayers points are fine but obvious. The Cabrera section leans on the 5.96 ERA and 'failed to pay off' without a word on the underlying numbers, and calling Amaya a 'reliable veteran' while writing Bart in as the fix misreads a catching room that projects as the thinnest unit on the roster.",
+   "verdict": "Soft"
+  },
+  {
+   "source": "Bleacher Nation",
+   "author": "Brett Taylor",
+   "date": "2026-12-31",
+   "title": "Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/31/closing-down-2026-hoping-on-steele-guerrero-versus-bauer-hill-and-other-cubs-bullets/",
+   "take": "Taylor flips the Steele coin: yes, you can't plan on 120 innings from a 31-year-old who's missed almost two years, but his career ERA- is 20% better than average, so even a big step back is a mid-rotation arm. He's careful to say it changes nothing about the plan, and that's exactly right. Steele, Brown and Horton aren't zeros; they're reasons the trade should be for one starter, not two.",
+   "verdict": "Strong"
+  },
+  {
    "author": "Jake Misener",
    "date": "2026-12-31",
+   "source": "Cubbies Crib",
+   "take": "Sorts the 40-man by the one thing that forces decisions, no options left, and lands on Alcántara, Orze, Ferguson and Hollowell. Useful and correct on the relievers: Hollowell's 2.45 ERA over a 5.15 FIP is a mirage. It misses the obvious play, which is to spend Alcántara in the pitching trade instead of ranking whether he survives camp.",
    "title": "Ranking Cubs players most likely to lose their roster spot when MLB lockout ends",
    "url": "https://cubbiescrib.com/ranking-cubs-players-most-likely-to-lose-their-roster-spot-when-mlb-lockout-ends",
-   "take": "Sorts the 40-man by the one thing that forces decisions, no options left, and lands on Alcántara, Orze, Ferguson and Hollowell. Useful and correct on the relievers: Hollowell's 2.45 ERA over a 5.15 FIP is a mirage. It misses the obvious play, which is to spend Alcántara in the pitching trade instead of ranking whether he survives camp.",
    "verdict": "Strong"
   },
   {
-   "source": "ChicagoSportsHQ",
    "author": "",
    "date": "2026-12-31",
+   "source": "ChicagoSportsHQ",
+   "take": "Pitches Bell (.255, 21 HR, 96 RBI for the Twins) as a left field, first base and DH fill-in at about $7-8M with a player option. The DH-and-Busch-caddy logic holds. Calling a 35-year-old first baseman a left fielder doesn't, and 'similar production to Happ' ignores the glove entirely.",
    "title": "Cubs could turn to former All-Star Josh Bell to bolster lineup",
    "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732",
-   "take": "Pitches Bell (.255, 21 HR, 96 RBI for the Twins) as a left field, first base and DH fill-in at about $7-8M with a player option. The DH-and-Busch-caddy logic holds. Calling a 35-year-old first baseman a left fielder doesn't, and 'similar production to Happ' ignores the glove entirely.",
    "verdict": "Half right"
   },
   {
-   "source": "Cubbies Crib",
    "author": "Jake Misener",
    "date": "2026-12-30",
+   "source": "Cubbies Crib",
+   "take": "Uses ZiPS to show the fallback behind Shaw in left is ugly: Alcántara .233/.298/.380 with a 33% strikeout rate, Murray an 88 OPS+. Right, and it's the hidden cost of trading Shaw that nobody prices in. 'Nobody is talking about' is headline padding; Bleacher Nation said the same thing the same day.",
    "title": "Glaring Cubs question nobody is talking about rears its ugly head in 2027 projections",
    "url": "https://cubbiescrib.com/glaring-cubs-question-nobody-is-talking-about-rears-its-ugly-head-in-2027-projections",
-   "take": "Uses ZiPS to show the fallback behind Shaw in left is ugly: Alcántara .233/.298/.380 with a 33% strikeout rate, Murray an 88 OPS+. Right, and it's the hidden cost of trading Shaw that nobody prices in. 'Nobody is talking about' is headline padding; Bleacher Nation said the same thing the same day.",
    "verdict": "Strong"
-  },
-  {
-   "author": "Brett Taylor",
-   "date": "2026-12-30",
-   "source": "Bleacher Nation",
-   "take": "A short goodbye to a $1.25M signing who never played a Cubs game after a 'relatively minor' knee surgery ate his season, now back with the Yankees on a minors deal. Taylor's real point is the bench: Alcántara, Triantos and Murray Jr. aren't the answer and an outside add is coming after the thaw. Right, but he lets the front office off easy on how many cheap bench bets have missed.",
-   "title": "Farewell, Tyler Austin, We Hardly Knew Ye",
-   "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/",
-   "verdict": "Half right"
   },
   {
    "author": "Josh Timmers",
@@ -43,15 +52,6 @@
    "take": "Asks whether Weathers is worth the same Shaw-or-Ramírez price as Warren, leaning on Kuty's read that Weathers is the Yankee most likely to move. The 3.60 ERA and 143 strikeouts are real, and so is the injury list it lays out: finger, flexor, lat, then another flexor strain that ended his 2026. Pricing him level with Warren ignores that. Useful facts, wrong conclusion.",
    "title": "Cubs BCB After Dark: Should the Cubs trade for Ryan Weathers?",
    "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Joey Pollizze",
-   "date": "2026-12-29",
-   "source": "Roundtable Sports",
-   "take": "Makes the Yankees the logical partner: five starters gone, Rogers and Itoh in, and New York with Warren and Weathers to spare behind Cole, Fried, Rodón and Schlittler. Right target, but 'new' oversells it; this is Heyman's Dec. 24 report rewrapped. It never deals with the real risk, that other clubs' calls push the price past Shaw.",
-   "title": "A New Trade Partner Could Be Emerging For The Cubs",
-   "url": "https://sports.yahoo.com/mlb/articles/trade-partner-could-emerging-cubs-213023783.html",
    "verdict": "Half right"
   }
  ],
@@ -591,7 +591,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Dec. 31 (evening): Day 30 of the lockout; only minor-league moves possible, no bargaining date before January. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Jan. 1 (morning): Day 31 of the lockout; only minor-league moves possible, no bargaining date set for January yet. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -613,6 +613,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
+   "url": "https://www.si.com/mlb/cubs/onsi/3-new-year-s-resolutions-the-chicago-cubs-should-make-for-2027-01maw9v3s9aa"
+  },
+  {
+   "title": "Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
+   "url": "https://www.bleachernation.com/cubs/2026/12/31/closing-down-2026-hoping-on-steele-guerrero-versus-bauer-hill-and-other-cubs-bullets/"
+  },
   {
    "title": "Cubbies Crib: Ranking Cubs players most likely to lose their roster spot when MLB lockout ends",
    "url": "https://cubbiescrib.com/ranking-cubs-players-most-likely-to-lose-their-roster-spot-when-mlb-lockout-ends"
@@ -818,5 +826,5 @@
    "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2026-12-31T22:55-05:00"
+ "updatedAt": "2027-01-01T09:55-05:00"
 }

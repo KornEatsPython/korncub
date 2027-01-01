@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T22:40-05:00",
- "date": "2026-12-31",
+ "updatedAt": "2027-01-01T09:40-05:00",
+ "date": "2027-01-01",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,67 +8,64 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Baseball closes 2026 locked out, with Feb. 1 now circled twice: the union's deadline to answer MLB's lawsuit and the expiry of the owners' $285,000 ratification bonus.",
+ "headline": "Day 31 of the lockout and baseball rings in 2027 with no deal, no talks on the calendar and the Yankees lining up a post-freeze trade spree.",
  "news": [
+  {
+   "title": "Yankees primed for a barrage of trades once the lockout ends",
+   "source": "New York Post (Jon Heyman)",
+   "date": "2026-12-31",
+   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/",
+   "note": "Heyman says New York seems willing to listen on McMahon, Domínguez, Volpe, García Jr. and Ramos, and in the right deal even Weathers or Warren. The rotation depth is what makes the starters available."
+  },
+  {
+   "title": "No Angels baseball boss before New Year's",
+   "source": "Roundtable Sports",
+   "date": "2026-12-31",
+   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that",
+   "note": "The rumored year-end hire didn't happen. The next step is the owners' vote to approve Stan Kroenke's purchase, expected shortly after the new year."
+  },
+  {
+   "title": "Tigers give Dylan Ross a two-year minors deal with MLB salaries",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-31",
+   "url": "https://www.mlbtraderumors.com/",
+   "note": "Per Evan Petzold (Detroit Free Press), Ross earns $1.2M in 2027 and $1.3M in 2028 for time in the majors, and the Tigers plan to use him as a starter. A rare two-year minor-league pact."
+  },
+  {
+   "title": "Itoh to work out with Nippon-Ham if the lockout drags",
+   "source": "MLB Trade Rumors",
+   "date": "2026-12-31",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html",
+   "note": "The Cubs' $8M signing, the 2025 Sawamura winner, is preparing to join his old club's Okinawa camp. MLBTR also floats a six-year, $90-95M extension range for Marlins righty Eury Pérez."
+  },
   {
    "title": "Feb. 1 looms for MLB's lawsuit and the ratification bonus",
    "source": "Front Office Sports",
    "date": "2026-12-30",
    "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
-   "note": "The union and its executive subcommittee have until early February to answer MLB's suit seeking a ruling that the lockout is legal. The $285,000-per-player bonus for a deal by Feb. 1 expires the same day; talks are on holiday break."
-  },
-  {
-   "title": "Astros hire Daniel Robertson to manage Triple-A Sugar Land",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-30",
-   "url": "https://mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html",
-   "note": "Per Chandler Rome, the former big-league outfielder replaces Mickey Storey, who moves up to Houston's third base coach. It's another piece of Brad Ausmus' rebuilt staff after an 81-win season."
-  },
-  {
-   "title": "Tyler Austin returns to the Yankees on a split deal",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-30",
-   "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html",
-   "note": "$2.25M if he reaches the majors, plus $850K in incentives (Sherman). He never played for the Cubs after February knee surgery."
-  },
-  {
-   "date": "2026-12-30",
-   "note": "Joel Sherman (NY Post) says the Yankees were at least listening on Ramos, their deadline pickup from the Giants. Trades of major-leaguers have to wait for the lockout to end.",
-   "source": "MLB Trade Rumors",
-   "title": "Yankees open to trade offers for Heliot Ramos",
-   "url": "https://www.mlbtraderumors.com/"
-  },
-  {
-   "date": "2026-12-30",
-   "note": "Barry Jackson (Miami Herald) reports the Marlins intend to approach Pérez's agent once the freeze lifts. Miami signed Javier Sanoja to a seven-year, $65M extension just before the lockout.",
-   "source": "MLB Trade Rumors",
-   "title": "Marlins plan to talk extension with Eury Pérez after the lockout",
-   "url": "https://www.mlbtraderumors.com/"
-  },
-  {
-   "date": "2026-12-30",
-   "note": "Now official; Otte was Boston's pitching coordinator. Robert Murray first reported the hire Dec. 22.",
-   "source": "MLB Trade Rumors",
-   "title": "White Sox hire Nick Otte as director of pitching",
-   "url": "https://www.mlbtraderumors.com/"
+   "note": "The union has until early February to answer MLB's federal lawsuit seeking to declare the lockout legal, the same week the $285,000-a-player bonus for a deal by Feb. 1 expires."
   }
  ],
  "sources": [
   {
-   "title": "Front Office Sports: legal deadline and bonuses loom (Dec. 30)",
-   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
+   "title": "New York Post (Jon Heyman): Yankees primed for a barrage of trades once the lockout ends",
+   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
   },
   {
-   "title": "MLB Trade Rumors: Astros to hire Daniel Robertson (Dec. 30)",
-   "url": "https://mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html"
+   "title": "Roundtable Sports: No Angels baseball boss before New Year's",
+   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that"
   },
   {
-   "title": "MLB Trade Rumors: Yankees to sign Tyler Austin (Dec. 30)",
-   "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html"
-  },
-  {
-   "title": "MLB Trade Rumors",
+   "title": "MLB Trade Rumors: Tigers give Dylan Ross a two-year minors deal with MLB salaries",
    "url": "https://www.mlbtraderumors.com/"
+  },
+  {
+   "title": "MLB Trade Rumors: Itoh to work out with Nippon-Ham if the lockout drags",
+   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html"
+  },
+  {
+   "title": "Front Office Sports: Feb. 1 looms for MLB's lawsuit and the ratification bonus",
+   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
   }
  ]
 }

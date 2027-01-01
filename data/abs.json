@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:40-05:00",
+ "updatedAt": "2027-01-01T09:40-05:00",
  "season": 2026,
  "gameType": "Regular season",
  "team": {
@@ -738,7 +738,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Signed with Padres"
+    "status": "Now with Padres"
    },
    {
     "id": 664023,
@@ -752,7 +752,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Not on 40-man"
    },
    {
     "id": 624424,
@@ -766,7 +766,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Not on 40-man"
    },
    {
     "id": 665804,
@@ -836,7 +836,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Not on 40-man"
    },
    {
     "id": 807713,
@@ -894,7 +894,7 @@
     "min": 20,
     "onRoster": false,
     "newCub": false,
-    "status": "Free agent"
+    "status": "Not on 40-man"
    },
    {
     "id": 665804,
@@ -966,7 +966,7 @@
     "min": 5,
     "onRoster": false,
     "newCub": false,
-    "status": "Signed with Rays"
+    "status": "Now with Rays"
    }
   ]
  },
