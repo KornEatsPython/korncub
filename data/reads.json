@@ -1,31 +1,40 @@
 {
  "articles": [
   {
-   "source": "ChiCitySports",
-   "author": "Paul Magno",
-   "date": "2027-01-01",
-   "title": "Chicago Cubs: Surprising Sato vs. Suzuki 2027 projections bring good news",
-   "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-vs-seiya-suzuki-2027-projections-bring-good-news",
-   "take": "Puts ZiPS side by side: Sato .250, 25 homers, 96 RBIs, 2.6 WAR; Suzuki .256, 25 homers, 80 RBIs, 3.4 WAR. Then calls it 'good news.' It isn't: the Cubs' replacement projects 0.8 WAR worse in year one, and the RBI gap is lineup context, not skill. The real case for Sato is age and six prime years, which Magno mentions and then buries under a Bowden quote.",
-   "verdict": "Half right"
-  },
-  {
-   "source": "Roundtable Sports",
-   "author": "Joey Pollizze",
-   "date": "2027-01-01",
-   "title": "Cubs Receive Generous Spot in FanSided's Latest Power Rankings",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-receive-generous-spot-fansideds-212504772.html",
-   "take": "FanSided has the Cubs 10th, and Pollizze says that's too high, listing the departures and a Rogers-Steele-Cabrera-Itoh-Assad rotation that is 'simply not good enough.' Right on the rotation. Wrong on the fix again: he still wants Kwan or Arozarena for left field when the room left buys one piece and it has to pitch.",
-   "verdict": "Half right"
-  },
-  {
+   "source": "Cubs On SI",
    "author": "Doug Schwamb",
    "date": "2027-01-01",
-   "source": "Cubs On SI",
-   "take": "Three resolutions: Sato adjusts fast, Cabrera earns a rotation spot, and Ayers gets a real chance at catcher. The Sato and Ayers points are fine but obvious. The Cabrera section leans on the 5.96 ERA and 'failed to pay off' without a word on the underlying numbers, and calling Amaya a 'reliable veteran' while writing Bart in as the fix misreads a catching room that projects as the thinnest unit on the roster.",
-   "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
-   "url": "https://www.si.com/mlb/cubs/onsi/3-new-year-s-resolutions-the-chicago-cubs-should-make-for-2027-01maw9v3s9aa",
+   "title": "Why the Chicago Cubs Should Bring Back Ian Happ in 2027",
+   "url": "https://www.si.com/mlb/cubs/onsi/why-the-chicago-cubs-should-bring-back-ian-happ-in-2027-1",
+   "take": "Makes the familiarity case for Happ: switch-hitter, Gold Gloves, reportedly open to a team-friendly deal. It skips the numbers that matter, a .218 average and a .310 xwOBA, and treats 'wouldn't cost much' as a plan. Right conclusion on a one-year deal, thin argument for getting there.",
    "verdict": "Soft"
+  },
+  {
+   "source": "Cubbies Crib",
+   "author": "Jordan Campbell",
+   "date": "2027-01-01",
+   "title": "4 New Year's resolutions for the Cubs as uncertainty hangs over the 2027 season",
+   "url": "https://cubbiescrib.com/4-new-year-s-resolutions-for-the-cubs-as-uncertainty-hangs-over-the-2027-season",
+   "take": "The sharpest line of the holiday pieces: replace Carter Hawkins, because the pitching development he was hired to fix never arrived. Pairs it with the obvious (trade Shaw for a cost-controlled starter, chase Milwaukee). The Hawkins point holds up given the 2026 staff; the rest is the consensus to-do list.",
+   "verdict": "Strong"
+  },
+  {
+   "author": "Paul Magno",
+   "date": "2027-01-01",
+   "source": "ChiCitySports",
+   "take": "Puts ZiPS side by side: Sato .250, 25 homers, 96 RBIs, 2.6 WAR; Suzuki .256, 25 homers, 80 RBIs, 3.4 WAR. Then calls it 'good news.' It isn't: the Cubs' replacement projects 0.8 WAR worse in year one, and the RBI gap is lineup context, not skill. The real case for Sato is age and six prime years, which Magno mentions and then buries under a Bowden quote.",
+   "title": "Chicago Cubs: Surprising Sato vs. Suzuki 2027 projections bring good news",
+   "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-vs-seiya-suzuki-2027-projections-bring-good-news",
+   "verdict": "Half right"
+  },
+  {
+   "author": "Joey Pollizze",
+   "date": "2027-01-01",
+   "source": "Roundtable Sports",
+   "take": "FanSided has the Cubs 10th, and Pollizze says that's too high, listing the departures and a Rogers-Steele-Cabrera-Itoh-Assad rotation that is 'simply not good enough.' Right on the rotation. Wrong on the fix again: he still wants Kwan or Arozarena for left field when the room left buys one piece and it has to pitch.",
+   "title": "Cubs Receive Generous Spot in FanSided's Latest Power Rankings",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-receive-generous-spot-fansideds-212504772.html",
+   "verdict": "Half right"
   },
   {
    "author": "Brett Taylor",
@@ -35,24 +44,6 @@
    "title": "Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/31/closing-down-2026-hoping-on-steele-guerrero-versus-bauer-hill-and-other-cubs-bullets/",
    "verdict": "Strong"
-  },
-  {
-   "author": "Jake Misener",
-   "date": "2026-12-31",
-   "source": "Cubbies Crib",
-   "take": "Sorts the 40-man by the one thing that forces decisions, no options left, and lands on Alcántara, Orze, Ferguson and Hollowell. Useful and correct on the relievers: Hollowell's 2.45 ERA over a 5.15 FIP is a mirage. It misses the obvious play, which is to spend Alcántara in the pitching trade instead of ranking whether he survives camp.",
-   "title": "Ranking Cubs players most likely to lose their roster spot when MLB lockout ends",
-   "url": "https://cubbiescrib.com/ranking-cubs-players-most-likely-to-lose-their-roster-spot-when-mlb-lockout-ends",
-   "verdict": "Strong"
-  },
-  {
-   "author": "",
-   "date": "2026-12-31",
-   "source": "ChicagoSportsHQ",
-   "take": "Pitches Bell (.255, 21 HR, 96 RBI for the Twins) as a left field, first base and DH fill-in at about $7-8M with a player option. The DH-and-Busch-caddy logic holds. Calling a 35-year-old first baseman a left fielder doesn't, and 'similar production to Happ' ignores the glove entirely.",
-   "title": "Cubs could turn to former All-Star Josh Bell to bolster lineup",
-   "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732",
-   "verdict": "Half right"
   }
  ],
  "column": {
@@ -591,7 +582,7 @@
     "label": "Front office"
    }
   ],
-  "sub": "Season grades for the regulars, the staff and the front office. Updated Jan. 1 (morning): Day 31 of the lockout; only minor-league moves possible, no bargaining date set for January yet. On game days this becomes a post-game report card.",
+  "sub": "Season grades for the regulars, the staff and the front office. Updated Jan. 2 (morning): Day 32 of the lockout; only minor-league moves possible, no bargaining date set for January yet. On game days this becomes a post-game report card.",
   "title": "2026 final report card"
  },
  "regressionNotes": {
@@ -613,6 +604,14 @@
   "807713": "An xSLG of .353. The pop isn't real yet."
  },
  "sources": [
+  {
+   "title": "Cubs On SI: Why the Chicago Cubs Should Bring Back Ian Happ in 2027",
+   "url": "https://www.si.com/mlb/cubs/onsi/why-the-chicago-cubs-should-bring-back-ian-happ-in-2027-1"
+  },
+  {
+   "title": "Cubbies Crib: 4 New Year's resolutions for the Cubs as uncertainty hangs over the 2027 season",
+   "url": "https://cubbiescrib.com/4-new-year-s-resolutions-for-the-cubs-as-uncertainty-hangs-over-the-2027-season"
+  },
   {
    "title": "ChiCitySports: Chicago Cubs: Surprising Sato vs. Suzuki 2027 projections bring good news",
    "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-vs-seiya-suzuki-2027-projections-bring-good-news"
@@ -638,5 +637,5 @@
    "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732"
   }
  ],
- "updatedAt": "2027-01-01T22:50-05:00"
+ "updatedAt": "2027-01-02T09:55-05:00"
 }

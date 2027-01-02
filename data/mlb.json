@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T22:40-05:00",
- "date": "2027-01-01",
+ "updatedAt": "2027-01-02T09:40-05:00",
+ "date": "2027-01-02",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
  "next": {
@@ -8,52 +8,68 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 31 of the lockout: baseball's New Year's Day news is front-office hires and minor-league deals, with no bargaining session on the calendar.",
+ "headline": "Day 32 of the lockout: no games, no bargaining date, and the calendar now runs on the 2022 precedent, when a 99-day freeze still ended in time for a full season.",
  "news": [
   {
+   "title": "As MLB enters 2027 locked out, the dates to watch",
+   "source": "Yahoo Sports",
+   "date": "2027-01-02",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-enters-2027-lockout-keep-103000558.html",
+   "note": "The last lockout ran 99 days and ended March 10, 2022, with a three-week spring and an April 7 Opening Day. Union rep Brent Suter wants a deal ratified by June 1, the season's 60-game mark."
+  },
+  {
+   "title": "Ernie Clement can't get a Blue Jays extension or an arbitration deal during the lockout",
+   "source": "Athlon Sports (via Yahoo)",
+   "date": "2027-01-02",
+   "url": "https://sports.yahoo.com/mlb/articles/ernie-clement-cant-sign-blue-003000470.html",
+   "note": "Arbitration hearings and extension talks are frozen, so Clement, controlled through 2028, has no 2027 salary. He made $4.6M in 2026."
+  },
+  {
+   "title": "Hall of Fame tracker: Pettitte at 59.8%, A-Rod 54.5% on 112 public ballots",
+   "source": "Pinstripes Nation",
+   "date": "2027-01-01",
+   "url": "https://pinstripesnation.com/yankees-four-hall-of-fame-zero-votes-2027-01-01",
+   "note": "As of the Jan. 1 tracker update, about 27% of a projected 412 ballots are public. First-timers Gardner, Andrew Miller, Starlin Castro and Jay Bruce have no votes yet; results are out Jan. 19."
+  },
+  {
+   "title": "International signing period stays paused ahead of Jan. 15",
+   "source": "Grab Some Pine",
+   "date": "2027-01-01",
+   "url": "https://grabsomepine.com/giants/the-giants-have-two-international-deals-and-no-day-to-sign-them",
+   "note": "MLB paused the period that was due to open Jan. 15 (ESPN, Dec. 18), breaking from 2022, when amateurs signed during the lockout. The league wants a 12-round international draft with a signing age of 18."
+  },
+  {
+   "date": "2027-01-01",
+   "note": "GM Jared Banner confirmed the hire to MASN's Roch Kubatko. It's Baltimore's third development hire this winter, after Devin Rose and former Cubs hitting coordinator Steven Pollakov.",
+   "source": "MLB Trade Rumors",
    "title": "Orioles hire Jeremy Accardo as director of pitching operations",
-   "source": "MLB Trade Rumors",
-   "date": "2027-01-01",
-   "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html",
-   "note": "GM Jared Banner confirmed the hire to MASN's Roch Kubatko. It's Baltimore's third development hire this winter, after Devin Rose and former Cubs hitting coordinator Steven Pollakov."
+   "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html"
   },
   {
-   "title": "Red Sox sign former Cubs reliever Tyler Santana to a minor-league deal",
+   "date": "2027-01-01",
+   "note": "Santana, 28, had a 5.61 ERA in the upper minors in 2026 and was released Nov. 17. Minor-league deals are still allowed during the freeze.",
    "source": "The Big Lead",
-   "date": "2027-01-01",
-   "url": "https://www.newsfusion.com/news/87665631/red-sox-sign-cubs-free-agent-6-year-veteran-pitcher",
-   "note": "Santana, 28, had a 5.61 ERA in the upper minors in 2026 and was released Nov. 17. Minor-league deals are still allowed during the freeze."
-  },
-  {
-   "date": "2026-12-31",
-   "note": "Heyman says New York seems willing to listen on McMahon, Domínguez, Volpe, García Jr. and Ramos, and in the right deal even Weathers or Warren. The rotation depth is what makes the starters available.",
-   "source": "New York Post (Jon Heyman)",
-   "title": "Yankees primed for a barrage of trades once the lockout ends",
-   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
-  },
-  {
-   "date": "2026-12-31",
-   "note": "The rumored year-end hire didn't happen. The next step is the owners' vote to approve Stan Kroenke's purchase, expected shortly after the new year.",
-   "source": "Roundtable Sports",
-   "title": "No Angels baseball boss before New Year's",
-   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that"
-  },
-  {
-   "date": "2026-12-31",
-   "note": "Per Evan Petzold (Detroit Free Press), Ross earns $1.2M in 2027 and $1.3M in 2028 for time in the majors, and the Tigers plan to use him as a starter. A rare two-year minor-league pact.",
-   "source": "MLB Trade Rumors",
-   "title": "Tigers give Dylan Ross a two-year minors deal with MLB salaries",
-   "url": "https://www.mlbtraderumors.com/"
-  },
-  {
-   "date": "2026-12-30",
-   "note": "The union has until early February to answer MLB's federal lawsuit seeking to declare the lockout legal, the same week the $285,000-a-player bonus for a deal by Feb. 1 expires.",
-   "source": "Front Office Sports",
-   "title": "Feb. 1 looms for MLB's lawsuit and the ratification bonus",
-   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
+   "title": "Red Sox sign former Cubs reliever Tyler Santana to a minor-league deal",
+   "url": "https://www.newsfusion.com/news/87665631/red-sox-sign-cubs-free-agent-6-year-veteran-pitcher"
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Sports: As MLB enters 2027 locked out, the dates to watch",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-enters-2027-lockout-keep-103000558.html"
+  },
+  {
+   "title": "Athlon Sports (via Yahoo): Ernie Clement can't get a Blue Jays extension or an arbitration deal during the lockout",
+   "url": "https://sports.yahoo.com/mlb/articles/ernie-clement-cant-sign-blue-003000470.html"
+  },
+  {
+   "title": "Pinstripes Nation: Hall of Fame tracker: Pettitte at 59.8%, A-Rod 54.5% on 112 public ballots",
+   "url": "https://pinstripesnation.com/yankees-four-hall-of-fame-zero-votes-2027-01-01"
+  },
+  {
+   "title": "Grab Some Pine: International signing period stays paused ahead of Jan. 15",
+   "url": "https://grabsomepine.com/giants/the-giants-have-two-international-deals-and-no-day-to-sign-them"
+  },
   {
    "title": "MLB Trade Rumors: Orioles hire Jeremy Accardo as director of pitching operations",
    "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html"
@@ -63,20 +79,8 @@
    "url": "https://www.newsfusion.com/news/87665631/red-sox-sign-cubs-free-agent-6-year-veteran-pitcher"
   },
   {
-   "title": "New York Post (Jon Heyman): Yankees primed for a barrage of trades once the lockout ends",
-   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
-  },
-  {
-   "title": "Roundtable Sports: No Angels baseball boss before New Year's",
-   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that"
-  },
-  {
-   "title": "MLB Trade Rumors: Tigers give Dylan Ross a two-year minors deal with MLB salaries",
-   "url": "https://www.mlbtraderumors.com/"
-  },
-  {
-   "title": "Front Office Sports: Feb. 1 looms for MLB's lawsuit and the ratification bonus",
-   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
+   "title": "MLB Stats API schedule",
+   "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1"
   }
  ]
 }

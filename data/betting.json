@@ -6,7 +6,7 @@
     "call": "Pass",
     "implied": "4.3%",
     "market": "Cubs to win 2027 World Series",
-    "note": "DraftKings still +2200 (CBS, Dec. 24), same as FanDuel; BetMGM and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asks 4.9 cents Wednesday morning (bid 4.2), about +1941, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
+    "note": "DraftKings still +2200 in CBS's Jan. 1 update, same as FanDuel; BetMGM and Hard Rock +2000 (VegasInsider, Dec. 18). Kalshi asked 4.9 cents Wednesday (bid 4.2), about +1941, so a sportsbook is still the better price. Still no: there's no third starter and no closer, and neither can change until the lockout ends.",
     "odds": "+2200"
    },
    {
@@ -27,25 +27,25 @@
     "call": "Pass",
     "implied": "16.7%",
     "market": "Brewers to win 2027 World Series",
-    "note": "+500 at DraftKings (CBS, Dec. 24), +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi asks 12.3 cents Wednesday morning, about +713, so a sportsbook ticket is the worst way to buy them. No value.",
+    "note": "+500 at DraftKings (CBS, Jan. 1), +600 at BetMGM and Caesars, +450 at Hard Rock (VegasInsider, Dec. 18). Kalshi asks 12.3 cents Wednesday morning, about +713, so a sportsbook ticket is the worst way to buy them. No value.",
     "odds": "+500"
    },
    {
     "call": "Pass",
     "implied": "4.8%",
     "market": "Padres to win 2027 World Series",
-    "note": "+2000 at DraftKings (CBS, Dec. 24) and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi asks 6.3 cents Wednesday morning (about +1487), still worse than the +2500.",
+    "note": "+2000 at DraftKings (CBS, Jan. 1) and BetMGM, but the books disagree: +1500 at Caesars, +2500 at Hard Rock (VegasInsider, Dec. 18). If you want this tier it's still San Diego, and only at the +2500. Kalshi asks 6.3 cents Wednesday morning (about +1487), still worse than the +2500.",
     "odds": "+2000"
    },
    {
     "call": "Pass",
     "implied": "3.2%",
     "market": "Pirates to win 2027 World Series",
-    "note": "+3000 at DraftKings (CBS, Dec. 24), +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi asks 2.0 cents Wednesday morning, about +4900. The DraftKings number is the bad one.",
+    "note": "+3000 at DraftKings (CBS, Jan. 1), +5000 at Caesars and Hard Rock (VegasInsider, Dec. 18). Kalshi asks 2.0 cents Wednesday morning, about +4900. The DraftKings number is the bad one.",
     "odds": "+3000"
    }
   ],
-  "note": "Day 31 of the lockout, New Year's Day night, and the board is still frozen: DraftKings and FanDuel +2200 (CBS, Dec. 24; FanDuel), Bovada +1100 pennant, +270 division; FanDuel +310 division. No Cubs move since the freeze, and Front Office Sports' Feb. 1 double deadline (union's lawsuit answer, bonus expiry) points to a long freeze, which keeps these prices still. ZiPS has the bullpen worst among 2026 playoff teams, one 3-WAR starter and a lineup projected down: pass at these prices. Look again the week the lockout ends, before the Cubs make their trade and the price shortens.",
+  "note": "Day 32 of the lockout and the board hasn't moved: DraftKings +2200 (CBS, Jan. 1), Bovada +1100 pennant, +270 division; FanDuel +310 division. No Cubs move since the freeze, and the 2022 precedent (a 99-day lockout) points to a freeze into March, which keeps these prices still. ESPN now has them third in the division behind Pittsburgh, which is the market telling you the same thing the ZiPS pen numbers do. Pass at these prices. Look again the week the lockout ends, before the Cubs make their trade and the price shortens.",
   "status": "Posted"
  },
  "market": null,
@@ -54,7 +54,7 @@
  "props": [],
  "sources": [
   {
-   "title": "CBS Sports: 2027 World Series odds (DraftKings, Dec. 24)",
+   "title": "CBS Sports: MLB World Series odds for 2027 (DraftKings, updated Jan. 1)",
    "url": "https://www.cbssports.com/betting/news/world-series-odds"
   },
   {
@@ -138,5 +138,5 @@
    "url": "https://www.foxsports.com/mlb/chicago-cubs-team-odds"
   }
  ],
- "updatedAt": "2027-01-01T22:50-05:00"
+ "updatedAt": "2027-01-02T09:55-05:00"
 }
