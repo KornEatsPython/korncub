@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T09:40-05:00",
+ "updatedAt": "2027-01-01T22:40-05:00",
  "date": "2027-01-01",
  "games": [],
  "kalshiNote": "Kalshi prices are the cost of a $1 Yes contract (yes ask) at refresh time; odds are the American-odds equivalent, before Kalshi fees.",
@@ -8,45 +8,60 @@
   "count": 17,
   "first": "Toronto Blue Jays at Pittsburgh Pirates"
  },
- "headline": "Day 31 of the lockout and baseball rings in 2027 with no deal, no talks on the calendar and the Yankees lining up a post-freeze trade spree.",
+ "headline": "Day 31 of the lockout: baseball's New Year's Day news is front-office hires and minor-league deals, with no bargaining session on the calendar.",
  "news": [
   {
-   "title": "Yankees primed for a barrage of trades once the lockout ends",
+   "title": "Orioles hire Jeremy Accardo as director of pitching operations",
+   "source": "MLB Trade Rumors",
+   "date": "2027-01-01",
+   "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html",
+   "note": "GM Jared Banner confirmed the hire to MASN's Roch Kubatko. It's Baltimore's third development hire this winter, after Devin Rose and former Cubs hitting coordinator Steven Pollakov."
+  },
+  {
+   "title": "Red Sox sign former Cubs reliever Tyler Santana to a minor-league deal",
+   "source": "The Big Lead",
+   "date": "2027-01-01",
+   "url": "https://www.newsfusion.com/news/87665631/red-sox-sign-cubs-free-agent-6-year-veteran-pitcher",
+   "note": "Santana, 28, had a 5.61 ERA in the upper minors in 2026 and was released Nov. 17. Minor-league deals are still allowed during the freeze."
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Heyman says New York seems willing to listen on McMahon, Domínguez, Volpe, García Jr. and Ramos, and in the right deal even Weathers or Warren. The rotation depth is what makes the starters available.",
    "source": "New York Post (Jon Heyman)",
-   "date": "2026-12-31",
-   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/",
-   "note": "Heyman says New York seems willing to listen on McMahon, Domínguez, Volpe, García Jr. and Ramos, and in the right deal even Weathers or Warren. The rotation depth is what makes the starters available."
+   "title": "Yankees primed for a barrage of trades once the lockout ends",
+   "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
   },
   {
-   "title": "No Angels baseball boss before New Year's",
+   "date": "2026-12-31",
+   "note": "The rumored year-end hire didn't happen. The next step is the owners' vote to approve Stan Kroenke's purchase, expected shortly after the new year.",
    "source": "Roundtable Sports",
-   "date": "2026-12-31",
-   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that",
-   "note": "The rumored year-end hire didn't happen. The next step is the owners' vote to approve Stan Kroenke's purchase, expected shortly after the new year."
+   "title": "No Angels baseball boss before New Year's",
+   "url": "https://roundtable.io/sports/mlb/angels/news/angels-rumors-about-new-gm-hire-before-new-year-are-just-that"
   },
   {
+   "date": "2026-12-31",
+   "note": "Per Evan Petzold (Detroit Free Press), Ross earns $1.2M in 2027 and $1.3M in 2028 for time in the majors, and the Tigers plan to use him as a starter. A rare two-year minor-league pact.",
+   "source": "MLB Trade Rumors",
    "title": "Tigers give Dylan Ross a two-year minors deal with MLB salaries",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-31",
-   "url": "https://www.mlbtraderumors.com/",
-   "note": "Per Evan Petzold (Detroit Free Press), Ross earns $1.2M in 2027 and $1.3M in 2028 for time in the majors, and the Tigers plan to use him as a starter. A rare two-year minor-league pact."
+   "url": "https://www.mlbtraderumors.com/"
   },
   {
-   "title": "Itoh to work out with Nippon-Ham if the lockout drags",
-   "source": "MLB Trade Rumors",
-   "date": "2026-12-31",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html",
-   "note": "The Cubs' $8M signing, the 2025 Sawamura winner, is preparing to join his old club's Okinawa camp. MLBTR also floats a six-year, $90-95M extension range for Marlins righty Eury Pérez."
-  },
-  {
-   "title": "Feb. 1 looms for MLB's lawsuit and the ratification bonus",
-   "source": "Front Office Sports",
    "date": "2026-12-30",
-   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/",
-   "note": "The union has until early February to answer MLB's federal lawsuit seeking to declare the lockout legal, the same week the $285,000-a-player bonus for a deal by Feb. 1 expires."
+   "note": "The union has until early February to answer MLB's federal lawsuit seeking to declare the lockout legal, the same week the $285,000-a-player bonus for a deal by Feb. 1 expires.",
+   "source": "Front Office Sports",
+   "title": "Feb. 1 looms for MLB's lawsuit and the ratification bonus",
+   "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
   }
  ],
  "sources": [
+  {
+   "title": "MLB Trade Rumors: Orioles hire Jeremy Accardo as director of pitching operations",
+   "url": "https://www.mlbtraderumors.com/2027/01/orioles-hire-jeremy-accardo-as-director-of-pitching-operations.html"
+  },
+  {
+   "title": "The Big Lead: Red Sox sign former Cubs reliever Tyler Santana to a minor-league deal",
+   "url": "https://www.newsfusion.com/news/87665631/red-sox-sign-cubs-free-agent-6-year-veteran-pitcher"
+  },
   {
    "title": "New York Post (Jon Heyman): Yankees primed for a barrage of trades once the lockout ends",
    "url": "https://nypost.com/2026/12/31/sports/yankees-primed-for-barrage-of-trades-once-mlb-lockout-ends/"
@@ -58,10 +73,6 @@
   {
    "title": "MLB Trade Rumors: Tigers give Dylan Ross a two-year minors deal with MLB salaries",
    "url": "https://www.mlbtraderumors.com/"
-  },
-  {
-   "title": "MLB Trade Rumors: Itoh to work out with Nippon-Ham if the lockout drags",
-   "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html"
   },
   {
    "title": "Front Office Sports: Feb. 1 looms for MLB's lawsuit and the ratification bonus",

@@ -1,21 +1,39 @@
 {
  "articles": [
   {
-   "source": "Cubs On SI",
+   "source": "ChiCitySports",
+   "author": "Paul Magno",
+   "date": "2027-01-01",
+   "title": "Chicago Cubs: Surprising Sato vs. Suzuki 2027 projections bring good news",
+   "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-vs-seiya-suzuki-2027-projections-bring-good-news",
+   "take": "Puts ZiPS side by side: Sato .250, 25 homers, 96 RBIs, 2.6 WAR; Suzuki .256, 25 homers, 80 RBIs, 3.4 WAR. Then calls it 'good news.' It isn't: the Cubs' replacement projects 0.8 WAR worse in year one, and the RBI gap is lineup context, not skill. The real case for Sato is age and six prime years, which Magno mentions and then buries under a Bowden quote.",
+   "verdict": "Half right"
+  },
+  {
+   "source": "Roundtable Sports",
+   "author": "Joey Pollizze",
+   "date": "2027-01-01",
+   "title": "Cubs Receive Generous Spot in FanSided's Latest Power Rankings",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-receive-generous-spot-fansideds-212504772.html",
+   "take": "FanSided has the Cubs 10th, and Pollizze says that's too high, listing the departures and a Rogers-Steele-Cabrera-Itoh-Assad rotation that is 'simply not good enough.' Right on the rotation. Wrong on the fix again: he still wants Kwan or Arozarena for left field when the room left buys one piece and it has to pitch.",
+   "verdict": "Half right"
+  },
+  {
    "author": "Doug Schwamb",
    "date": "2027-01-01",
+   "source": "Cubs On SI",
+   "take": "Three resolutions: Sato adjusts fast, Cabrera earns a rotation spot, and Ayers gets a real chance at catcher. The Sato and Ayers points are fine but obvious. The Cabrera section leans on the 5.96 ERA and 'failed to pay off' without a word on the underlying numbers, and calling Amaya a 'reliable veteran' while writing Bart in as the fix misreads a catching room that projects as the thinnest unit on the roster.",
    "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
    "url": "https://www.si.com/mlb/cubs/onsi/3-new-year-s-resolutions-the-chicago-cubs-should-make-for-2027-01maw9v3s9aa",
-   "take": "Three resolutions: Sato adjusts fast, Cabrera earns a rotation spot, and Ayers gets a real chance at catcher. The Sato and Ayers points are fine but obvious. The Cabrera section leans on the 5.96 ERA and 'failed to pay off' without a word on the underlying numbers, and calling Amaya a 'reliable veteran' while writing Bart in as the fix misreads a catching room that projects as the thinnest unit on the roster.",
    "verdict": "Soft"
   },
   {
-   "source": "Bleacher Nation",
    "author": "Brett Taylor",
    "date": "2026-12-31",
+   "source": "Bleacher Nation",
+   "take": "Taylor flips the Steele coin: yes, you can't plan on 120 innings from a 31-year-old who's missed almost two years, but his career ERA- is 20% better than average, so even a big step back is a mid-rotation arm. He's careful to say it changes nothing about the plan, and that's exactly right. Steele, Brown and Horton aren't zeros; they're reasons the trade should be for one starter, not two.",
    "title": "Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/31/closing-down-2026-hoping-on-steele-guerrero-versus-bauer-hill-and-other-cubs-bullets/",
-   "take": "Taylor flips the Steele coin: yes, you can't plan on 120 innings from a 31-year-old who's missed almost two years, but his career ERA- is 20% better than average, so even a big step back is a mid-rotation arm. He's careful to say it changes nothing about the plan, and that's exactly right. Steele, Brown and Horton aren't zeros; they're reasons the trade should be for one starter, not two.",
    "verdict": "Strong"
   },
   {
@@ -34,24 +52,6 @@
    "take": "Pitches Bell (.255, 21 HR, 96 RBI for the Twins) as a left field, first base and DH fill-in at about $7-8M with a player option. The DH-and-Busch-caddy logic holds. Calling a 35-year-old first baseman a left fielder doesn't, and 'similar production to Happ' ignores the glove entirely.",
    "title": "Cubs could turn to former All-Star Josh Bell to bolster lineup",
    "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732",
-   "verdict": "Half right"
-  },
-  {
-   "author": "Jake Misener",
-   "date": "2026-12-30",
-   "source": "Cubbies Crib",
-   "take": "Uses ZiPS to show the fallback behind Shaw in left is ugly: Alcántara .233/.298/.380 with a 33% strikeout rate, Murray an 88 OPS+. Right, and it's the hidden cost of trading Shaw that nobody prices in. 'Nobody is talking about' is headline padding; Bleacher Nation said the same thing the same day.",
-   "title": "Glaring Cubs question nobody is talking about rears its ugly head in 2027 projections",
-   "url": "https://cubbiescrib.com/glaring-cubs-question-nobody-is-talking-about-rears-its-ugly-head-in-2027-projections",
-   "verdict": "Strong"
-  },
-  {
-   "author": "Josh Timmers",
-   "date": "2026-12-30",
-   "source": "Bleed Cubbie Blue",
-   "take": "Asks whether Weathers is worth the same Shaw-or-Ramírez price as Warren, leaning on Kuty's read that Weathers is the Yankee most likely to move. The 3.60 ERA and 143 strikeouts are real, and so is the injury list it lays out: finger, flexor, lat, then another flexor strain that ended his 2026. Pricing him level with Warren ignores that. Useful facts, wrong conclusion.",
-   "title": "Cubs BCB After Dark: Should the Cubs trade for Ryan Weathers?",
-   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers",
    "verdict": "Half right"
   }
  ],
@@ -614,11 +614,19 @@
  },
  "sources": [
   {
-   "title": "3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
+   "title": "ChiCitySports: Chicago Cubs: Surprising Sato vs. Suzuki 2027 projections bring good news",
+   "url": "https://www.chicitysports.com/chicago-cubs-teruaki-sato-vs-seiya-suzuki-2027-projections-bring-good-news"
+  },
+  {
+   "title": "Roundtable Sports: Cubs Receive Generous Spot in FanSided's Latest Power Rankings",
+   "url": "https://sports.yahoo.com/mlb/articles/cubs-receive-generous-spot-fansideds-212504772.html"
+  },
+  {
+   "title": "Cubs On SI: 3 New Year's Resolutions the Chicago Cubs Should Make for 2027",
    "url": "https://www.si.com/mlb/cubs/onsi/3-new-year-s-resolutions-the-chicago-cubs-should-make-for-2027-01maw9v3s9aa"
   },
   {
-   "title": "Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
+   "title": "Bleacher Nation: Closing Down 2026, Hoping on Steele, Guerrero Versus Bauer, Hill, and Other Cubs Bullets",
    "url": "https://www.bleachernation.com/cubs/2026/12/31/closing-down-2026-hoping-on-steele-guerrero-versus-bauer-hill-and-other-cubs-bullets/"
   },
   {
@@ -628,203 +636,7 @@
   {
    "title": "ChicagoSportsHQ: Cubs could turn to former All-Star Josh Bell to bolster lineup",
    "url": "https://www.chicagosportshq.com/cubs-baseball/story/cubs-could-turn-to-former-all-star-josh-bell-to-bolster-lineup-25732"
-  },
-  {
-   "title": "Cubbies Crib: Glaring Cubs question nobody is talking about rears its ugly head in 2027 projections",
-   "url": "https://cubbiescrib.com/glaring-cubs-question-nobody-is-talking-about-rears-its-ugly-head-in-2027-projections"
-  },
-  {
-   "title": "Bleed Cubbie Blue (via Yahoo, Dec. 30): Remembering the forgotten Cubs of 2026",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-dark-remembering-forgotten-015338830.html"
-  },
-  {
-   "title": "Bleacher Nation (Brett Taylor): Farewell, Tyler Austin (Dec. 30)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/30/farewell-tyler-austin-we-hardly-knew-ye/"
-  },
-  {
-   "title": "Bleed Cubbie Blue (Josh Timmers): Should the Cubs trade for Ryan Weathers? (Dec. 30)",
-   "url": "https://www.bleedcubbieblue.com/chicago-cubs-discussion/240220/cubs-bcb-after-dark-should-the-cubs-trade-for-ryan-weathers"
-  },
-  {
-   "title": "Forbes (Peter Chawaga): Itoh expected to return to Nippon-Ham camp if lockout persists (Dec. 30)",
-   "url": "https://www.forbes.com/sites/peterchawaga/2026/12/30/cubs-new-8-million-pitcher-expected-to-return-to-old-team-if-lockout-persists/"
-  },
-  {
-   "title": "5 Chicago Cubs' Trade Targets to Examine Before 2027 Season",
-   "url": "https://lastwordonsports.com/baseball/2026/12/29/cubs-trade-targets-2027/"
-  },
-  {
-   "title": "A New Trade Partner Could Be Emerging For The Cubs",
-   "url": "https://sports.yahoo.com/mlb/articles/trade-partner-could-emerging-cubs-213023783.html"
-  },
-  {
-   "title": "Cubs Notes: A Familiar Face, Signing Reiss Knehr, Too Much Trust in Owen Ayers? (Cubs On SI)",
-   "url": "https://www.si.com/mlb/cubs/onsi/cubs-notes-a-familiar-face-signing-reiss-knehr-too-much-trust-in-owen-ayers-28"
-  },
-  {
-   "title": "4 Cubs who could have completely different roles by Opening Day 2027 (Cubbies Crib)",
-   "url": "https://cubbiescrib.com/4-cubs-who-could-have-completely-different-roles-by-opening-day-2027"
-  },
-  {
-   "title": "ChiCitySports (Paul Magno): Cubs make two intriguing pitching signings over the holiday weekend (Dec. 27)",
-   "url": "https://www.chicitysports.com/chicago-cubs-make-two-intriguing-pitching-signings-over-the-holiday-weekend-eduarniel-nunez-xavier-richards/"
-  },
-  {
-   "title": "Bleacher Nation (Jacob Zanolla): Sato's mentality, new Tread signing, Triantos' bench case (Dec. 27)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/27/cubs-bullets-122726/"
-  },
-  {
-   "title": "Cubbies Crib: Predicting the first Cubs' move Jed Hoyer will make as soon as the MLB lockout ends (Dec. 27)",
-   "url": "https://cubbiescrib.com/predicting-the-first-cubs-move-jed-hoyer-will-make-as-soon-as-the-mlb-lockout-ends"
-  },
-  {
-   "title": "Bleacher Nation: Payroll Check-In, How Much Is Left to Spend, the Trade That Has to Happen, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/26/cubs-payroll-2027/"
-  },
-  {
-   "title": "ChiCitySports: Chicago Cubs 2027: The great bullpen debate",
-   "url": "https://www.chicitysports.com/chicago-cubs-2027-the-great-bullpen-debate-palencia-miller-zeferjahn-yarbrough/"
-  },
-  {
-   "title": "Roundtable Sports (via Yahoo): The Chicago Cubs' Perfect Trade Target",
-   "url": "https://sports.yahoo.com/mlb/articles/chicago-cubs-perfect-trade-target-150028059.html"
-  },
-  {
-   "title": "Top 3 Projected Cubs ERA Leaders In 2027",
-   "url": "https://sports.yahoo.com/mlb/articles/top-3-projected-cubs-era-033042058.html"
-  },
-  {
-   "title": "MLB salary cap would have Cubs taking notes from Bears' Caleb Williams contract talks",
-   "url": "https://cubbiescrib.com/mlb-salary-cap-would-have-cubs-taking-notes-from-bears-caleb-williams-contract-talks"
-  },
-  {
-   "title": "Cubs made a massive roster blunder with Jaxon Wiggins prior to the lockout",
-   "url": "https://cubbiescrib.com/cubs-made-a-massive-roster-blunder-with-jaxon-wiggins-prior-to-the-lockout"
-  },
-  {
-   "title": "Clear Weakness For Cubs In Latest ZiPS Projection",
-   "url": "https://roundtable.io/sports/mlb/cubs/players/clear-weakness-for-cubs-in-latest-zips-projection"
-  },
-  {
-   "title": "ChiCitySports: Cubs' 2027 projections (ZiPS; Dec. 24)",
-   "url": "https://www.chicitysports.com/chicago-cubs-2027-projections-pete-crow-armstrong-alex-bregman-teruaki-sato/"
-  },
-  {
-   "title": "Cubbies Crib: roster-management crutch under the next CBA (Dec. 22)",
-   "url": "https://cubbiescrib.com/cubs-could-lose-a-valuable-roster-management-crutch-under-mlb-s-next-cba"
-  },
-  {
-   "title": "Cubs Could Look At 3 First Baseman In Free Agency (Roundtable Sports)",
-   "url": "https://sports.yahoo.com/mlb/articles/cubs-could-look-3-first-031630005.html"
-  },
-  {
-   "title": "Cubbies Crib: Cubs sign former Brewers draft pick back from Japan with latest minor-league deal",
-   "url": "https://cubbiescrib.com/cubs-sign-former-brewers-draft-pick-back-from-japan-with-latest-minor-league-deal"
-  },
-  {
-   "title": "Inside The Diamonds: Cubs Outfield 2027: Crow-Armstrong, Sato and One Open Corner",
-   "url": "https://insidethediamonds.com/cubs-outfield-2027-crow-armstrong-sato-hummel/"
-  },
-  {
-   "title": "Cubbies Crib (Campbell): Crow-Armstrong's 2027 Steamer projection (Dec. 20)",
-   "url": "https://cubbiescrib.com/pete-crow-armstrong-s-2027-steamer-projections-offer-first-glimpse-at-potential-regression"
-  },
-  {
-   "title": "Bleacher Nation (Zanolla): Hummel, Bolton, Swanson's contract (Dec. 20)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/20/cubs-bullets-122026/"
-  },
-  {
-   "title": "MLBTR (Wright): Cubs to sign Cooper Hummel to minor-league deal (Dec. 19)",
-   "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html"
-  },
-  {
-   "title": "Bleacher Nation (Zanolla): Opening Day prediction, Shaw's trade value (Dec. 19)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/19/cubs-bullets-121926/"
-  },
-  {
-   "title": "Cubbies Crib (Glick): Kelly reunion increasingly slim (Dec. 19)",
-   "url": "https://cubbiescrib.com/cubs-chances-of-a-carson-kelly-reunion-feel-increasingly-slim-with-yankees-lurking"
-  },
-  {
-   "title": "Last Word On Sports: 2027 Chicago Cubs Bullpen Breakdown: Best Arms And Top Needs",
-   "url": "https://lastwordonsports.com/baseball/2026/12/19/chicago-cubs-bullpen-2027"
-  },
-  {
-   "title": "Roundtable Sports: Trade Market Is Working Against the Chicago Cubs",
-   "url": "https://sports.yahoo.com/mlb/articles/trade-market-working-against-chicago-224155084.html"
-  },
-  {
-   "title": "Cubs on SI: Projecting the Cubs' 2027 Opening Day Starting Rotation and Bullpen",
-   "url": "https://si.com/mlb/cubs/onsi/projecting-the-cubs-2027-opening-day-starting-rotation-and-bullpen-18"
-  },
-  {
-   "title": "Cubbies Crib: 5 starting pitchers Cubs should prioritize trading for post-lockout",
-   "url": "https://cubbiescrib.com/5-starting-pitchers-cubs-should-prioritize-trading-for-post-lockout"
-  },
-  {
-   "title": "Cubbies Crib: Glaring issue with Matt Shaw's 2026 season (Dec. 18)",
-   "url": "https://cubbiescrib.com/glaring-issue-with-matt-shaw-s-2026-season-could-be-red-flag-for-cubs-trade-talks"
-  },
-  {
-   "title": "Sports Mockery: Matt Shaw could be the odd-man out (Dec. 18)",
-   "url": "https://www.sportsmockery.com/chicago-cubs/if-the-cubs-trade-for-starting-pitching-then-matt-shaw-could-be-the-odd-man-out/"
-  },
-  {
-   "title": "Bleacher Nation: Swansons in Chicago, a Quality Deal, Aging Curve Changes (Dec. 18)",
-   "url": "https://www.bleachernation.com/cubs/2026/12/18/swansons-in-chicago-a-quality-deal-aging-curve-changes-and-other-cubs-bullets/"
-  },
-  {
-   "title": "Bleacher Report: Every MLB Team's Top 3 Offseason Trade Targets (Dec. 18)",
-   "url": "https://bleacherreport.com/articles/25546297-every-mlb-teams-top-3-offseason-trade-targets"
-  },
-  {
-   "title": "Cubbies Crib: Cubs may have misjudged a key part of the free-agent market (Dec. 17)",
-   "url": "https://cubbiescrib.com/cubs-may-have-misjudged-a-key-part-of-the-free-agent-market-before-the-lockout"
-  },
-  {
-   "title": "Bleacher Nation: why the deadline Detmers deal died (Oct. 20)",
-   "url": "https://www.bleachernation.com/cubs/2026/10/20/reid-detmers-cubs-no-trade/"
-  },
-  {
-   "title": "Bleacher Nation: Cubs Were Talking Starting Pitcher Trades When the Lockout Bell Rang",
-   "url": "https://www.bleachernation.com/cubs/2026/12/17/cubs-were-talking-starting-pitcher-trades-when-the-lockout-bell-rang/"
-  },
-  {
-   "title": "ChiCitySports: Is It time for the Chicago Cubs to stop dealing prospects?",
-   "url": "https://www.chicitysports.com/chicago-cubs-trade-prospects-pedro-ramirez-matt-shaw-cade-townsend-reid-detmers/"
-  },
-  {
-   "title": "Bleacher Nation: Cabrera's Totally Different Curveball, PCA's Safety Value, Velazquez, Ortega, and Other Cubs Bullets",
-   "url": "https://bleachernation.com/cubs/2026/12/16/cabreras-totally-different-curveball-pcas-safety-value-velazquez-ortega-and-other-cubs-bullets/"
-  },
-  {
-   "title": "Cubs Insider: Cubs Probably Looking to Trade Market for Next Pitching Acquisition",
-   "url": "https://cubsinsider.com/2026/12/16/cubs-probably-looking-to-trade-market-for-next-pitching-acquisition/"
-  },
-  {
-   "title": "Last Word On Sports: Cubs' 2027 Rotation Needs More Than Two New Arms",
-   "url": "https://lastwordonsports.com/baseball/2026/12/16/cubs-2027-rotation-depth/"
-  },
-  {
-   "title": "MLB Trade Rumors: Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
-   "url": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html"
-  },
-  {
-   "title": "Bleacher Nation: The Cubs Were Still Involved on Matthew Boyd Before He Signed with the Rays",
-   "url": "https://www.bleachernation.com/cubs/2026/12/15/the-cubs-were-still-involved-on-matthew-boyd-before-he-signed-with-the-rays"
-  },
-  {
-   "title": "Cubbies Crib: 3 panic moves the Cubs might make when the MLB lockout lifts",
-   "url": "https://cubbiescrib.com/3-panic-moves-the-cubs-might-make-when-the-mlb-lockout-lifts"
-  },
-  {
-   "title": "FanSided: MLB Rumors: Ronald Acuña Jr. trade reality and a Cubs reunion in the making",
-   "url": "https://fansided.com/mlb/mlb-rumors-ronald-acuna-jr-trade-reality-and-a-cubs-reunion-in-the-making"
-  },
-  {
-   "title": "Bleacher Nation: Zeferjahn's Mechanics and Upside, Release Points, Tornados, Ichiro, and Other Cubs Bullets",
-   "url": "https://www.bleachernation.com/cubs/2026/12/14/zeferjahns-mechanics-and-upside-release-points-tornados-ichiro-and-other-cubs-bullets/"
   }
  ],
- "updatedAt": "2027-01-01T09:55-05:00"
+ "updatedAt": "2027-01-01T22:50-05:00"
 }
